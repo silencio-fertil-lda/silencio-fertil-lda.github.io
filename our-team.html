@@ -1,0 +1,3668 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+   <title>Our Team & Management - Silêncio Fértil, Lda.</title>
+
+   <!-- SEO META DESCRIPTION -->
+
+<meta name="description"
+      content="Meet the team and management of Silêncio Fértil, Lda. in Portugal. Discover our leadership, business management, TVDE fleet operations and opportunities to join our driving team.">
+
+<!-- OPEN GRAPH SEO -->
+
+<meta property="og:type" content="website">
+
+<meta property="og:site_name"
+      content="Silêncio Fértil, Lda.">
+
+<meta property="og:title"
+      content="Our Team &amp; Management - Silêncio Fértil, Lda.">
+
+<meta property="og:description"
+      content="Meet our dedicated management team and explore opportunities to join our professional TVDE driving team in Portugal.">
+
+<meta property="og:locale" content="en_GB">
+
+<meta property="og:locale:alternate" content="pt_PT">
+
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon-logo.png">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* =====================================
+   OUR TEAM PAGE BANNER
+===================================== */
+
+.our-team-page .team-page-banner {
+
+    position: relative;
+    width: 100%;
+    min-height: 420px;
+    padding: 35px 15px;
+
+    background-image: url("images/our-team-background.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* BANNER CONTENT POSITION */
+
+.team-banner-content {
+
+    position: relative;
+    width: 48%;
+    margin-left: 10%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    top: -50px;
+}
+
+
+/* BANNER ICON */
+
+.team-banner-icon {
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+    background: #315C43;
+    border: 2px solid #C5A45D;
+    color: #E5CD96;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+}
+
+
+/* BANNER HEADING */
+
+.team-page-banner h1 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 2.5vw, 36px);
+    font-weight: 800;
+
+    color: #173D2C;
+
+    margin: 8px 0 15px;
+    line-height: 1.4;
+
+    text-shadow: 0 1px 5px rgba(255,255,255,0.9);
+}
+
+
+/* BREADCRUMB */
+
+.team-page-breadcrumb {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    background: #F5EBD7;
+
+    border: 1.5px solid #C5A45D;
+    border-radius: 40px;
+
+    padding: 9px 22px;
+
+    color: #315C43;
+    font-size: 13px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.team-page-breadcrumb a {
+
+    color: #315C43;
+    text-decoration: none;
+}
+
+.team-page-breadcrumb a:hover {
+
+    text-decoration: underline;
+}
+
+.team-breadcrumb-hyphen {
+
+    display: inline-block;
+    width: 8px;
+    height: 2px;
+
+    background: #315C43;
+    margin: 0 8px;
+}
+
+
+/* =====================================
+   REPEAT BANNER ANIMATION FROM LEFT
+===================================== */
+
+.team-page-banner.team-banner-visible
+.team-banner-content {
+
+    animation: teamBannerSlideLeft 2.5s ease-out both;
+}
+
+@keyframes teamBannerSlideLeft {
+
+    from {
+
+        opacity: 0;
+        transform: translateX(-100vw);
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* =====================================
+   MOBILE BANNER RESPONSIVE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .our-team-page .team-page-banner {
+
+        min-height: 250px;
+        padding: 25px 10px;
+
+        background-size: 100% 100%;
+        background-position: center;
+    }
+
+    .team-banner-content {
+
+        width: 49%;
+        margin-left: 5%;
+        top: -25px;
+    }
+
+    .team-banner-icon {
+
+        width: 48px;
+        height: 48px;
+        font-size: 23px;
+    }
+
+    .team-page-banner h1 {
+
+        font-size: 21px;
+        line-height: 1.3;
+        margin: 8px 0 12px;
+    }
+
+    .team-page-breadcrumb {
+
+        font-size: 10px;
+        padding: 8px 12px;
+    }
+
+    .team-breadcrumb-hyphen {
+
+        width: 6px;
+        height: 2px;
+        margin: 0 5px;
+    }
+
+    html[lang="pt"] .team-page-banner h1 {
+
+        font-size: 18px;
+    }
+
+    html[lang="pt"] .team-page-breadcrumb {
+
+        font-size: 9px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .team-banner-content {
+
+        animation: none !important;
+    }
+}
+
+/* END OUR TEAM BANNER CSS */
+
+
+/* =====================================
+   OUR TEAM INTRODUCTION CSS
+===================================== */
+
+.team-introduction {
+
+    position: relative;
+    width: 100%;
+    padding: 105px 25px 115px;
+
+    background: linear-gradient(
+        135deg,
+        #B6B9DF 0%,
+        #D4D5ED 25%,
+        #E9E5F4 50%,
+        #E9DFD6 75%,
+        #E4D1B6 100%
+    );
+
+    overflow: hidden;
+    isolation: isolate;
+    box-sizing: border-box;
+}
+
+
+/* TOP LAVENDER AND CHAMPAGNE WAVES */
+
+.team-introduction::before {
+
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 110px;
+
+    top: 0;
+    left: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 150' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0' y1='0' x2='0.3' y2='1'%3E%3Cstop offset='0' stop-color='%23777FAE'/%3E%3Cstop offset='.35' stop-color='%23A9B0DA'/%3E%3Cstop offset='.55' stop-color='%23F4EFFF'/%3E%3Cstop offset='1' stop-color='%23858FBE'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0' y1='0' x2='0.3' y2='1'%3E%3Cstop offset='0' stop-color='%23BBA17E'/%3E%3Cstop offset='.48' stop-color='%23FFF1D9'/%3E%3Cstop offset='1' stop-color='%23BDA383'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 H1440 V35 C1050 5 900 155 490 100 S120 45 0 145Z' fill='%23C6C8E5'/%3E%3Cpath d='M0 0 H1440 V20 C1050 -10 850 115 470 70 S120 20 0 115Z' fill='url(%23silk)'/%3E%3Cpath d='M0 0 H1440 C1000 0 850 70 470 38 S120 10 0 65Z' fill='url(%23gold)'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* BOTTOM LAVENDER AND CHAMPAGNE WAVES */
+
+.team-introduction::after {
+
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 115px;
+
+    bottom: 0;
+    left: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 150' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0' y1='0' x2='0.3' y2='1'%3E%3Cstop offset='0' stop-color='%23777FAE'/%3E%3Cstop offset='.35' stop-color='%23A9B0DA'/%3E%3Cstop offset='.55' stop-color='%23F4EFFF'/%3E%3Cstop offset='1' stop-color='%23858FBE'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0' y1='0' x2='0.3' y2='1'%3E%3Cstop offset='0' stop-color='%23BBA17E'/%3E%3Cstop offset='.48' stop-color='%23FFF1D9'/%3E%3Cstop offset='1' stop-color='%23BDA383'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 150 V65 C380 150 520 15 900 65 S1250 90 1440 0 V150Z' fill='%23B5B9DF'/%3E%3Cpath d='M0 150 V90 C380 170 580 40 940 90 S1280 105 1440 30 V150Z' fill='url(%23silk)'/%3E%3Cpath d='M0 150 V120 C400 180 620 75 970 115 S1280 120 1440 65 V150Z' fill='url(%23gold)'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* INTRODUCTION CONTENT */
+
+.team-intro-content {
+
+    position: relative;
+    max-width: 1000px;
+
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* ESTABLISHED SINCE 2025 */
+
+.team-intro-established {
+
+    display: block;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    color: #80694D;
+
+    margin-bottom: 18px;
+}
+
+
+/* SMALL HEADING */
+
+.team-intro-label {
+
+    display: block;
+
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    color: #53658D;
+
+    margin-bottom: 12px;
+}
+
+
+/* MAIN HEADING */
+
+.team-intro-content h2 {
+
+    font-size: 36px;
+    font-weight: 700;
+
+    color: #293B59;
+
+    line-height: 1.4;
+    margin: 0;
+}
+
+
+/* HEADING DIVIDER */
+
+.team-intro-divider {
+
+    width: 85px;
+    height: 4px;
+
+    background: #B89A5D;
+
+    border-radius: 5px;
+    margin: 16px auto 25px;
+}
+
+
+/* INTRODUCTION WORDING */
+
+.team-intro-content p {
+
+    max-width: 850px;
+
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.9;
+
+    color: #394860;
+
+    margin: 0 auto 15px;
+}
+
+
+/* TEAM VALUES */
+
+.team-intro-values {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    max-width: 700px;
+    gap: 30px;
+
+    margin: 35px auto 0;
+}
+
+
+.team-intro-value {
+
+    text-align: center;
+    padding: 10px 5px;
+}
+
+
+.team-intro-value i {
+
+    font-size: 35px;
+    color: #536A99;
+
+    margin-bottom: 12px;
+
+    text-shadow:
+        0 2px 3px rgba(255,255,255,0.85);
+}
+
+
+.team-intro-value h3 {
+
+    font-size: 18px;
+    font-weight: 700;
+
+    color: #293B59;
+    margin: 0;
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .team-introduction {
+
+        padding: 75px 18px 85px;
+    }
+
+    .team-introduction::before {
+
+        width: 100%;
+        height: 60px;
+
+        top: 0;
+        left: 0;
+    }
+
+    .team-introduction::after {
+
+        width: 100%;
+        height: 65px;
+
+        bottom: 0;
+        left: 0;
+    }
+
+    .team-intro-established {
+
+        font-size: 10px;
+        letter-spacing: 1px;
+
+        margin-bottom: 14px;
+    }
+
+    .team-intro-label {
+
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .team-intro-content h2 {
+
+        font-size: 25px;
+        line-height: 1.4;
+    }
+
+    .team-intro-divider {
+
+        width: 65px;
+        height: 3px;
+
+        margin: 12px auto 18px;
+    }
+
+    .team-intro-content p {
+
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .team-intro-values {
+
+        gap: 8px;
+        margin-top: 25px;
+    }
+
+    .team-intro-value i {
+
+        font-size: 27px;
+        margin-bottom: 10px;
+    }
+
+    .team-intro-value h3 {
+
+        font-size: 12px;
+        line-height: 1.5;
+
+        overflow-wrap: anywhere;
+    }
+}
+
+/* END OUR TEAM INTRODUCTION CSS */
+
+/* =====================================
+   TEAM INTRODUCTION ICON ANIMATION
+===================================== */
+
+/* TEAMWORK - FROM LEFT */
+
+.team-intro-values.team-icons-visible
+.team-intro-value:nth-child(1) i {
+
+    animation: teamIconLeft 2.5s ease both;
+}
+
+
+/* COMMITMENT - FROM BOTTOM */
+
+.team-intro-values.team-icons-visible
+.team-intro-value:nth-child(2) i {
+
+    animation: teamIconBottom 2.5s ease both;
+}
+
+
+/* SHARED GROWTH - FROM RIGHT */
+
+.team-intro-values.team-icons-visible
+.team-intro-value:nth-child(3) i {
+
+    animation: teamIconRight 2.5s ease both;
+}
+
+
+/* LEFT ANIMATION */
+
+@keyframes teamIconLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* BOTTOM ANIMATION */
+
+@keyframes teamIconBottom {
+
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* RIGHT ANIMATION */
+
+@keyframes teamIconRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .team-intro-values.team-icons-visible
+    .team-intro-value i {
+
+        animation: none !important;
+    }
+}
+
+/* END TEAM INTRODUCTION ICON ANIMATION */
+
+/* =================================
+   MEET OUR TEAM - SILKY DESIGN
+================================= */
+
+.meet-team-section {
+    position: relative;
+    width: 100%;
+    padding: 75px 25px 125px;
+    box-sizing: border-box;
+    overflow: hidden;
+    isolation: isolate;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #B6D1C4 0%,
+        #E1EDE3 25%,
+        #FAF6EB 48%,
+        #E5EEE5 75%,
+        #C5DCCF 100%
+    );
+}
+
+
+/* Main Content */
+
+.meet-team-content {
+    position: relative;
+    z-index: 3;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+
+/* Small Golden Heading */
+
+.meet-team-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #92783E;
+    margin-bottom: 14px;
+}
+
+
+/* Main Heading */
+
+.meet-team-content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 0;
+}
+
+
+/* Golden Divider */
+
+.meet-team-divider {
+    width: 80px;
+    height: 4px;
+    margin: 18px auto 25px;
+    border-radius: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #A58B51,
+        #E3C989,
+        #B49A58
+    );
+}
+
+
+/* Introduction Text */
+
+.meet-team-content p {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.9;
+    color: #263D35;
+}
+
+
+/* =================================
+   SILKY CIRCULAR DESIGN
+================================= */
+
+.meet-team-circle {
+    position: absolute;
+    top: 50%;
+    width: 340px;
+    height: 420px;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+
+    background: linear-gradient(
+        135deg,
+        #739E89 0%,
+        #C5E0D3 28%,
+        #F4FFF8 43%,
+        #D0E6D9 53%,
+        #85AD98 76%,
+        #B7D3C3 100%
+    );
+
+    box-shadow:
+        inset 0 5px 15px rgba(255,255,255,0.65),
+        0 0 25px rgba(113,156,135,0.12);
+}
+
+
+/* Inner Circle */
+
+.meet-team-circle::before {
+    content: "";
+    position: absolute;
+    inset: 42px;
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #C5DCCF,
+        #E7F4EA,
+        #B6D1C4
+    );
+
+    box-shadow:
+        inset 0 4px 15px rgba(49,92,67,0.12);
+}
+
+
+/* Outer Golden Circular Line */
+
+.meet-team-circle::after {
+    content: "";
+    position: absolute;
+    inset: -18px;
+    border: 2px solid #B49A58;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+
+
+/* Left Circle Position */
+
+.meet-team-circle.left-circle {
+    left: -175px;
+}
+
+
+/* Right Circle Position */
+
+.meet-team-circle.right-circle {
+    right: -175px;
+}
+
+
+/* =================================
+   BOTTOM SILKY WAVE
+================================= */
+
+.meet-team-wave {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.meet-team-wave svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 1024px) {
+
+    .meet-team-section {
+        padding: 65px 40px 110px;
+    }
+
+    .meet-team-content {
+        max-width: 680px;
+    }
+
+    .meet-team-circle.left-circle {
+        left: -255px;
+    }
+
+    .meet-team-circle.right-circle {
+        right: -255px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .meet-team-section {
+        padding: 45px 25px 85px;
+    }
+
+    .meet-team-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 12px;
+    }
+
+    .meet-team-content h2 {
+        font-size: 28px;
+    }
+
+    .meet-team-divider {
+        width: 65px;
+        height: 4px;
+        margin: 15px auto 20px;
+    }
+
+    .meet-team-content p {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .meet-team-circle {
+        width: 170px;
+        height: 280px;
+        opacity: 0.80;
+    }
+
+    .meet-team-circle::before {
+        inset: 24px;
+    }
+
+    .meet-team-circle::after {
+        inset: -9px;
+        border-width: 1px;
+    }
+
+    .meet-team-circle.left-circle {
+        left: -130px;
+    }
+
+    .meet-team-circle.right-circle {
+        right: -130px;
+    }
+
+    .meet-team-wave {
+        height: 60px;
+    }
+
+}
+
+/* ====================================
+   OUR MANAGEMENT - LUXURY PEARL SILK
+==================================== */
+
+.management-section {
+    position: relative;
+    width: 100%;
+    padding: 70px 25px 130px;
+    box-sizing: border-box;
+    overflow: hidden;
+    isolation: isolate;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #D0E3EA 0%,
+        #E5EFF2 25%,
+        #F8F5EC 50%,
+        #E4EDF0 75%,
+        #D4E5EB 100%
+    );
+}
+
+
+/* ====================================
+   SILKY SIDE WAVES
+==================================== */
+
+.management-side-waves {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.management-side-waves svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ====================================
+   MANAGEMENT HEADING
+==================================== */
+
+.management-content {
+    position: relative;
+    z-index: 3;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.management-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #92783E;
+    margin-bottom: 14px;
+}
+
+.management-content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 0;
+}
+
+.management-divider {
+    width: 80px;
+    height: 4px;
+    margin: 18px auto 40px;
+    border-radius: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #A58B51,
+        #E3C989,
+        #B49A58
+    );
+}
+
+
+/* ====================================
+   MANAGEMENT CARD GRID
+==================================== */
+
+.management-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    max-width: 850px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+
+/* Management Card */
+
+.management-card {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid #C3B58F;
+
+    background: linear-gradient(
+        160deg,
+        #FAF8F0,
+        #F5F2E9
+    );
+
+    box-shadow:
+        0 10px 28px rgba(49, 92, 67, 0.12);
+
+    box-sizing: border-box;
+}
+
+
+/* ====================================
+   CARD TOP COLOURS
+==================================== */
+
+.management-card-top {
+    height: 125px;
+    width: 100%;
+    border-bottom: 2px solid #B49A58;
+}
+
+
+/* MD Shorifuzzaman - Green */
+
+.manager-card .management-card-top {
+    background: linear-gradient(
+        135deg,
+        #244735,
+        #315C43,
+        #608B73
+    );
+}
+
+
+/* Sunil Kumar - Deep Blue */
+
+.partner-card .management-card-top {
+    background: linear-gradient(
+        135deg,
+        #203C4D,
+        #294D60,
+        #668C9E
+    );
+}
+
+
+/* ====================================
+   CIRCULAR PROFILE PHOTOS
+==================================== */
+
+.management-photo {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: -90px auto 0;
+    border-radius: 50%;
+    padding: 4px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #A58B51,
+        #FFF1C9,
+        #B49A58
+    );
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.management-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Individual Photo Position */
+
+.manager-card .management-photo img {
+    object-position: center 25%;
+}
+
+.partner-card .management-photo img {
+    object-position: center;
+}
+
+
+/* ====================================
+   PROFILE CONTENT
+==================================== */
+
+.management-card-content {
+    padding: 22px 25px 35px;
+}
+
+.management-card-content h3 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 0 0 10px;
+}
+
+.management-card-content h4 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #92783E;
+    margin: 0;
+}
+
+.management-card-divider {
+    width: 55px;
+    height: 3px;
+    border-radius: 2px;
+    background: #B49A58;
+    margin: 16px auto 20px;
+}
+
+.management-card-content p {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.85;
+    color: #263D35;
+    margin: 0;
+}
+
+
+/* ====================================
+   BOTTOM SILKY WAVE
+==================================== */
+
+.management-bottom-wave {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 95px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.management-bottom-wave svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ====================================
+   TABLET RESPONSIVE
+==================================== */
+
+@media (max-width: 1024px) {
+
+    .management-section {
+        padding: 60px 40px 115px;
+    }
+
+    .management-grid {
+        max-width: 750px;
+        gap: 25px;
+    }
+
+    .management-card-content {
+        padding: 20px 20px 30px;
+    }
+
+}
+
+
+/* ====================================
+   MOBILE RESPONSIVE
+==================================== */
+
+@media (max-width: 768px) {
+
+    .management-section {
+        padding: 45px 20px 90px;
+    }
+
+    .management-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 12px;
+    }
+
+    .management-content h2 {
+        font-size: 28px;
+    }
+
+    .management-divider {
+        width: 65px;
+        height: 4px;
+        margin: 15px auto 30px;
+    }
+
+    .management-grid {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 340px;
+        gap: 30px;
+    }
+
+    .management-card {
+        border-radius: 15px;
+    }
+
+    .management-card-top {
+        height: 105px;
+    }
+
+    .management-photo {
+        width: 155px;
+        height: 155px;
+        margin-top: -77px;
+    }
+
+    .management-card-content {
+        padding: 20px 20px 28px;
+    }
+
+    .management-card-content h3 {
+        font-size: 22px;
+    }
+
+    .management-card-content h4 {
+        font-size: 13px;
+        min-height: 0;
+    }
+
+    .management-card-content p {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.8;
+    color: #263D35;
+}
+
+    .management-bottom-wave {
+        height: 60px;
+    }
+
+    .management-side-waves {
+        opacity: 0.85;
+    }
+
+}
+
+/* MANAGEMENT PHOTO ANIMATION */
+
+.management-section.photos-animation-ready
+.manager-card .management-photo {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: transform 2.5s ease,
+                opacity 2.5s ease;
+}
+
+.management-section.photos-animation-ready
+.partner-card .management-photo {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: transform 2.5s ease,
+                opacity 2.5s ease;
+}
+
+/* PHOTO VISIBLE ON SCROLL */
+
+.management-section.photos-animation-ready
+.management-photo.photo-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .management-section.photos-animation-ready
+    .management-card .management-photo {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* =================================
+   OUR TEAM VALUES SECTION
+================================= */
+
+.team-values-section {
+    position: relative;
+    padding: 65px 6% 115px;
+    background: linear-gradient(
+        125deg,
+        #E9E0CF 0%,
+        #F8F5EC 35%,
+        #EDF1E5 65%,
+        #C5D8C8 100%
+    );
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* TOP LEFT SILKY WAVE */
+
+.team-values-section::before {
+    content: "";
+    position: absolute;
+    top: -245px;
+    left: -180px;
+    width: 650px;
+    height: 380px;
+    border-radius: 50%;
+    transform: rotate(-30deg);
+
+    background: linear-gradient(
+        160deg,
+        #315C43 5%,
+        #739D85 25%,
+        #D6E6D8 42%,
+        #91B29C 58%,
+        #426F55 78%,
+        #294D39 100%
+    );
+
+    border-bottom: 5px solid #C5A65E;
+
+    box-shadow:
+        0 12px 0 #E8DFC8,
+        0 25px 0 rgba(255, 255, 255, 0.35),
+        0 35px 30px rgba(49, 92, 67, 0.10);
+
+    z-index: -1;
+}
+
+/* BOTTOM RIGHT SILKY WAVE */
+
+.team-values-section::after {
+    content: "";
+    position: absolute;
+    bottom: -290px;
+    right: -170px;
+    width: 1150px;
+    height: 350px;
+    border-radius: 50%;
+    transform: rotate(-9deg);
+
+    background: linear-gradient(
+        175deg,
+        #D5E4D6 0%,
+        #8FB39C 15%,
+        #315C43 35%,
+        #A9C9B2 48%,
+        #E0EBDF 55%,
+        #709B80 68%,
+        #315C43 90%
+    );
+
+    border-top: 5px solid #C5A65E;
+
+    box-shadow:
+        0 -12px 0 #E8DFC8,
+        0 -24px 0 rgba(255, 255, 255, 0.35),
+        0 -30px 35px rgba(49, 92, 67, 0.08);
+
+    z-index: -1;
+}
+
+/* SECTION HEADING */
+
+.team-values-heading {
+    position: relative;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    z-index: 1;
+}
+
+.team-values-heading span {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #94763E;
+}
+
+.team-values-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 12px 0;
+}
+
+/* GOLDEN DIVIDER */
+
+.team-values-line {
+    width: 65px;
+    height: 4px;
+    margin: 15px auto 18px;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #DCC37E,
+        #A88743
+    );
+}
+
+.team-values-heading p {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.8;
+    color: #263D35;
+    margin: 0;
+}
+
+/* MAIN TWO COLUMN LAYOUT */
+
+.team-values-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 35px;
+    z-index: 1;
+}
+
+/* OFFICE PHOTO */
+
+.team-values-image {
+    position: relative;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 2px solid #B49A58;
+    box-shadow: 0 8px 25px
+        rgba(49, 92, 67, 0.12);
+}
+
+.team-values-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* RIGHT SIDE CONTENT */
+
+.team-values-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 17px;
+}
+
+/* LONG ROUNDED VALUE CARDS */
+
+.team-value-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 10px 20px 10px 8px;
+    min-height: 88px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        110deg,
+        #FDFBF5,
+        #F2EDDF
+    );
+
+    border: 1.5px solid
+        rgba(255, 255, 255, 0.9);
+
+    border-radius: 55px;
+
+    box-shadow: 0 5px 12px
+        rgba(49, 92, 67, 0.07);
+}
+
+/* CIRCULAR ICONS */
+
+.team-value-icon {
+    width: 68px;
+    height: 68px;
+    min-width: 68px;
+    border-radius: 50%;
+
+    background: linear-gradient(
+        145deg,
+        #527C61,
+        #315C43,
+        #214632
+    );
+
+    border: 3px solid #C5A65E;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #FFFFFF;
+    font-size: 26px;
+
+    box-shadow: 0 4px 10px
+        rgba(49, 92, 67, 0.15);
+}
+
+/* CONTENT WORDING */
+
+.team-value-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.team-value-text h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 0 0 5px;
+}
+
+.team-value-text p {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.65;
+    color: #263D35;
+    margin: 0;
+}
+
+/* OUR TEAM VALUES - MOBILE */
+
+@media (max-width: 768px) {
+
+    .team-values-section {
+        padding: 45px 16px 75px;
+    }
+
+    /* MOBILE TOP SILKY WAVE */
+
+    .team-values-section::before {
+        width: 350px;
+        height: 230px;
+        top: -175px;
+        left: -135px;
+        border-bottom-width: 3px;
+    }
+
+    /* MOBILE BOTTOM SILKY WAVE */
+
+    .team-values-section::after {
+        width: 650px;
+        height: 220px;
+        bottom: -175px;
+        right: -130px;
+        border-top-width: 3px;
+    }
+
+    /* MOBILE HEADING */
+
+    .team-values-heading {
+        margin-bottom: 28px;
+    }
+
+    .team-values-heading span {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .team-values-heading h2 {
+        font-size: 27px;
+        line-height: 1.3;
+    }
+
+    .team-values-heading p {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.8;
+    }
+
+    /* MOBILE GOLDEN DIVIDER */
+
+    .team-values-line {
+        width: 55px;
+        height: 4px;
+        margin: 12px auto 16px;
+    }
+
+    /* MOBILE LAYOUT */
+
+    .team-values-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* MOBILE OFFICE PHOTO */
+
+    .team-values-image {
+        border-radius: 18px;
+    }
+
+    .team-values-image img {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 1.5;
+        object-fit: cover;
+    }
+
+    /* MOBILE VALUE CARDS */
+
+    .team-values-list {
+        gap: 14px;
+    }
+
+    .team-value-item {
+        gap: 12px;
+        min-height: 85px;
+        padding: 12px 15px 12px 8px;
+        border-radius: 40px;
+    }
+
+    .team-value-icon {
+        width: 49px;
+        height: 49px;
+        min-width: 49px;
+        font-size: 19px;
+        border-width: 2px;
+    }
+
+    .team-value-text h3 {
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+    .team-value-text p {
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.7;
+    }
+}
+
+/* =================================
+   OUR TEAM VALUES ANIMATION
+================================= */
+
+/* OFFICE PHOTO ANIMATION */
+
+.team-values-section.values-animation-ready
+.team-values-image {
+    opacity: 0;
+    transform: translateX(-100vw);
+    transition: transform 2.5s ease,
+                opacity 2.5s ease;
+}
+
+.team-values-section.values-animation-ready
+.team-values-image.values-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* CIRCULAR ICON ANIMATION */
+
+.team-values-section.values-animation-ready
+.team-value-icon {
+    opacity: 0;
+    transform: scale(0.2);
+}
+
+.team-values-section.values-animation-ready
+.team-value-icon.values-visible {
+    animation: teamIconZoom 0.8s ease both;
+    animation-delay: var(--icon-delay, 0s);
+}
+
+@keyframes teamIconZoom {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.2);
+    }
+
+    75% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .team-values-section.values-animation-ready
+    .team-values-image,
+
+    .team-values-section.values-animation-ready
+    .team-value-icon {
+        opacity: 1;
+        transform: none;
+        transition: none;
+        animation: none;
+    }
+}
+
+/* =================================
+   JOIN OUR DRIVING TEAM SECTION
+================================= */
+
+.join-driving-section {
+    position: relative;
+    padding: 65px 6% 75px;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: linear-gradient(
+    135deg,
+    #EADDC6 0%,
+    #F7F2E8 28%,
+    #EEF5F2 55%,
+    #C8E4E6 80%,
+    #A8D9E7 100%
+) !important;
+}
+
+/* TOP LEFT DIAGONAL SILKY RIBBON */
+
+.join-driving-section::before {
+    content: "";
+    position: absolute;
+
+    top: -315px;
+    left: -285px;
+
+    width: 480px;
+    height: 720px;
+
+    border-radius: 35% 65% 70% 30%
+                   / 45% 35% 65% 55%;
+
+    transform: rotate(32deg);
+
+    background: linear-gradient(
+        105deg,
+        #123F49 0%,
+        #23666C 18%,
+        #65A6AC 30%,
+        #D4F1F0 42%,
+        #90C9CD 49%,
+        #347F89 60%,
+        #18535E 75%,
+        #A9D7D6 88%,
+        #20575C 100%
+    );
+
+    box-shadow:
+        18px 5px 0 #E3D3B7,
+        30px 8px 0 #F6EDDC,
+        38px 12px 25px rgba(32, 87, 92, 0.12);
+
+    z-index: -1;
+}
+
+/* BOTTOM RIGHT SILKY RIBBON */
+
+.join-driving-section::after {
+    content: "";
+    position: absolute;
+
+    bottom: -365px;
+    right: -280px;
+
+    width: 480px;
+    height: 720px;
+
+    border-radius: 65% 35% 30% 70%
+                   / 60% 45% 55% 40%;
+
+    transform: rotate(38deg);
+
+    background: linear-gradient(
+        120deg,
+        #18535E 0%,
+        #347F89 18%,
+        #BCE4E5 33%,
+        #E2F5F4 42%,
+        #77B7BD 52%,
+        #246873 65%,
+        #A8D7D9 82%,
+        #124C59 100%
+    );
+
+    box-shadow:
+        -15px -5px 0 #E4D3B4,
+        -28px -8px 0 #F5EBDD,
+        -35px -12px 25px rgba(32, 87, 92, 0.10);
+
+    z-index: -1;
+}
+
+/* SECTION HEADING */
+
+.join-driving-heading {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    text-align: center;
+    z-index: 1;
+}
+
+.join-driving-heading > span {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #94763E;
+}
+
+.join-driving-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #315C43 !important;
+    -webkit-text-fill-color: #315C43 !important;
+    margin: 12px 0;
+}
+
+/* GOLDEN DIVIDER */
+
+.join-driving-line {
+    width: 65px;
+    height: 4px;
+    border-radius: 10px;
+    margin: 15px auto 18px;
+
+    background: linear-gradient(
+        90deg,
+        #DCC37E,
+        #A88743
+    );
+}
+
+.join-driving-heading p {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.8;
+    color: #263D35;
+    margin: 0;
+}
+
+/* TWO COLUMN LAYOUT */
+
+.join-driving-container {
+    position: relative;
+    max-width: 1150px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 35px;
+
+    z-index: 1;
+}
+
+/* DRIVER PHOTO */
+
+.join-driving-image {
+    position: relative;
+    min-height: 0;
+    align-self: center;
+    overflow: hidden;
+    border-radius: 22px;
+    border: 2px solid #D4C19A;
+
+    box-shadow:
+        0 8px 25px rgba(32, 87, 92, 0.15);
+}
+
+.join-driving-image img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* RIGHT SIDE OFFER CARDS */
+
+.join-driving-offers {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.driving-offer-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+
+    padding: 22px 25px;
+    border-radius: 18px;
+    box-sizing: border-box;
+
+    box-shadow:
+        0 6px 15px rgba(32, 87, 92, 0.10);
+}
+
+/* FIRST CARD - DEEP TURQUOISE */
+
+.driving-fee {
+    background: linear-gradient(
+        125deg,
+        #174F59,
+        #23666C,
+        #367F85
+    );
+
+    color: #FFFFFF;
+    border: 1px solid #73AEB1;
+}
+
+/* SECOND CARD - CHAMPAGNE */
+
+.driving-gift {
+    background: linear-gradient(
+        125deg,
+        #E5D5B6,
+        #F8F1E3,
+        #EADDC6
+    );
+
+    color: #20575C;
+    border: 1px solid #D4C19A;
+}
+
+/* THIRD CARD - PEARL AQUA */
+
+.driving-vehicle {
+    background: linear-gradient(
+        125deg,
+        #ACD3D5,
+        #E1F1F0,
+        #C2DEDB
+    );
+
+    color: #20575C;
+    border: 1px solid #A1C9CB;
+}
+
+/* OFFER CARD ICONS */
+
+.driving-offer-icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    font-size: 28px;
+
+    background: rgba(255, 255, 255, 0.20);
+    border: 2px solid rgba(255, 255, 255, 0.65);
+    box-sizing: border-box;
+}
+
+.driving-gift .driving-offer-icon {
+    color: #927641;
+    background: #F8F1E3;
+    border-color: #C5A65E;
+}
+
+.driving-vehicle .driving-offer-icon {
+    color: #20575C;
+    background: #DCEEEE;
+    border-color: #76AAAE;
+}
+
+/* OFFER CARD WORDING */
+
+.driving-offer-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.driving-offer-content h3 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 5px;
+    color: inherit;
+}
+
+.driving-vehicle h3 {
+    font-size: 25px;
+}
+
+.driving-offer-content h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 7px;
+    color: inherit;
+}
+
+.driving-offer-content p {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin: 0;
+    color: inherit;
+}
+
+/* JOIN OUR TEAM BUTTON */
+
+.join-driving-action {
+    position: relative;
+    text-align: center;
+    margin-top: 35px;
+    z-index: 1;
+}
+
+.join-driving-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    padding: 16px 35px;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #367F85,
+        #20575C,
+        #123F49
+    );
+
+    border: 2px solid #C5A65E;
+    color: #FFFFFF;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    box-shadow:
+        0 5px 15px rgba(32, 87, 92, 0.20);
+
+    transition: 0.3s ease;
+}
+
+.join-driving-btn:hover {
+    transform: translateY(-4px);
+    background: #174F59;
+    color: #FFFFFF;
+}
+
+/* =================================
+   JOIN OUR DRIVING TEAM - MOBILE
+================================= */
+
+@media (max-width: 768px) {
+
+    .join-driving-section {
+        padding: 45px 16px 65px;
+    }
+
+    /* MOBILE TOP SILKY RIBBON */
+
+    .join-driving-section::before {
+        width: 230px;
+        height: 420px;
+
+        top: -175px;
+        left: -175px;
+
+        box-shadow:
+            8px 3px 0 #E3D3B7,
+            15px 5px 0 #F6EDDC;
+    }
+
+    /* MOBILE BOTTOM SILKY RIBBON */
+
+    .join-driving-section::after {
+        width: 250px;
+        height: 430px;
+
+        bottom: -240px;
+        right: -160px;
+
+        box-shadow:
+            -8px -3px 0 #E4D3B4,
+            -15px -5px 0 #F5EBDD;
+    }
+
+    /* MOBILE HEADING */
+
+    .join-driving-heading {
+        margin-bottom: 28px;
+    }
+
+    .join-driving-heading > span {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .join-driving-heading h2 {
+        font-size: 27px;
+        line-height: 1.3;
+    }
+
+    .join-driving-heading p {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.8;
+    }
+
+    .join-driving-line {
+        width: 55px;
+        height: 4px;
+        margin: 12px auto 16px;
+    }
+
+    /* MOBILE LAYOUT */
+
+    .join-driving-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* MOBILE DRIVER PHOTO */
+
+.join-driving-image {
+    min-height: 0;
+    height: auto;
+    width: 100%;
+    aspect-ratio: auto;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.join-driving-image img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
+    /* MOBILE OFFER CARDS */
+
+    .join-driving-offers {
+        gap: 15px;
+    }
+
+    .driving-offer-card {
+        padding: 18px 15px;
+        gap: 14px;
+        border-radius: 15px;
+    }
+
+    .driving-offer-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 21px;
+    }
+
+    .driving-offer-content h3 {
+        font-size: 26px;
+    }
+
+    .driving-vehicle h3 {
+        font-size: 22px;
+    }
+
+    .driving-offer-content h4 {
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .driving-offer-content p {
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.7;
+    }
+
+    /* MOBILE BUTTON */
+
+    .join-driving-action {
+        margin-top: 30px;
+    }
+
+    .join-driving-btn {
+        padding: 14px 22px;
+        font-size: 13px;
+        gap: 10px;
+        letter-spacing: 0.5px;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* JOIN DRIVING TEAM ANIMATION */
+
+/* DRIVER PHOTO FROM LEFT */
+
+.join-driving-section.join-animate
+.join-driving-image {
+    animation: joinPhotoLeft 2.5s ease both;
+}
+
+@keyframes joinPhotoLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ICON POP ANIMATION */
+
+.join-driving-section.join-animate
+.driving-offer-icon {
+    animation: joinIconPop 1.2s ease both;
+}
+
+@keyframes joinIconPop {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* FIRST ICON */
+
+.join-driving-section.join-animate
+.driving-fee .driving-offer-icon {
+    animation-delay: 0.2s;
+}
+
+/* SECOND ICON */
+
+.join-driving-section.join-animate
+.driving-gift .driving-offer-icon {
+    animation-delay: 0.5s;
+}
+
+/* THIRD ICON */
+
+.join-driving-section.join-animate
+.driving-vehicle .driving-offer-icon {
+    animation-delay: 0.8s;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .join-driving-section.join-animate
+    .join-driving-image,
+    .join-driving-section.join-animate
+    .driving-offer-icon {
+        animation: none;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body class="our-team-page">
+
+
+    <!-- COMMON TOP BAR AND NAVIGATION -->
+
+    <div id="sf-shared-header"></div>
+
+
+    <!-- OUR TEAM MAIN CONTENT -->
+
+    <main class="team-page-main">
+
+
+        <!-- OUR TEAM BANNER -->
+
+        <section class="team-page-banner">
+
+            <div class="team-banner-content">
+
+
+                <!-- BANNER ICON -->
+
+                <div class="team-banner-icon">
+
+                    <i class="fa-solid fa-people-group"
+                       aria-hidden="true"></i>
+
+                </div>
+
+
+                <!-- BANNER HEADING -->
+
+                <h1 data-en="Our Team & Management"
+                    data-pt="A Nossa Equipa e Gestão">
+
+                    Our Team & Management
+
+                </h1>
+
+
+                <!-- BREADCRUMB -->
+
+                <div class="team-page-breadcrumb">
+
+                    <a href="index.html"
+                       data-en="HOME"
+                       data-pt="INÍCIO">
+
+                        HOME
+
+                    </a>
+
+                    <span class="team-breadcrumb-hyphen"></span>
+
+                    <span data-en="OUR TEAM"
+                          data-pt="A NOSSA EQUIPA">
+
+                        OUR TEAM
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- END OUR TEAM BANNER -->
+
+
+<!-- =====================================
+     OUR TEAM INTRODUCTION
+====================================== -->
+
+<section class="team-introduction" id="team-introduction">
+
+    <div class="team-intro-content">
+
+        <div class="team-intro-established"
+             data-en="ESTABLISHED IN PORTUGAL · SINCE 2025"
+             data-pt="FUNDADA EM PORTUGAL · DESDE 2025">
+
+            ESTABLISHED IN PORTUGAL · SINCE 2025
+
+        </div>
+
+        <span class="team-intro-label"
+              data-en="THE PEOPLE BEHIND OUR SUCCESS"
+              data-pt="AS PESSOAS POR TRÁS DO NOSSO SUCESSO">
+
+            THE PEOPLE BEHIND OUR SUCCESS
+
+        </span>
+
+        <h2 data-en="Together We Build, Together We Grow"
+            data-pt="Juntos Construímos, Juntos Crescemos">
+
+            Together We Build, Together We Grow
+
+        </h2>
+
+        <div class="team-intro-divider"></div>
+
+        <p data-en="Since our establishment in Portugal in 2025, Silêncio Fértil, Lda. has been built on teamwork, trust, dedication and a shared vision for growth."
+           data-pt="Desde a nossa fundação em Portugal, em 2025, a Silêncio Fértil, Lda. tem sido construída com base no trabalho em equipa, na confiança, na dedicação e numa visão partilhada de crescimento.">
+
+            Since our establishment in Portugal in 2025,
+            Silêncio Fértil, Lda. has been built on teamwork,
+            trust, dedication and a shared vision for growth.
+
+        </p>
+
+        <p data-en="Our team brings together professional commitment, responsibility and innovative ideas to create opportunities and build a stronger future together."
+           data-pt="A nossa equipa reúne compromisso profissional, responsabilidade e ideias inovadoras para criar oportunidades e construir, em conjunto, um futuro mais sólido.">
+
+            Our team brings together professional commitment,
+            responsibility and innovative ideas to create
+            opportunities and build a stronger future together.
+
+        </p>
+
+        <!-- TEAM VALUES -->
+
+        <div class="team-intro-values">
+
+            <div class="team-intro-value">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3 data-en="Teamwork"
+                    data-pt="Trabalho em Equipa">
+                    Teamwork
+                </h3>
+
+            </div>
+
+            <div class="team-intro-value">
+
+                <i class="fa-solid fa-handshake"></i>
+
+                <h3 data-en="Commitment"
+                    data-pt="Compromisso">
+                    Commitment
+                </h3>
+
+            </div>
+
+            <div class="team-intro-value">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h3 data-en="Shared Growth"
+                    data-pt="Crescimento Partilhado">
+                    Shared Growth
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- END OUR TEAM INTRODUCTION -->
+
+<!-- Meet Our Team Section Start -->
+
+<section class="meet-team-section">
+
+    <div class="meet-team-circle left-circle"></div>
+    <div class="meet-team-circle right-circle"></div>
+
+    <div class="meet-team-content">
+
+        <span class="meet-team-label"
+            data-en="OUR PEOPLE · OUR STRENGTH"
+            data-pt="AS NOSSAS PESSOAS · A NOSSA FORÇA">
+            OUR PEOPLE · OUR STRENGTH
+        </span>
+
+        <h2 data-en="Meet Our Team"
+            data-pt="Conheça a Nossa Equipa">
+            Meet Our Team
+        </h2>
+
+        <div class="meet-team-divider"></div>
+
+        <p data-en="Our people are at the heart of everything we do. With dedication, professional commitment and responsible leadership, we work together to create opportunities and support the continued growth of Silêncio Fértil, Lda."
+           data-pt="As nossas pessoas estão no centro de tudo o que fazemos. Com dedicação, compromisso profissional e liderança responsável, trabalhamos em conjunto para criar oportunidades e apoiar o crescimento contínuo da Silêncio Fértil, Lda.">
+
+            Our people are at the heart of everything we do.
+            With dedication, professional commitment and
+            responsible leadership, we work together to create
+            opportunities and support the continued growth
+            of Silêncio Fértil, Lda.
+
+        </p>
+
+    </div>
+
+    <!-- Silky Bottom Wave -->
+
+    <div class="meet-team-wave" aria-hidden="true">
+
+        <svg viewBox="0 0 1440 120"
+             preserveAspectRatio="none">
+
+            <defs>
+
+                <linearGradient id="teamSilkWave"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="22%" stop-color="#D4E7DB"/>
+                    <stop offset="48%" stop-color="#85AD98"/>
+                    <stop offset="70%" stop-color="#E7F4EA"/>
+                    <stop offset="85%" stop-color="#F4FFF8"/>
+                    <stop offset="100%" stop-color="#A5C5B3"/>
+
+                </linearGradient>
+
+                <linearGradient id="teamGoldWave">
+
+                    <stop offset="0%" stop-color="#A58B51"/>
+                    <stop offset="50%" stop-color="#FFF5D4"/>
+                    <stop offset="100%" stop-color="#B49A58"/>
+
+                </linearGradient>
+
+            </defs>
+
+            <path
+                d="M0,35 C360,155 900,-30 1440,45
+                   L1440,120 L0,120 Z"
+                fill="url(#teamSilkWave)"/>
+
+            <path
+                d="M0,35 C360,155 900,-30 1440,45"
+                fill="none"
+                stroke="url(#teamGoldWave)"
+                stroke-width="2"/>
+
+            <path
+                d="M0,55 C360,175 900,-10 1440,65"
+                fill="none"
+                stroke="#FFFFFF"
+                stroke-width="3"
+                opacity="0.65"/>
+
+        </svg>
+
+    </div>
+
+</section>
+
+<!-- Meet Our Team Section End -->
+
+<!-- OUR MANAGEMENT SECTION START -->
+
+<section class="management-section" id="our-management">
+
+    <!-- Silky Side Waves -->
+
+    <div class="management-side-waves" aria-hidden="true">
+
+        <svg viewBox="0 0 1440 650"
+             preserveAspectRatio="none">
+
+            <defs>
+
+                <linearGradient id="managementSilk"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+
+                    <stop offset="0%" stop-color="#87AEBE"/>
+                    <stop offset="25%" stop-color="#C5DDE5"/>
+                    <stop offset="43%" stop-color="#FFFFFF"/>
+                    <stop offset="65%" stop-color="#B3D0DC"/>
+                    <stop offset="83%" stop-color="#F4F9FA"/>
+                    <stop offset="100%" stop-color="#8FB5C5"/>
+
+                </linearGradient>
+
+                <linearGradient id="managementGold">
+
+                    <stop offset="0%" stop-color="#B49A58"/>
+                    <stop offset="50%" stop-color="#FFF1C9"/>
+                    <stop offset="100%" stop-color="#B49A58"/>
+
+                </linearGradient>
+
+            </defs>
+
+            <!-- Left Silky Wave -->
+
+            <path
+                d="M0,0 H300
+                   C40,160 280,390 0,580 Z"
+                fill="url(#managementSilk)"/>
+
+            <path
+                d="M300,0
+                   C40,160 280,390 0,580"
+                fill="none"
+                stroke="url(#managementGold)"
+                stroke-width="2"/>
+
+            <!-- Right Silky Wave -->
+
+            <path
+                d="M1440,0 H1240
+                   C1500,220 1190,430 1440,620 Z"
+                fill="url(#managementSilk)"/>
+
+            <path
+                d="M1240,0
+                   C1500,220 1190,430 1440,620"
+                fill="none"
+                stroke="url(#managementGold)"
+                stroke-width="2"/>
+
+        </svg>
+
+    </div>
+
+    <!-- Management Heading -->
+
+    <div class="management-content">
+
+        <span class="management-label"
+              data-en="LEADERSHIP &amp; MANAGEMENT"
+              data-pt="LIDERANÇA E GESTÃO">
+            LEADERSHIP &amp; MANAGEMENT
+        </span>
+
+        <h2 data-en="Our Management"
+            data-pt="A Nossa Gestão">
+            Our Management
+        </h2>
+
+        <div class="management-divider"></div>
+
+        <!-- Management Cards -->
+
+        <div class="management-grid">
+
+            <!-- MD Shorifuzzaman -->
+
+            <article class="management-card manager-card">
+
+                <div class="management-card-top"></div>
+
+                <div class="management-photo">
+
+                    <img src="images/md-shorifuzzaman.png"
+                         alt="MD Shorifuzzaman"
+                         loading="lazy">
+
+                </div>
+
+                <div class="management-card-content">
+
+                    <h3>MD Shorifuzzaman</h3>
+
+                    <h4 data-en="Operations Manager"
+                        data-pt="Gestor de Operações">
+                        Operations Manager
+                    </h4>
+
+                    <div class="management-card-divider"></div>
+
+                    <p data-en="Responsible for company operations, administrative coordination and signing company-related documents. His role supports the organized and responsible management of business activities."
+                       data-pt="Responsável pelas operações da empresa, pela coordenação administrativa e pela assinatura de documentos relacionados com a empresa. A sua função contribui para uma gestão organizada e responsável das atividades empresariais.">
+
+                        Responsible for company operations,
+                        administrative coordination and signing
+                        company-related documents. His role
+                        supports the organized and responsible
+                        management of business activities.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Sunil Kumar -->
+
+            <article class="management-card partner-card">
+
+                <div class="management-card-top"></div>
+
+                <div class="management-photo">
+
+                    <img src="images/sunil-kumar.png"
+                         alt="Sunil Kumar"
+                         loading="lazy">
+
+                </div>
+
+                <div class="management-card-content">
+
+                    <h3>Sunil Kumar</h3>
+
+                    <h4 data-en="Managing Partner &amp; Business Partner"
+                        data-pt="Sócio Gestor e Parceiro de Negócios">
+                        Managing Partner &amp; Business Partner
+                    </h4>
+
+                    <div class="management-card-divider"></div>
+
+                    <p data-en="Oversees the overall management of the company, TVDE operations, vehicle maintenance and fleet management. He also actively contributes to the company's mobility services as a TVDE driver."
+                       data-pt="Supervisiona a gestão geral da empresa, as operações TVDE, a manutenção dos veículos e a gestão da frota. Contribui também ativamente para os serviços de mobilidade da empresa como motorista TVDE.">
+
+                        Oversees the overall management of the
+                        company, TVDE operations, vehicle
+                        maintenance and fleet management.
+                        He also actively contributes to the
+                        company's mobility services as a
+                        TVDE driver.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom Silky Wave -->
+
+    <div class="management-bottom-wave" aria-hidden="true">
+
+        <svg viewBox="0 0 1440 120"
+             preserveAspectRatio="none">
+
+            <defs>
+
+                <linearGradient id="managementBottomSilk"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="22%" stop-color="#C5DDE5"/>
+                    <stop offset="48%" stop-color="#87AEBE"/>
+                    <stop offset="70%" stop-color="#D4E5EB"/>
+                    <stop offset="85%" stop-color="#F4F9FA"/>
+                    <stop offset="100%" stop-color="#8FB5C5"/>
+
+                </linearGradient>
+
+            </defs>
+
+            <path
+                d="M0,45 C400,-25 950,155 1440,35
+                   L1440,120 H0 Z"
+                fill="url(#managementBottomSilk)"/>
+
+            <path
+                d="M0,45 C400,-25 950,155 1440,35"
+                fill="none"
+                stroke="#B49A58"
+                stroke-width="2"/>
+
+            <path
+                d="M0,65 C400,-5 950,175 1440,55"
+                fill="none"
+                stroke="#FFFFFF"
+                stroke-width="3"
+                opacity="0.7"/>
+
+        </svg>
+
+    </div>
+
+</section>
+
+<!-- OUR MANAGEMENT SECTION END -->
+
+<!-- OUR TEAM VALUES SECTION -->
+
+<section class="team-values-section">
+
+    <div class="team-values-heading">
+
+        <span data-en="OUR TEAM VALUES"
+              data-pt="OS VALORES DA NOSSA EQUIPA">
+            OUR TEAM VALUES
+        </span>
+
+        <h2 data-en="The Values That Drive Us"
+            data-pt="Os Valores Que Nos Guiam">
+            The Values That Drive Us
+        </h2>
+
+        <div class="team-values-line"></div>
+
+        <p data-en="Our values shape the way we work, lead and grow together."
+           data-pt="Os nossos valores definem a forma como trabalhamos, lideramos e crescemos juntos.">
+            Our values shape the way we work, lead and grow together.
+        </p>
+
+    </div>
+
+    <div class="team-values-container">
+
+        <!-- OFFICE IMAGE -->
+
+        <div class="team-values-image">
+            <img src="images/team-values.png"
+                 alt="Professional office team meeting">
+        </div>
+
+        <!-- TEAM VALUES CONTENT -->
+
+        <div class="team-values-list">
+
+            <div class="team-value-item">
+
+                <div class="team-value-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="team-value-text">
+
+                    <h3 data-en="Professionalism"
+                        data-pt="Profissionalismo">
+                        Professionalism
+                    </h3>
+
+                    <p data-en="Maintaining high standards in everything we do."
+                       data-pt="Mantemos elevados padrões de qualidade em tudo o que fazemos.">
+                        Maintaining high standards in everything we do.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="team-value-item">
+
+                <div class="team-value-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+
+                <div class="team-value-text">
+
+                    <h3 data-en="Trust & Integrity"
+                        data-pt="Confiança e Integridade">
+                        Trust & Integrity
+                    </h3>
+
+                    <p data-en="Building relationships through honesty and transparency."
+                       data-pt="Construímos relações através da honestidade e da transparência.">
+                        Building relationships through honesty and transparency.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="team-value-item">
+
+                <div class="team-value-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+
+                <div class="team-value-text">
+
+                    <h3 data-en="Accountability"
+                        data-pt="Responsabilidade">
+                        Accountability
+                    </h3>
+
+                    <p data-en="Taking responsibility for our actions and decisions."
+                       data-pt="Assumimos a responsabilidade pelas nossas ações e decisões.">
+                        Taking responsibility for our actions and decisions.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="team-value-item">
+
+                <div class="team-value-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <div class="team-value-text">
+
+                    <h3 data-en="Respect & Inclusion"
+                        data-pt="Respeito e Inclusão">
+                        Respect & Inclusion
+                    </h3>
+
+                    <p data-en="Valuing every individual and different perspectives."
+                       data-pt="Valorizamos cada pessoa e as diferentes perspetivas.">
+                        Valuing every individual and different perspectives.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- JOIN OUR DRIVING TEAM SECTION -->
+
+<section class="join-driving-section" id="join-team">
+
+    <div class="join-driving-heading">
+
+        <span data-en="GROW WITH US"
+              data-pt="CRESÇA CONNOSCO">
+            GROW WITH US
+        </span>
+
+        <h2 data-en="Join Our Driving Team"
+            data-pt="Junte-se à Nossa Equipa de Motoristas">
+            Join Our Driving Team
+        </h2>
+
+        <div class="join-driving-line"></div>
+
+        <p data-en="Build your driving career with a trusted team in Portugal."
+           data-pt="Desenvolva a sua carreira de motorista com uma equipa de confiança em Portugal.">
+            Build your driving career with a trusted team in Portugal.
+        </p>
+
+    </div>
+
+    <div class="join-driving-container">
+
+        <!-- DRIVER AND VEHICLE PHOTO -->
+
+        <div class="join-driving-image">
+
+            <img src="images/join-driving-team.png"
+                 alt="Professional TVDE Driver">
+
+        </div>
+
+        <!-- DRIVER OPPORTUNITIES -->
+
+        <div class="join-driving-offers">
+
+            <!-- FIRST CARD -->
+
+            <div class="driving-offer-card driving-fee">
+
+                <div class="driving-offer-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+
+                <div class="driving-offer-content">
+
+                    <h3>€80</h3>
+
+                    <h4 data-en="Monthly Joining Fee"
+                        data-pt="Taxa Mensal de Adesão">
+                        Monthly Joining Fee
+                    </h4>
+
+                    <p data-en="Join our professional TVDE driving network."
+                       data-pt="Junte-se à nossa rede profissional de motoristas TVDE.">
+                        Join our professional TVDE driving network.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- SECOND CARD -->
+
+            <div class="driving-offer-card driving-gift">
+
+                <div class="driving-offer-icon">
+                    <i class="fas fa-gift"></i>
+                </div>
+
+                <div class="driving-offer-content">
+
+                    <h3>€100</h3>
+
+                    <h4 data-en="Year-End Surprise Gift"
+                        data-pt="Presente Surpresa de Fim de Ano">
+                        Year-End Surprise Gift
+                    </h4>
+
+                    <p data-en="A special reward for our dedicated drivers."
+                       data-pt="Uma recompensa especial para os nossos motoristas dedicados.">
+                        A special reward for our dedicated drivers.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- THIRD CARD -->
+
+            <div class="driving-offer-card driving-vehicle">
+
+                <div class="driving-offer-icon">
+                    <i class="fas fa-car"></i>
+                </div>
+
+                <div class="driving-offer-content">
+
+                    <h3 data-en="Own Vehicle"
+                        data-pt="Veículo Próprio">
+                        Own Vehicle
+                    </h3>
+
+                    <h4 data-en="Commission-Based Opportunity"
+                        data-pt="Oportunidade à Base de Comissão">
+                        Commission-Based Opportunity
+                    </h4>
+
+                    <p data-en="Work with your own vehicle through a commission-based model."
+                       data-pt="Trabalhe com o seu próprio veículo através de um modelo baseado em comissão.">
+                        Work with your own vehicle through a commission-based model.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JOIN OUR TEAM BUTTON -->
+
+    <div class="join-driving-action">
+
+        <a href="contact-us.html"
+           class="join-driving-btn">
+
+            <i class="fas fa-users"></i>
+
+            <span data-en="JOIN OUR TEAM"
+                  data-pt="JUNTE-SE À NOSSA EQUIPA">
+                JOIN OUR TEAM
+            </span>
+
+            <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+
+    <!-- COMMON FOOTER AND COPYRIGHT -->
+
+    <div id="sf-shared-footer"></div>
+
+
+<!-- =====================================
+     COMMON WEBSITE LAYOUT SCRIPT
+===================================== -->
+
+<script>
+
+async function loadCompanyLayout() {
+
+    try {
+
+        const response = await fetch("index.html");
+
+        if (!response.ok) {
+
+            throw new Error("Unable to load index.html");
+        }
+
+        const source = await response.text();
+
+        const parser = new DOMParser();
+
+        const homePage = parser.parseFromString(
+            source,
+            "text/html"
+        );
+
+        const topBar =
+            homePage.querySelector(".top-bar");
+
+        const header =
+            homePage.querySelector(".header");
+
+        const footer =
+            homePage.querySelector(".site-footer");
+
+        const headerContainer =
+            document.getElementById("sf-shared-header");
+
+        const footerContainer =
+            document.getElementById("sf-shared-footer");
+
+        if (!topBar || !header || !footer) {
+
+            throw new Error("Original layout not found");
+        }
+
+        headerContainer.appendChild(topBar);
+        headerContainer.appendChild(header);
+
+
+        /* MOBILE MENU OVERLAY */
+
+        const mobileOverlay =
+            homePage.getElementById("mobileMenuOverlay");
+
+        if (
+            mobileOverlay &&
+            !document.getElementById("mobileMenuOverlay")
+        ) {
+
+            headerContainer.appendChild(mobileOverlay);
+        }
+
+
+        /* LOAD ORIGINAL FOOTER */
+
+        footerContainer.appendChild(footer);
+
+
+        /* LOAD COOKIE CONSENT BANNER */
+
+        const cookieBanner =
+            homePage.getElementById("cookieConsent");
+
+        if (cookieBanner) {
+
+            document.body.appendChild(cookieBanner);
+        }
+
+
+        /* CONNECT ORIGINAL NAVIGATION LINKS */
+
+        document.querySelectorAll(
+            "#sf-shared-header a, #sf-shared-footer a"
+        ).forEach(function(link) {
+
+            const href = link.getAttribute("href");
+
+            if (!href) return;
+
+            if (
+                href === "#cookie-settings" ||
+                href === "#"
+            ) {
+
+                return;
+            }
+
+
+            /* OUR SERVICES PAGE */
+
+            if (
+                href === "#services" ||
+                href === "index.html#services"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-services.html"
+                );
+
+                return;
+            }
+
+
+            /* OUR PROJECTS PAGE */
+
+            if (
+                href === "#projects" ||
+                href === "index.html#projects"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-projects.html"
+                );
+
+                return;
+            }
+
+
+            /* OUR TEAM PAGE */
+
+            if (
+                href === "#team" ||
+                href === "index.html#team"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-team.html"
+                );
+
+                return;
+            }
+
+
+            /* OTHER HOME PAGE LINKS */
+
+            if (href.startsWith("#")) {
+
+                link.setAttribute(
+                    "href",
+                    "index.html" + href
+                );
+            }
+
+        });
+
+
+        /* ACTIVE NAVIGATION PAGE */
+
+        const currentPage =
+            window.location.pathname
+                .split("/")
+                .pop() || "index.html";
+
+        document.querySelectorAll(
+            "#mainNavigation a"
+        ).forEach(function(link) {
+
+            link.classList.remove("active");
+            link.removeAttribute("aria-current");
+
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+
+                link.classList.add("active");
+
+                link.setAttribute(
+                    "aria-current",
+                    "page"
+                );
+            }
+
+        });
+
+
+        /* RESTORE LANGUAGE AND MOBILE MENU */
+
+        homePage.querySelectorAll("script")
+            .forEach(function(originalScript) {
+
+                const code = originalScript.textContent;
+
+                const languageScript =
+                    code.includes("websiteLanguage") &&
+                    code.includes("changeLanguage");
+
+                const mobileMenuScript =
+                    code.includes("mobileMenuToggle") &&
+                    code.includes("mobileMenuClose");
+
+                if (languageScript || mobileMenuScript) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = code;
+
+                    document.body.appendChild(newScript);
+                }
+
+            });
+
+
+        /* RESTORE COOKIE CONSENT SCRIPT */
+
+        homePage.querySelectorAll("script")
+            .forEach(function(oldScript) {
+
+                const scriptText =
+                    oldScript.textContent || "";
+
+                const isCookieScript =
+                    scriptText.includes(
+                        "COOKIE CONSENT FUNCTIONALITY"
+                    ) &&
+                    scriptText.includes(
+                        "sfCookieConsent"
+                    );
+
+                if (isCookieScript) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = scriptText
+
+                        .replace(
+                            /document\.addEventListener\s*\(\s*["']DOMContentLoaded["']\s*,\s*function\s*\(\s*\)\s*\{/,
+                            "(function () {"
+                        )
+
+                        .replace(
+                            /\}\s*\)\s*;\s*$/,
+                            "})();"
+                        );
+
+                    document.body.appendChild(newScript);
+                }
+
+            });
+
+
+        /* UPDATE PAGE TITLE AND LANGUAGE */
+
+        function updateTeamTitle() {
+
+            const language =
+                localStorage.getItem("websiteLanguage")
+                || "en";
+
+            document.documentElement.lang = language;
+
+           document.title =
+    language === "pt"
+    ? "A Nossa Equipa e Gestão - Silêncio Fértil, Lda."
+    : "Our Team & Management - Silêncio Fértil, Lda.";
+        }
+
+        updateTeamTitle();
+
+        document.querySelectorAll("[data-language]")
+            .forEach(function(button) {
+
+                button.addEventListener(
+                    "click",
+                    function() {
+
+                        setTimeout(updateTeamTitle, 0);
+                    }
+                );
+
+            });
+
+    } catch (error) {
+
+        console.error(error);
+
+        document.getElementById(
+            "sf-shared-header"
+        ).textContent =
+
+            "Unable to load company layout. Please open this page using Live Server.";
+    }
+}
+
+loadCompanyLayout();
+
+</script>
+
+
+<!-- =====================================
+     OUR TEAM REPEAT BANNER ANIMATION
+===================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const banner =
+        document.querySelector(".team-page-banner");
+
+    if (!banner) return;
+
+    if ("IntersectionObserver" in window) {
+
+        const observer = new IntersectionObserver(
+
+            function(entries) {
+
+                entries.forEach(function(entry) {
+
+                    entry.target.classList.toggle(
+
+                        "team-banner-visible",
+
+                        entry.isIntersecting &&
+                        entry.intersectionRatio >= 0.1
+                    );
+
+                });
+
+            },
+
+            {
+                threshold: 0.1
+            }
+
+        );
+
+        observer.observe(banner);
+
+    } else {
+
+        banner.classList.add("team-banner-visible");
+    }
+
+});
+
+</script>
+
+<script>
+
+/* =====================================
+   TEAM ICONS REPEAT SCROLL ANIMATION
+===================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const teamIcons =
+        document.querySelector(".team-intro-values");
+
+    if (!teamIcons) return;
+
+    if (!("IntersectionObserver" in window)) {
+
+        teamIcons.classList.add("team-icons-visible");
+        return;
+    }
+
+    const observer = new IntersectionObserver(
+
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (
+                    entry.isIntersecting &&
+                    entry.intersectionRatio >= 0.15
+                ) {
+
+                    teamIcons.classList.add(
+                        "team-icons-visible"
+                    );
+
+                } else {
+
+                    teamIcons.classList.remove(
+                        "team-icons-visible"
+                    );
+                }
+
+            });
+
+        },
+
+        {
+            threshold: 0.15
+        }
+
+    );
+
+    observer.observe(teamIcons);
+
+});
+
+</script>
+
+<!-- MANAGEMENT PHOTO SCROLL ANIMATION -->
+
+<script>
+(function () {
+
+    const section = document.querySelector(
+        ".management-section"
+    );
+
+    if (!section || !("IntersectionObserver" in window)) {
+        return;
+    }
+
+    const photos = section.querySelectorAll(
+        ".management-photo"
+    );
+
+    const observer = new IntersectionObserver(
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add(
+                        "photo-visible"
+                    );
+                } else {
+                    entry.target.classList.remove(
+                        "photo-visible"
+                    );
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.25
+        }
+    );
+
+    section.classList.add("photos-animation-ready");
+
+    photos.forEach(function (photo) {
+        observer.observe(photo);
+    });
+
+})();
+</script>
+
+<!-- OUR TEAM VALUES SCROLL ANIMATION -->
+
+<script>
+(function () {
+
+    const section = document.querySelector(
+        ".team-values-section"
+    );
+
+    if (!section || !("IntersectionObserver" in window)) {
+        return;
+    }
+
+    const photo = section.querySelector(
+        ".team-values-image"
+    );
+
+    const icons = section.querySelectorAll(
+        ".team-value-icon"
+    );
+
+    if (!photo) return;
+
+    icons.forEach(function (icon, index) {
+
+        icon.style.setProperty(
+            "--icon-delay",
+            (index * 0.25) + "s"
+        );
+
+    });
+
+    section.classList.add("values-animation-ready");
+
+    const observer = new IntersectionObserver(
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                const target = entry.target;
+
+                if (entry.isIntersecting) {
+
+                    if (target === photo.parentElement) {
+                        photo.classList.add("values-visible");
+
+                        icons.forEach(function (icon) {
+                            icon.classList.add("values-visible");
+                        });
+                    }
+
+                } else {
+
+                    photo.classList.remove("values-visible");
+
+                    icons.forEach(function (icon) {
+                        icon.classList.remove("values-visible");
+                    });
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.1
+        }
+    );
+
+    observer.observe(photo.parentElement);
+
+})();
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const joinSection = document.querySelector(
+        ".join-driving-section"
+    );
+
+    if (!joinSection) return;
+
+    const joinObserver = new IntersectionObserver(
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+                    joinSection.classList.add("join-animate");
+                } else {
+                    joinSection.classList.remove("join-animate");
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.15
+        }
+    );
+
+    joinObserver.observe(joinSection);
+
+});
+</script>
+
+
+</body>
+
+</html>

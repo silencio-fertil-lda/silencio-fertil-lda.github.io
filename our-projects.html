@@ -1,0 +1,3019 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Our Projects | Silêncio Fértil, Lda.</title>
+
+    <!-- SEO META DESCRIPTION -->
+
+<meta name="description"
+      content="Discover innovative digital projects by Silêncio Fértil, Lda., including the TVDE Exam App designed to support TVDE exam preparation, practice quizzes and digital learning in Portugal.">
+
+<!-- OPEN GRAPH SEO -->
+
+<meta property="og:type" content="website">
+
+<meta property="og:site_name"
+      content="Silêncio Fértil, Lda.">
+
+<meta property="og:title"
+      content="Our Projects | Silêncio Fértil, Lda.">
+
+<meta property="og:description"
+      content="Explore our innovative digital projects and the upcoming TVDE Exam App for exam preparation and learning in Portugal.">
+
+<meta property="og:locale" content="en_GB">
+
+<meta property="og:locale:alternate" content="pt_PT">
+
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon-logo.png">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* =====================================
+   OUR PROJECTS PAGE BANNER
+===================================== */
+
+.our-projects-page .projects-page-banner {
+
+    min-height: 420px;
+    padding: 35px 15px;
+
+   background-image: url("./images/projects-background.png") !important;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    overflow: hidden;
+}
+
+
+/* BANNER ICON */
+
+.projects-banner-icon {
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+
+    background: #315C43;
+    border: 2px solid #C5A45D;
+    color: #E5CD96;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.projects-banner-icon svg {
+
+    width: 40px;
+    height: 40px;
+}
+
+
+/* BANNER HEADING */
+
+.projects-page-banner h1 {
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(22px, 2.5vw, 34px);
+
+    color: #315C43;
+
+    margin: 5px 0 10px;
+
+    font-weight: bold;
+    line-height: 1.6;
+
+    text-shadow: none;
+}
+
+
+/* BREADCRUMB */
+
+.projects-page-breadcrumb {
+
+    background: #F5EBD7;
+
+    border: 1.5px solid #C5A45D;
+    border-radius: 40px;
+
+    padding: 9px 22px;
+
+    color: #315C43;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+    max-width: 100%;
+}
+
+.projects-page-breadcrumb a {
+
+    color: #315C43;
+    text-decoration: none;
+}
+
+.projects-page-breadcrumb a:hover {
+
+    text-decoration: underline;
+}
+
+.projects-breadcrumb-hyphen {
+
+    display: inline-block;
+    width: 8px;
+    height: 2px;
+    background: #315C43;
+    vertical-align: middle;
+    margin: 0 4px;
+}
+
+/* BANNER POSITION */
+
+.projects-banner-icon,
+.projects-page-banner h1,
+.projects-page-breadcrumb {
+
+    position: relative;
+
+    top: -20px;
+    left: -15px;
+}
+
+
+/* =====================================
+   REPEAT BANNER ANIMATION
+===================================== */
+
+.projects-page-banner.projects-visible
+.projects-banner-icon,
+
+.projects-page-banner.projects-visible h1,
+
+.projects-page-banner.projects-visible
+.projects-page-breadcrumb {
+
+    animation: projectsSlideRight 1.5s ease-out both;
+}
+
+@keyframes projectsSlideRight {
+
+    from {
+
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* =====================================
+   MOBILE BANNER RESPONSIVE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .our-projects-page .projects-page-banner {
+
+        min-height: 250px;
+
+        padding: 25px 15px;
+
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .projects-banner-icon {
+
+        width: 48px;
+        height: 48px;
+    }
+
+    .projects-banner-icon svg {
+
+        width: 30px;
+        height: 30px;
+    }
+
+.projects-page-banner h1 {
+
+    font-size: 22px;
+    color: #173D2C !important;
+    font-weight: 800;
+
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    -webkit-text-fill-color: #173D2C !important;
+
+    filter: none !important;
+}
+    
+    .projects-page-breadcrumb {
+
+        font-size: 11px;
+
+        padding: 9px 16px;
+    }
+
+    .projects-banner-icon,
+.projects-page-banner h1,
+.projects-page-breadcrumb {
+
+    position: relative;
+    top: -15px;
+    left: 35px !important;
+    right: auto !important;
+}
+}
+
+/* PROJECT BACKGROUND */
+
+.our-projects-page .projects-page-banner {
+
+    background-image: url("images/projects-background.png");
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .our-projects-page .projects-page-banner * {
+
+        animation: none !important;
+    }
+}
+
+/* DESKTOP BANNER RIGHT SIDE POSITION */
+
+@media (min-width: 801px) {
+
+    .our-projects-page .projects-banner-icon,
+    .our-projects-page .projects-page-banner h1,
+    .our-projects-page .projects-page-breadcrumb {
+
+        position: relative !important;
+        left: 40px !important;
+        right: auto !important;
+    }
+}
+
+/* PORTUGUESE MOBILE BANNER */
+
+@media (max-width: 800px) {
+
+    html[lang="pt"] .projects-page-banner h1 {
+
+        font-size: 18px !important;
+    }
+
+    html[lang="pt"] .projects-page-breadcrumb {
+
+        font-size: 10px !important;
+        padding: 8px 12px;
+    }
+}
+
+/* =================================
+   OUR PROJECTS INTRODUCTION
+================================= */
+
+.projects-intro-section {
+    width: 100%;
+    min-height: 480px;
+    box-sizing: border-box;
+
+    background-image: url("images/projects-intro-background.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.projects-intro-content {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.projects-intro-label {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #947025;
+    margin-bottom: 15px;
+}
+
+.projects-intro-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #315C43;
+    line-height: 1.3;
+    margin: 0 0 18px;
+}
+
+.projects-intro-divider {
+    width: 85px;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        #B59450,
+        #E5C778,
+        #B59450
+    );
+    border-radius: 5px;
+    margin: 0 auto 30px;
+}
+
+.projects-intro-content p {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.9;
+    color: #263D35;
+}
+
+.projects-intro-content p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   PROJECTS INTRO - MOBILE
+================================= */
+
+@media (max-width: 800px) {
+
+   .projects-intro-section {
+    min-height: auto;
+    padding: 65px 24px 110px;
+    background-position: center;
+    background-size: 100% 100%;
+}
+
+    .projects-intro-label {
+        font-size: 12px;
+        letter-spacing: 1.8px;
+        margin-bottom: 12px;
+    }
+
+    .projects-intro-content h2 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .projects-intro-divider {
+        width: 65px;
+        height: 3px;
+        margin-bottom: 22px;
+    }
+
+    .projects-intro-content p {
+        font-size: 15px;
+        line-height: 1.8;
+        margin-bottom: 18px;
+    }
+
+}
+
+/* =================================
+   TVDE EXAM APP - PROJECT OVERVIEW
+================================= */
+
+.tvde-project-section {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 190px 45px 210px;
+
+    background: #E1FFF8;
+}
+
+/* TOP TURQUOISE SILK WAVES */
+
+.tvde-wave-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    pointer-events: none;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 200' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk'%3E%3Cstop stop-color='%23008F91'/%3E%3Cstop offset='.5' stop-color='%236ADBCD'/%3E%3Cstop offset='1' stop-color='%23008F91'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 H1440 V120 C1040 230 480 0 0 160Z' fill='%236ADBCD'/%3E%3Cpath d='M0 0 H1440 V60 C1040 170 480 -60 0 100Z' fill='url(%23silk)'/%3E%3Cpath d='M0 100 C480 -60 1040 170 1440 60' fill='none' stroke='%23E1FFF8' stroke-width='3'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+/* BOTTOM TURQUOISE SILK WAVES */
+
+.tvde-wave-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    pointer-events: none;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 200' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk'%3E%3Cstop stop-color='%23008F91'/%3E%3Cstop offset='.5' stop-color='%236ADBCD'/%3E%3Cstop offset='1' stop-color='%23008F91'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 80 C480 -70 960 220 1440 40 V200 H0Z' fill='%236ADBCD'/%3E%3Cpath d='M0 140 C480 -10 960 280 1440 100 V200 H0Z' fill='url(%23silk)'/%3E%3Cpath d='M0 140 C480 -10 960 280 1440 100' fill='none' stroke='%23E1FFF8' stroke-width='3'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+/* MAIN CONTAINER */
+
+.tvde-project-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* PROJECT HEADING */
+
+.tvde-project-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.tvde-project-heading span {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #8B5748;
+    margin-bottom: 15px;
+}
+
+.tvde-project-heading h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #55382E;
+    margin: 0 0 18px;
+}
+
+.tvde-project-divider {
+    width: 85px;
+    height: 4px;
+    background: #AD7968;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+
+
+/* TWO COLUMN LAYOUT */
+
+.tvde-project-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+
+/* OFFICE PHOTO */
+
+.tvde-office-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+
+    box-shadow: 0 12px 30px
+        rgba(85, 56, 46, 0.15);
+}
+
+
+/* PROJECT DETAILS */
+
+.tvde-project-details {
+    text-align: center;
+}
+
+
+/* ORIGINAL CIRCLE LOGO */
+
+.tvde-project-logo {
+    width: 150px;
+    height: 150px;
+    display: block;
+
+    border-radius: 50%;
+    object-fit: contain;
+    background: #000000;
+
+    margin: 0 auto 25px;
+
+    box-shadow: 0 6px 18px
+        rgba(0, 0, 0, 0.18);
+}
+
+
+/* PROJECT CONTENT */
+
+.tvde-project-details h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #55382E;
+    margin: 0 0 20px;
+}
+
+.tvde-project-details p {
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.8;
+    color: #493D38;
+    margin: 0 0 18px;
+}
+
+
+/* =================================
+   TVDE PROJECT - MOBILE
+================================= */
+
+@media (max-width: 800px) {
+
+    .tvde-project-section {
+        padding: 130px 24px 150px;
+    }
+
+    .tvde-project-heading {
+        margin-bottom: 30px;
+    }
+
+    .tvde-project-heading span {
+        font-size: 12px;
+        letter-spacing: 1.8px;
+    }
+
+    .tvde-project-heading h2 {
+        font-size: 30px;
+    }
+
+    .tvde-project-divider {
+        width: 65px;
+        height: 3px;
+    }
+
+    .tvde-project-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .tvde-project-logo {
+        width: 125px;
+        height: 125px;
+    }
+
+    .tvde-project-details h3 {
+        font-size: 24px;
+    }
+
+    .tvde-project-details p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .tvde-wave-top {
+    height: 120px;
+    top: 0;
+    background-size: 100% 100%;
+}
+
+.tvde-wave-bottom {
+    height: 140px;
+    bottom: 0;
+    background-size: 100% 100%;
+}
+
+}
+
+/* TVDE PROJECT REPEAT ANIMATION */
+
+.tvde-project-section.tvde-animate .tvde-office-image {
+    animation: tvdeOfficeLeft 2.5s ease-out both;
+}
+
+.tvde-project-section.tvde-animate .tvde-project-logo {
+    animation: tvdeLogoRight 2.5s ease-out both;
+}
+
+/* OFFICE PHOTO FROM LEFT */
+
+@keyframes tvdeOfficeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* TVDE LOGO FROM RIGHT */
+
+@keyframes tvdeLogoRight {
+    from {
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .tvde-project-section.tvde-animate .tvde-office-image,
+    .tvde-project-section.tvde-animate .tvde-project-logo {
+        animation: none;
+    }
+}
+
+/* =====================================
+   TVDE EXAM APP FEATURES SECTION
+===================================== */
+
+.tvde-features {
+    position: relative;
+    overflow: hidden;
+    padding: 75px 6% 190px;
+
+    background-color: #f8f3e9;
+
+    background-image:
+        url("images/tvde-features-background.png");
+
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+
+
+/* MAIN CONTAINER */
+
+.tvde-features-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    position: relative;
+}
+
+
+/* SECTION HEADING */
+
+.tvde-features-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.tvde-features-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #a5874d;
+    margin-bottom: 12px;
+}
+
+.tvde-features-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #315c43;
+    line-height: 1.3;
+    margin: 0;
+}
+
+
+/* HEADING GOLD LINE */
+
+.tvde-features-line {
+    width: 65px;
+    height: 4px;
+    background: #b99a60;
+    border-radius: 5px;
+    margin: 16px auto 20px;
+}
+
+
+/* HEADING DESCRIPTION */
+
+.tvde-features-heading p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #344c43;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* FEATURES GRID */
+
+.tvde-features-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    max-width: 900px;
+    margin: 0 auto;
+
+    justify-items: center;
+    gap: 30px;
+}
+
+/* FEATURE CARD DESIGN */
+
+.tvde-feature-card {
+    position: relative;
+    box-sizing: border-box;
+
+    width: 100%;
+    max-width: 260px;
+    min-height: 310px;
+
+    padding: 35px 22px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    background: linear-gradient(
+        160deg,
+        #e7efe8,
+        #cddfd2
+    );
+
+    border: 1.5px solid #c5b083;
+
+    border-radius: 90px 90px 35px 35px;
+
+    box-shadow:
+        0 8px 20px rgba(49, 92, 67, 0.13);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+
+/* CARD HOVER EFFECT */
+
+.tvde-feature-card:hover {
+    transform: translateY(-7px);
+
+    border-color: #b99a60;
+
+    box-shadow:
+        0 12px 25px rgba(110, 88, 46, 0.17);
+}
+
+
+/* FEATURE ICON CIRCLE */
+
+.tvde-feature-icon {
+    width: 76px;
+    height: 76px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #416b50,
+        #254b37
+    );
+
+    border: 2px solid #c8ac75;
+    border-radius: 50%;
+
+    margin: 0 auto 20px;
+
+    box-shadow:
+        0 4px 10px rgba(49, 92, 67, 0.15);
+}
+
+
+/* FONT AWESOME ICONS */
+
+.tvde-feature-icon i {
+    font-size: 31px;
+    color: #f1dfb8;
+}
+
+
+/* ROAD SIGNS AND SYMBOLS ICONS */
+
+.tvde-feature-icon svg {
+    display: block;
+    width: 45px;
+    height: 45px;
+}
+
+
+/* CARD TITLE */
+
+.tvde-feature-card h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #315c43;
+
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.tvde-feature-card p {
+    font-size: 15px;
+    font-weight: 500;
+    color: #43564c;
+
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 992px) {
+
+    .tvde-features {
+        padding: 60px 5% 80px;
+    }
+
+    .tvde-features-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .tvde-features-heading h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .tvde-features {
+    padding: 50px 15px 170px;
+
+    background-size: 100% 100%;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+
+    .tvde-features-heading {
+        margin-bottom: 30px;
+    }
+
+    .tvde-features-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .tvde-features-heading h2 {
+        font-size: 25px;
+    }
+
+    .tvde-features-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .tvde-features-line {
+        width: 55px;
+        height: 4px;
+        margin: 12px auto 15px;
+    }
+
+    .tvde-features-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .tvde-feature-card {
+    width: 100%;
+    max-width: 180px;
+
+    padding: 28px 12px 22px;
+    min-height: 250px;
+
+    border-radius: 65px 65px 25px 25px;
+}
+
+    .tvde-feature-icon {
+        width: 58px;
+        height: 58px;
+        margin-bottom: 15px;
+    }
+
+    .tvde-feature-icon i {
+        font-size: 25px;
+    }
+
+    .tvde-feature-icon svg {
+        width: 35px;
+        height: 35px;
+    }
+
+    .tvde-feature-card h3 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .tvde-feature-card p {
+    font-size: 13px;
+    font-weight: 500;
+    color: #263d35;
+    line-height: 1.6;
+}
+}
+
+/* =====================================
+   TVDE FEATURES REPEAT SCROLL ANIMATION
+===================================== */
+
+.tvde-features.tvde-animation-ready
+.tvde-feature-card {
+    opacity: 0;
+}
+
+
+/* TOP THREE CARDS FROM LEFT */
+
+.tvde-features.tvde-animation-ready
+.tvde-feature-card.tvde-visible:nth-child(-n+3) {
+    animation: tvdeFeaturesLeft 2.5s ease-out both;
+}
+
+
+/* BOTTOM THREE CARDS FROM RIGHT */
+
+.tvde-features.tvde-animation-ready
+.tvde-feature-card.tvde-visible:nth-child(n+4) {
+    animation: tvdeFeaturesRight 2.5s ease-out both;
+}
+
+
+/* LEFT SIDE ANIMATION */
+
+@keyframes tvdeFeaturesLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* RIGHT SIDE ANIMATION */
+
+@keyframes tvdeFeaturesRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* MOBILE AND TABLET ANIMATION */
+
+@media (max-width: 992px) {
+
+    .tvde-features.tvde-animation-ready
+    .tvde-feature-card.tvde-visible:nth-child(odd) {
+        animation: tvdeFeaturesLeft 2.5s ease-out both;
+    }
+
+    .tvde-features.tvde-animation-ready
+    .tvde-feature-card.tvde-visible:nth-child(even) {
+        animation: tvdeFeaturesRight 2.5s ease-out both;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tvde-features.tvde-animation-ready
+    .tvde-feature-card {
+        opacity: 1 !important;
+        animation: none !important;
+        transform: none !important;
+    }
+
+}
+
+/* =================================
+   POSTS & REELS SECTION
+================================= */
+
+.project-media-section {
+    position: relative;
+    width: 100%;
+    padding: 65px 25px 70px;
+    background-image: url("images/posts-reels-background.png");
+    background-size: 100% 100%;
+    background-position: center top;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
+    overflow: hidden;
+    scroll-margin-top: 120px;
+}
+
+/* SECTION HEADING */
+
+.project-media-heading {
+    position: relative;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 40px;
+}
+
+.project-media-label {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #94743B;
+    margin-bottom: 12px;
+}
+
+.project-media-heading h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 0;
+}
+
+/* GOLDEN DIVIDER */
+
+.project-media-divider {
+    width: 85px;
+    height: 4px;
+    background: #B89A5D;
+    border-radius: 5px;
+    margin: 15px auto 20px;
+}
+
+.project-media-heading p {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.8;
+    color: #263D35;
+    margin: 0 auto;
+    max-width: 750px;
+}
+
+/* THREE MEDIA CARDS */
+
+.project-media-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+/* INDIVIDUAL CARD */
+
+.project-media-card {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    overflow: visible;
+    box-shadow: none;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+/* IMAGE & VIDEO PREVIEW */
+
+.project-media-preview {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    background: transparent;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-media-preview img,
+.project-media-preview video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* CARD CONTENT */
+
+.project-media-content {
+    text-align: center;
+    padding: 18px 8px 12px;
+}
+
+.project-media-content h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 0 0 8px;
+}
+
+.project-media-content p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #344C43;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .project-media-section {
+        padding: 50px 20px;
+    }
+
+    .project-media-grid {
+        gap: 18px;
+    }
+
+    .project-media-content h3 {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+.project-media-section {
+    padding: 50px 15px 170px;
+
+    background-image: url("images/posts-reels-background.png");
+
+    background-size: 100% 100%;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+
+    scroll-margin-top: 90px;
+}
+    .project-media-heading {
+        margin-bottom: 28px;
+    }
+
+    .project-media-label {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .project-media-heading h2 {
+        font-size: 29px;
+    }
+
+    .project-media-divider {
+        width: 65px;
+        height: 3px;
+        margin: 12px auto 15px;
+    }
+
+    .project-media-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .project-media-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        max-width: 290px;
+    }
+
+    .project-media-card {
+        padding: 0px;
+        border-radius: 0px;
+    }
+
+    .project-media-preview {
+    border-radius: 10px;
+}
+
+.project-media-card:first-child .project-media-preview {
+    aspect-ratio: auto;
+}
+
+.project-media-card:first-child .project-media-preview img {
+    width: 100%;
+    height: auto;
+}
+
+    .project-media-content {
+        padding: 15px 8px 10px;
+    }
+
+    .project-media-content h3 {
+        font-size: 19px;
+    }
+
+    .project-media-content p {
+        font-size: 13px;
+    }
+
+}
+
+/* REMOVE APP RECORDING BLACK BORDER */
+
+.project-media-card:nth-child(3) .project-media-preview {
+    overflow: hidden;
+}
+
+.project-media-card:nth-child(3) .project-media-preview video {
+    transform: scaleX(1.15);
+    transform-origin: center center;
+}
+
+/* =====================================
+   CONNECT WITH OUR PROJECT
+===================================== */
+
+.project-connect-section {
+    position: relative;
+    width: 100%;
+
+    padding: 85px 25px 100px;
+
+    background: linear-gradient(
+        135deg,
+        #FFF5ED 0%,
+        #FAE6D5 50%,
+        #F4D4B8 100%
+    );
+
+    box-sizing: border-box;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* =====================================
+   TOP AND BOTTOM CURVED WAVES
+===================================== */
+
+.project-connect-section::before,
+.project-connect-section::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    width: 100%;
+    height: 85px;
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* TOP WAVES */
+
+.project-connect-section::before {
+    top: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath fill='%23F1C9A8' d='M0 0H1440V30C1200 100 1000 0 720 40S240 110 0 45Z'/%3E%3Cpath fill='%23E8B58E' fill-opacity='.65' d='M0 0H1440V12C1200 65 1000 0 720 18S240 75 0 22Z'/%3E%3C/svg%3E");
+}
+
+/* BOTTOM WAVES */
+
+.project-connect-section::after {
+    bottom: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath fill='%23F1C9A8' d='M0 35C260 -35 400 95 740 40S1160 -15 1440 35V100H0Z'/%3E%3Cpath fill='%23E9B990' d='M0 65C280 0 460 120 760 65S1200 15 1440 65V100H0Z'/%3E%3C/svg%3E");
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.project-connect-heading {
+    position: relative;
+    text-align: center;
+
+    max-width: 850px;
+    margin: 0 auto 35px;
+}
+
+.project-connect-label {
+    display: inline-block;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    color: #94743B;
+    margin-bottom: 12px;
+}
+
+.project-connect-heading h2 {
+    font-size: 38px;
+    font-weight: 700;
+
+    color: #315C43;
+    margin: 0;
+}
+
+.project-connect-line {
+    width: 85px;
+    height: 4px;
+
+    background: #B89A5D;
+    border-radius: 5px;
+
+    margin: 15px auto 20px;
+}
+
+.project-connect-heading p {
+    max-width: 750px;
+    margin: 0 auto;
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.8;
+
+    color: #344C43;
+}
+
+/* =====================================
+   SOCIAL MEDIA GRID
+===================================== */
+
+.project-connect-grid {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+    max-width: 800px;
+
+    margin: 0 auto;
+}
+
+/* TRANSPARENT CARDS */
+
+.project-connect-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    padding: 20px 15px;
+
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* ICON AND WORDING */
+
+.project-connect-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   SOCIAL MEDIA ICONS
+===================================== */
+
+.project-connect-section .project-connect-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+    flex-shrink: 0;
+
+    color: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.project-connect-section .project-connect-icon svg {
+    display: block;
+
+    width: 36px;
+    height: 36px;
+
+    margin: 0;
+    padding: 0;
+
+    flex-shrink: 0;
+}
+
+/* FACEBOOK ICON */
+
+.project-connect-section .pc-facebook {
+    background: #1877F2;
+}
+
+/* INSTAGRAM ICON */
+
+.project-connect-section .pc-instagram {
+    background: linear-gradient(
+        45deg,
+        #FEDA75,
+        #FA7E1E,
+        #D62976,
+        #962FBF,
+        #4F5BD5
+    );
+}
+
+/* =====================================
+   SOCIAL MEDIA WORDING
+===================================== */
+
+.project-connect-text {
+    text-align: left;
+    min-width: 0;
+}
+
+.project-connect-text h3 {
+    font-size: 25px;
+    font-weight: 700;
+
+    color: #315C43;
+    margin: 0 0 7px;
+}
+
+.project-connect-text p {
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #555555;
+    margin: 0;
+
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   FOLLOW US BUTTONS
+===================================== */
+
+.project-connect-section .project-connect-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+
+    gap: 12px;
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 30px;
+
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+
+    text-decoration: none;
+    box-sizing: border-box;
+
+    transition: filter 0.3s ease,
+                transform 0.3s ease;
+}
+
+.project-connect-section .pc-facebook-btn {
+    background: #1877F2;
+}
+
+.project-connect-section .pc-instagram-btn {
+    background: #C13584;
+}
+
+.project-connect-section .project-connect-btn:hover {
+    color: #FFFFFF;
+    filter: brightness(0.9);
+    transform: translateY(-3px);
+}
+
+.project-connect-section .project-connect-btn:focus-visible {
+    outline: 3px solid #315C43;
+    outline-offset: 4px;
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .project-connect-section {
+        padding: 65px 15px 80px;
+    }
+
+    .project-connect-section::before,
+    .project-connect-section::after {
+        height: 55px;
+    }
+
+    .project-connect-heading {
+        margin-bottom: 25px;
+    }
+
+    .project-connect-label {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .project-connect-heading h2 {
+        font-size: 27px;
+    }
+
+    .project-connect-line {
+        width: 65px;
+        height: 3px;
+        margin: 12px auto 15px;
+    }
+
+    .project-connect-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .project-connect-grid {
+        grid-template-columns: 1fr;
+        max-width: 330px;
+        gap: 20px;
+    }
+
+    .project-connect-card {
+        padding: 15px 10px;
+    }
+
+    .project-connect-info {
+        gap: 14px;
+        margin-bottom: 18px;
+    }
+
+    .project-connect-section .project-connect-icon {
+        width: 55px;
+        height: 55px;
+        border-radius: 12px;
+    }
+
+    .project-connect-section .project-connect-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .project-connect-text h3 {
+        font-size: 21px;
+    }
+
+    .project-connect-text p {
+        font-size: 13px;
+    }
+
+    .project-connect-section .project-connect-btn {
+        width: 150px;
+        font-size: 14px;
+        padding: 11px 20px;
+    }
+}
+
+/* END CONNECT WITH OUR PROJECT CSS */
+
+/* =====================================
+   CONNECT PROJECT ICON ANIMATION
+===================================== */
+
+/* FACEBOOK ICON FROM LEFT */
+
+#connect-project .pc-facebook.pc-icon-show {
+    animation: pcFacebookSlide 2.5s ease both;
+}
+
+/* INSTAGRAM ICON FROM RIGHT */
+
+#connect-project .pc-instagram.pc-icon-show {
+    animation: pcInstagramSlide 2.5s ease both;
+}
+
+@keyframes pcFacebookSlide {
+
+    from {
+        opacity: 0;
+        transform: translateX(-100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes pcInstagramSlide {
+
+    from {
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #connect-project .pc-icon-show {
+        animation: none !important;
+    }
+}
+
+/* END CONNECT PROJECT ANIMATION */
+
+</style>
+
+</head>
+
+
+<body class="our-projects-page">
+
+
+    <!-- COMMON TOP BAR AND HEADER -->
+
+    <div id="sf-shared-header"></div>
+
+
+    <!-- OUR PROJECTS MAIN CONTENT -->
+
+    <main class="projects-page-main">
+
+
+        <!-- OUR PROJECTS BANNER -->
+
+        <section class="projects-page-banner">
+
+
+            <!-- PROJECT BANNER ICON -->
+
+            <div class="projects-banner-icon">
+
+                <svg viewBox="0 0 100 90"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="3"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <rect x="12"
+                          y="18"
+                          width="76"
+                          height="58"
+                          rx="6"/>
+
+                    <path d="M12 32H88
+                             M28 46H43V61H28Z
+                             M54 46H73
+                             M54 56H73
+                             M54 66H66"/>
+
+                </svg>
+
+            </div>
+
+
+            <!-- BANNER HEADING -->
+
+            <h1 data-en="Our Projects"
+                data-pt="Os Nossos Projetos">
+
+                Our Projects
+
+            </h1>
+
+
+            <!-- BREADCRUMB -->
+
+            <div class="projects-page-breadcrumb">
+
+                <a href="index.html"
+                   data-en="HOME"
+                   data-pt="INÍCIO">
+
+                    HOME
+
+                </a>
+
+                <span class="projects-breadcrumb-hyphen"></span>
+
+                <span data-en="OUR PROJECTS"
+                      data-pt="OS NOSSOS PROJETOS">
+
+                    OUR PROJECTS
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- END OUR PROJECTS BANNER -->
+
+        <!-- OUR PROJECTS INTRODUCTION -->
+
+<section class="projects-intro-section">
+
+  <div class="projects-intro-content">
+
+    <span class="projects-intro-label"
+          data-en="INNOVATION & DEVELOPMENT"
+          data-pt="INOVAÇÃO E DESENVOLVIMENTO">
+      INNOVATION & DEVELOPMENT
+    </span>
+
+    <h2 data-en="Turning Ideas into Reality"
+        data-pt="Transformar Ideias em Realidade">
+      Turning Ideas into Reality
+    </h2>
+
+    <div class="projects-intro-divider"></div>
+
+    <p data-en="At Silêncio Fértil, Lda., we believe in transforming innovative ideas into meaningful digital solutions. Our projects focus on education, technology, accessibility and practical solutions designed to simplify everyday life."
+       data-pt="Na Silêncio Fértil, Lda., acreditamos na transformação de ideias inovadoras em soluções digitais com valor. Os nossos projetos centram-se na educação, tecnologia, acessibilidade e soluções práticas destinadas a simplificar o dia a dia.">
+
+      At Silêncio Fértil, Lda., we believe in transforming innovative ideas into meaningful digital solutions. Our projects focus on education, technology, accessibility and practical solutions designed to simplify everyday life.
+
+    </p>
+
+    <p data-en="We are committed to developing new opportunities, supporting personal and professional growth, and creating lasting value through innovation and continuous development."
+       data-pt="Estamos empenhados em desenvolver novas oportunidades, apoiar o crescimento pessoal e profissional e criar valor duradouro através da inovação e do desenvolvimento contínuo.">
+
+      We are committed to developing new opportunities, supporting personal and professional growth, and creating lasting value through innovation and continuous development.
+
+    </p>
+
+  </div>
+
+</section>
+
+<!-- TVDE EXAM APP - PROJECT OVERVIEW -->
+
+<section class="tvde-project-section" id="tvde-project-overview">
+
+  <div class="tvde-wave-top"></div>
+  <div class="tvde-wave-bottom"></div>
+
+  <div class="tvde-project-container">
+
+    <div class="tvde-project-heading">
+
+      <span data-en="OUR DIGITAL PROJECT"
+            data-pt="O NOSSO PROJETO DIGITAL">
+        OUR DIGITAL PROJECT
+      </span>
+
+      <h2>TVDE Exam App</h2>
+
+      <div class="tvde-project-divider"></div>
+
+    </div>
+
+    <div class="tvde-project-layout">
+
+      <!-- PROJECT OFFICE PHOTO -->
+
+      <div class="tvde-office-image">
+
+        <img src="images/tvde-project-final.png"
+             alt="TVDE Exam App Project Office">
+
+      </div>
+
+      <!-- PROJECT LOGO AND CONTENT -->
+
+      <div class="tvde-project-details">
+
+        <img src="images/tvde_logo.png"
+             class="tvde-project-logo"
+             alt="TVDE Exam Preparation">
+
+        <h3 data-en="Project Overview"
+            data-pt="Visão Geral do Projeto">
+          Project Overview
+        </h3>
+
+        <p data-en="TVDE Exam App is an educational digital project developed by Silêncio Fértil, Lda., designed to help aspiring TVDE drivers prepare for their examination in Portugal."
+           data-pt="A TVDE Exam App é um projeto educativo digital desenvolvido pela Silêncio Fértil, Lda., destinado a ajudar os futuros motoristas TVDE a prepararem-se para o exame em Portugal.">
+
+          TVDE Exam App is an educational digital project developed by Silêncio Fértil, Lda., designed to help aspiring TVDE drivers prepare for their examination in Portugal.
+
+        </p>
+
+        <p data-en="Our aim is to make exam preparation simple, accessible and effective through structured study materials and practice tools in English and Portuguese."
+           data-pt="O nosso objetivo é tornar a preparação para o exame simples, acessível e eficaz, através de materiais de estudo estruturados e ferramentas de prática em inglês e português.">
+
+          Our aim is to make exam preparation simple, accessible and effective through structured study materials and practice tools in English and Portuguese.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TVDE EXAM APP FEATURES -->
+
+<section class="tvde-features" id="tvde-features">
+
+    <div class="tvde-features-container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="tvde-features-heading">
+
+            <span class="tvde-features-label"
+                  data-en="EXPLORE OUR APP"
+                  data-pt="EXPLORE A NOSSA APP">
+                EXPLORE OUR APP
+            </span>
+
+            <h2 data-en="TVDE Exam App Features"
+                data-pt="Funcionalidades da TVDE Exam App">
+                TVDE Exam App Features
+            </h2>
+
+            <div class="tvde-features-line"></div>
+
+            <p data-en="Learn, practise and prepare with confidence through our dedicated TVDE learning platform."
+               data-pt="Aprenda, pratique e prepare-se com confiança através da nossa plataforma de aprendizagem TVDE.">
+                Learn, practise and prepare with confidence
+                through our dedicated TVDE learning platform.
+            </p>
+
+        </div>
+
+        <!-- FEATURES CARDS -->
+
+        <div class="tvde-features-grid">
+
+            <!-- STUDY NOTES -->
+
+            <div class="tvde-feature-card">
+
+                <div class="tvde-feature-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <h3 data-en="Study Notes"
+                    data-pt="Notas de Estudo">
+                    Study Notes
+                </h3>
+
+                <p data-en="Explore structured study materials designed to make TVDE learning easier."
+                   data-pt="Explore materiais de estudo estruturados para facilitar a aprendizagem TVDE.">
+                    Explore structured study materials
+                    designed to make TVDE learning easier.
+                </p>
+
+            </div>
+
+            <!-- PRACTICE QUIZ -->
+
+            <div class="tvde-feature-card">
+
+                <div class="tvde-feature-icon">
+                    <i class="fa-solid fa-list-check"></i>
+                </div>
+
+                <h3 data-en="Practice Quiz"
+                    data-pt="Questionários de Prática">
+                    Practice Quiz
+                </h3>
+
+                <p data-en="Test your knowledge and improve your understanding with interactive practice questions."
+                   data-pt="Teste os seus conhecimentos e melhore a sua compreensão com perguntas interativas.">
+                    Test your knowledge and improve your
+                    understanding with interactive practice
+                    questions.
+                </p>
+
+            </div>
+
+            <!-- ROAD SIGNS -->
+
+            <div class="tvde-feature-card">
+
+                <div class="tvde-feature-icon">
+
+                    <svg viewBox="0 0 64 64"
+                         aria-hidden="true">
+
+                        <path d="M32 7 L59 54 H5 Z"
+                              fill="#ffffff"
+                              stroke="#C83D3D"
+                              stroke-width="5"
+                              stroke-linejoin="round"/>
+
+                        <path d="M32 22 V37"
+                              stroke="#263D35"
+                              stroke-width="5"
+                              stroke-linecap="round"/>
+
+                        <circle cx="32" cy="45"
+                                r="2.8"
+                                fill="#263D35"/>
+
+                    </svg>
+
+                </div>
+
+                <h3 data-en="Road Signs"
+                    data-pt="Sinais de Trânsito">
+                    Road Signs
+                </h3>
+
+                <p data-en="Learn essential road signs and understand their meanings for safe driving."
+                   data-pt="Aprenda os principais sinais de trânsito e compreenda os seus significados para uma condução segura.">
+                    Learn essential road signs and
+                    understand their meanings for safe driving.
+                </p>
+
+            </div>
+
+            <!-- ROAD SYMBOLS -->
+
+            <div class="tvde-feature-card">
+
+                <div class="tvde-feature-icon">
+
+                    <svg viewBox="0 0 64 64"
+                         aria-hidden="true">
+
+                        <circle cx="32" cy="32" r="26"
+                                fill="#2867A5"
+                                stroke="#ffffff"
+                                stroke-width="3"/>
+
+                        <path d="M32 48 V17
+                                 M21 28 L32 17 L43 28"
+                              fill="none"
+                              stroke="#ffffff"
+                              stroke-width="5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                    </svg>
+
+                </div>
+
+                <h3 data-en="Road Symbols"
+                    data-pt="Símbolos Rodoviários">
+                    Road Symbols
+                </h3>
+
+                <p data-en="Recognise important road symbols and strengthen your understanding of traffic information."
+                   data-pt="Reconheça símbolos rodoviários importantes e melhore a sua compreensão das informações de trânsito.">
+                    Recognise important road symbols
+                    and strengthen your understanding
+                    of traffic information.
+                </p>
+
+            </div>
+
+            <!-- TVDE RULES -->
+
+            <div class="tvde-feature-card">
+
+                <div class="tvde-feature-icon">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+
+                <h3 data-en="TVDE Rules"
+                    data-pt="Regras TVDE">
+                    TVDE Rules
+                </h3>
+
+                <p data-en="Understand essential TVDE regulations and professional responsibilities in Portugal."
+                   data-pt="Compreenda as principais regras TVDE e as responsabilidades profissionais em Portugal.">
+                    Understand essential TVDE regulations
+                    and professional responsibilities
+                    in Portugal.
+                </p>
+
+            </div>
+
+            <!-- EXAM PREPARATION -->
+
+            <div class="tvde-feature-card">
+
+                <div class="tvde-feature-icon">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                </div>
+
+                <h3 data-en="Exam Preparation"
+                    data-pt="Preparação para o Exame">
+                    Exam Preparation
+                </h3>
+
+                <p data-en="Prepare for your TVDE examination with focused revision and greater confidence."
+                   data-pt="Prepare-se para o exame TVDE com uma revisão direcionada e maior confiança.">
+                    Prepare for your TVDE examination
+                    with focused revision and greater
+                    confidence.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- POSTS & REELS SECTION -->
+<section class="project-media-section" id="posts-reels">
+
+    <div class="project-media-heading">
+
+        <span class="project-media-label"
+              data-en="EXPLORE OUR PROJECT"
+              data-pt="EXPLORE O NOSSO PROJETO">
+            EXPLORE OUR PROJECT
+        </span>
+
+        <h2 data-en="Posts & Reels"
+            data-pt="Publicações e Reels">
+            Posts & Reels
+        </h2>
+
+        <div class="project-media-divider"></div>
+
+        <p data-en="Discover our latest posts, promotional videos and a closer look at the TVDE Exam App."
+           data-pt="Descubra as nossas últimas publicações, vídeos promocionais e conheça melhor a aplicação TVDE Exam App.">
+            Discover our latest posts, promotional videos
+            and a closer look at the TVDE Exam App.
+        </p>
+
+    </div>
+
+    <div class="project-media-grid">
+
+        <!-- CARD 1: ROAD SIGN QUIZ -->
+        <div class="project-media-card">
+
+            <div class="project-media-preview">
+
+                <img src="images/tvde-road-sign-quiz.png"
+                     alt="TVDE Road Sign Quiz"
+                     loading="lazy">
+
+            </div>
+
+            <div class="project-media-content">
+
+                <h3 data-en="Road Sign Quiz"
+                    data-pt="Quiz de Sinais de Trânsito">
+                    Road Sign Quiz
+                </h3>
+
+                <p data-en="Educational Post"
+                   data-pt="Publicação Educativa">
+                    Educational Post
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2: COMING SOON VIDEO -->
+        <div class="project-media-card">
+
+            <div class="project-media-preview">
+
+                <video controls playsinline preload="metadata">
+
+                    <source src="images/tvde-coming-soon.mp4"
+                            type="video/mp4">
+
+                </video>
+
+            </div>
+
+            <div class="project-media-content">
+
+                <h3 data-en="Coming Soon"
+                    data-pt="Brevemente">
+                    Coming Soon
+                </h3>
+
+                <p data-en="Promotional Video"
+                   data-pt="Vídeo Promocional">
+                    Promotional Video
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3: APP DEMONSTRATION -->
+        <div class="project-media-card">
+
+            <div class="project-media-preview">
+
+                <video controls playsinline preload="metadata">
+
+                    <source src="images/tvde-app-recording.mp4"
+                            type="video/mp4">
+
+                </video>
+
+            </div>
+
+            <div class="project-media-content">
+
+                <h3 data-en="App Demonstration"
+                    data-pt="Demonstração da Aplicação">
+                    App Demonstration
+                </h3>
+
+                <p data-en="Original App Recording"
+                   data-pt="Gravação Original da Aplicação">
+                    Original App Recording
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- END POSTS & REELS SECTION -->
+
+<!-- =====================================
+     CONNECT WITH OUR PROJECT
+====================================== -->
+
+<section class="project-connect-section" id="connect-project">
+
+    <div class="project-connect-heading">
+
+        <span class="project-connect-label"
+              data-en="STAY CONNECTED"
+              data-pt="MANTENHA-SE LIGADO">
+            STAY CONNECTED
+        </span>
+
+        <h2 data-en="Connect With Our Project"
+            data-pt="Conecte-se com o Nosso Projeto">
+            Connect With Our Project
+        </h2>
+
+        <div class="project-connect-line"></div>
+
+        <p data-en="Follow our journey and stay updated with our latest news, learning content and project announcements."
+           data-pt="Acompanhe o nosso percurso e fique a par das últimas novidades, conteúdos educativos e anúncios do projeto.">
+
+            Follow our journey and stay updated with our latest news,
+            learning content and project announcements.
+
+        </p>
+
+    </div>
+
+    <div class="project-connect-grid">
+
+        <!-- FACEBOOK -->
+
+        <div class="project-connect-card">
+
+            <div class="project-connect-info">
+
+                <div class="project-connect-icon pc-facebook">
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <path fill="currentColor"
+                              d="M14 24V13h3.7l.6-4.3H14V6c0-1.3.4-2.2 2.2-2.2h2.3V0.2C18.1.1 16.7 0 15.1 0 11.7 0 9.4 2.1 9.4 5.9v2.8H5.6V13h3.8v11z"/>
+
+                    </svg>
+
+                </div>
+
+                <div class="project-connect-text">
+                    <h3>Facebook</h3>
+                    <p>TVDE Exam Portugal</p>
+                </div>
+
+            </div>
+
+            <a href="https://www.facebook.com/TVDEExamPortugal"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-connect-btn pc-facebook-btn">
+
+                <span data-en="Follow Us"
+                      data-pt="Siga-nos">
+                    Follow Us
+                </span>
+
+                <span aria-hidden="true">→</span>
+
+            </a>
+
+        </div>
+
+        <!-- INSTAGRAM -->
+
+        <div class="project-connect-card">
+
+            <div class="project-connect-info">
+
+                <div class="project-connect-icon pc-instagram">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="2"
+                         aria-hidden="true">
+
+                        <rect x="2" y="2"
+                              width="20" height="20"
+                              rx="6"/>
+
+                        <circle cx="12" cy="12" r="4.5"/>
+
+                        <circle cx="18" cy="6" r="1"
+                                fill="currentColor"
+                                stroke="none"/>
+
+                    </svg>
+
+                </div>
+
+                <div class="project-connect-text">
+                    <h3>Instagram</h3>
+                    <p>tvde_exam_portugal</p>
+                </div>
+
+            </div>
+
+            <a href="https://www.instagram.com/tvde_exam_portugal"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-connect-btn pc-instagram-btn">
+
+                <span data-en="Follow Us"
+                      data-pt="Siga-nos">
+                    Follow Us
+                </span>
+
+                <span aria-hidden="true">→</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- END CONNECT WITH OUR PROJECT -->
+
+    </main>
+
+
+    <!-- COMMON FOOTER AND COPYRIGHT -->
+
+    <div id="sf-shared-footer"></div>
+
+
+
+    <!-- =====================================
+         COMMON WEBSITE LAYOUT SCRIPT
+    ====================================== -->
+
+<script>
+
+async function loadCompanyLayout() {
+
+    try {
+
+        const response =
+            await fetch("index.html");
+
+        if (!response.ok) {
+
+            throw new Error(
+                "Unable to load index.html"
+            );
+
+        }
+
+        const source =
+            await response.text();
+
+        const parser =
+            new DOMParser();
+
+        const homePage =
+            parser.parseFromString(
+                source,
+                "text/html"
+            );
+
+        const topBar =
+            homePage.querySelector(".top-bar");
+
+        const header =
+            homePage.querySelector(".header");
+
+        const footer =
+            homePage.querySelector(".site-footer");
+
+        const headerContainer =
+            document.getElementById(
+                "sf-shared-header"
+            );
+
+        const footerContainer =
+            document.getElementById(
+                "sf-shared-footer"
+            );
+
+        if (!topBar || !header || !footer) {
+
+            throw new Error(
+                "Original layout not found"
+            );
+
+        }
+
+        headerContainer.appendChild(topBar);
+
+        headerContainer.appendChild(header);
+
+
+        /* MOBILE MENU OVERLAY */
+
+        const mobileOverlay =
+            homePage.getElementById(
+                "mobileMenuOverlay"
+            );
+
+        if (
+
+            mobileOverlay &&
+            !document.getElementById(
+                "mobileMenuOverlay"
+            )
+
+        ) {
+
+            headerContainer.appendChild(
+                mobileOverlay
+            );
+
+        }
+
+
+        /* LOAD ORIGINAL FOOTER */
+
+        footerContainer.appendChild(footer);
+
+
+        /* LOAD ORIGINAL COOKIE CONSENT BANNER */
+
+        const cookieBanner =
+            homePage.getElementById(
+                "cookieConsent"
+            );
+
+        if (cookieBanner) {
+
+            document.body.appendChild(
+                cookieBanner
+            );
+
+        }
+
+
+        /* CONNECT ORIGINAL NAVIGATION LINKS */
+
+        document.querySelectorAll(
+
+            "#sf-shared-header a, #sf-shared-footer a"
+
+        ).forEach(function(link) {
+
+            const href =
+                link.getAttribute("href");
+
+            if (!href) return;
+
+
+            /* KEEP COOKIE SETTINGS */
+
+            if (
+
+                href === "#cookie-settings" ||
+                href === "#"
+
+            ) {
+
+                return;
+
+            }
+
+
+            /* CONNECT OUR SERVICES PAGE */
+
+            if (
+
+                href === "#services" ||
+                href === "index.html#services"
+
+            ) {
+
+                link.setAttribute(
+
+                    "href",
+                    "our-services.html"
+
+                );
+
+                return;
+
+            }
+
+
+            /* CONNECT OUR PROJECTS PAGE */
+
+            if (
+
+                href === "#projects" ||
+                href === "index.html#projects"
+
+            ) {
+
+                link.setAttribute(
+
+                    "href",
+                    "our-projects.html"
+
+                );
+
+                return;
+
+            }
+
+
+            /* CONNECT OTHER HOME PAGE LINKS */
+
+            if (href.startsWith("#")) {
+
+                link.setAttribute(
+
+                    "href",
+                    "index.html" + href
+
+                );
+
+            }
+
+        });
+
+
+        /* ACTIVE NAVIGATION PAGE */
+
+        const currentPage =
+
+            window.location.pathname
+                .split("/")
+                .pop()
+
+            || "index.html";
+
+        document.querySelectorAll(
+
+            "#mainNavigation a"
+
+        ).forEach(function(link) {
+
+            link.classList.remove("active");
+
+            link.removeAttribute("aria-current");
+
+            const href =
+                link.getAttribute("href");
+
+            if (href === currentPage) {
+
+                link.classList.add("active");
+
+                link.setAttribute(
+
+                    "aria-current",
+                    "page"
+
+                );
+
+            }
+
+        });
+
+
+        /* RESTORE LANGUAGE AND MOBILE MENU */
+
+        homePage.querySelectorAll("script")
+
+            .forEach(function(originalScript) {
+
+                const code =
+                    originalScript.textContent;
+
+                const languageScript =
+
+                    code.includes("websiteLanguage") &&
+                    code.includes("changeLanguage");
+
+                const mobileMenuScript =
+
+                    code.includes("mobileMenuToggle") &&
+                    code.includes("mobileMenuClose");
+
+                if (
+
+                    languageScript ||
+                    mobileMenuScript
+
+                ) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = code;
+
+                    document.body.appendChild(
+                        newScript
+                    );
+
+                }
+
+            });
+
+
+        /* RESTORE COOKIE CONSENT SCRIPT */
+
+        homePage.querySelectorAll("script")
+
+            .forEach(function(oldScript) {
+
+                const scriptText =
+                    oldScript.textContent || "";
+
+                const isCookieScript =
+
+                    scriptText.includes(
+                        "COOKIE CONSENT FUNCTIONALITY"
+                    ) &&
+
+                    scriptText.includes(
+                        "sfCookieConsent"
+                    );
+
+                if (isCookieScript) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = scriptText
+
+                        .replace(
+
+                            /document\.addEventListener\s*\(\s*["']DOMContentLoaded["']\s*,\s*function\s*\(\s*\)\s*\{/,
+
+                            "(function () {"
+
+                        )
+
+                        .replace(
+
+                            /\}\s*\)\s*;\s*$/,
+
+                            "})();"
+
+                        );
+
+                    document.body.appendChild(
+                        newScript
+                    );
+
+                }
+
+            });
+
+
+        /* UPDATE PAGE TITLE AND LANGUAGE */
+
+        function updateProjectsTitle() {
+
+            const language =
+
+                localStorage.getItem(
+                    "websiteLanguage"
+                )
+
+                || "en";
+
+            document.documentElement.lang =
+                language;
+
+            document.title =
+
+                language === "pt"
+
+                ? "Os Nossos Projetos – Silêncio Fértil, Lda."
+
+                : "Our Projects – Silêncio Fértil, Lda.";
+
+        }
+
+        updateProjectsTitle();
+
+        document.querySelectorAll(
+
+            "[data-language]"
+
+        ).forEach(function(button) {
+
+            button.addEventListener(
+
+                "click",
+
+                function() {
+
+                    setTimeout(
+                        updateProjectsTitle,
+                        0
+                    );
+
+                }
+
+            );
+
+        });
+
+    } catch (error) {
+
+        console.error(error);
+
+        document.getElementById(
+
+            "sf-shared-header"
+
+        ).textContent =
+
+            "Unable to load company layout. Please open this page using Live Server.";
+
+    }
+
+}
+
+loadCompanyLayout();
+
+</script>
+
+
+
+<!-- =====================================
+     OUR PROJECTS REPEAT BANNER ANIMATION
+===================================== -->
+
+<script>
+
+const banner =
+    document.querySelector(".projects-page-banner");
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(
+
+        entries => {
+
+            entries.forEach(entry => {
+
+                entry.target.classList.toggle(
+
+                    "projects-visible",
+
+                    entry.isIntersecting
+
+                );
+
+            });
+
+        },
+
+        {
+
+            threshold: 0.1
+
+        }
+
+    );
+
+    observer.observe(banner);
+
+} else {
+
+    banner.classList.add("projects-visible");
+
+}
+
+</script>
+
+<script>
+
+/* =====================================
+   TVDE PROJECT OVERVIEW REPEAT ANIMATION
+===================================== */
+
+(() => {
+
+    const projectSection =
+        document.querySelector(".tvde-project-section");
+
+    if (!projectSection) return;
+
+    if ("IntersectionObserver" in window) {
+
+        const projectObserver =
+            new IntersectionObserver((entries) => {
+
+                entries.forEach((entry) => {
+
+                    entry.target.classList.toggle(
+                        "tvde-animate",
+                        entry.isIntersecting
+                    );
+
+                });
+
+            }, {
+                threshold: 0.1
+            });
+
+        projectObserver.observe(projectSection);
+
+    } else {
+
+        projectSection.classList.add("tvde-animate");
+
+    }
+
+})();
+
+
+/* =====================================
+   TVDE FEATURES REPEAT SCROLL ANIMATION
+===================================== */
+
+(() => {
+
+    const featuresSection =
+        document.querySelector(".tvde-features");
+
+    if (!featuresSection) return;
+
+    const cards =
+        featuresSection.querySelectorAll(
+            ".tvde-feature-card"
+        );
+
+    featuresSection.classList.add(
+        "tvde-animation-ready"
+    );
+
+    function checkFeaturesAnimation() {
+
+        const screenHeight = window.innerHeight;
+
+        cards.forEach((card) => {
+
+            const rect =
+                card.getBoundingClientRect();
+
+            if (
+                rect.top < screenHeight - 40 &&
+                rect.bottom > 40
+            ) {
+
+                card.classList.add("tvde-visible");
+
+            } else if (
+                rect.bottom <= 0 ||
+                rect.top >= screenHeight
+            ) {
+
+                card.classList.remove("tvde-visible");
+
+            }
+
+        });
+
+    }
+
+    window.addEventListener(
+        "scroll",
+        checkFeaturesAnimation,
+        { passive: true }
+    );
+
+    window.addEventListener(
+        "resize",
+        checkFeaturesAnimation
+    );
+
+    checkFeaturesAnimation();
+
+})();
+
+</script>
+
+<script>
+
+/* =====================================
+   CONNECT PROJECT ICON REPEAT ANIMATION
+===================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const section = document.querySelector("#connect-project");
+
+    if (!section) return;
+
+    if (!("IntersectionObserver" in window)) return;
+
+    const cards = section.querySelectorAll(
+        ".project-connect-card"
+    );
+
+    const observer = new IntersectionObserver(function (entries) {
+
+        entries.forEach(function (entry) {
+
+            const icon = entry.target.querySelector(
+                ".project-connect-icon"
+            );
+
+            if (!icon) return;
+
+            if (entry.isIntersecting) {
+
+                icon.classList.add("pc-icon-show");
+
+            } else {
+
+                icon.classList.remove("pc-icon-show");
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    cards.forEach(function (card) {
+
+        observer.observe(card);
+
+    });
+
+});
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,8632 @@
+
+/* =========================================
+   SILÊNCIO FÉRTIL, LDA.
+   PREMIUM CORPORATE WEBSITE DESIGN
+   ========================================= */
+
+/* GLOBAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0fffff;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* TOP CONTACT BAR */
+
+.top-bar {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 9px 7%;
+  background: #87CEEB;
+  gap: 15px;
+}
+
+.top-bar a {
+  color: #17130d;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  transition: color 0.3s ease;
+}
+
+.top-bar a:hover {
+  color: #ffffff;
+}
+
+.top-contact-group {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* LANGUAGE SELECTOR */
+
+.language-picker {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.language-picker summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 55px;
+  height: 27px;
+  padding: 0 7px;
+  border-radius: 4px;
+  background: #e9e0cf;
+  color: #17130c;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.language-picker summary::-webkit-details-marker {
+  display: none;
+}
+
+.language-picker summary::marker {
+  display: none;
+  content: "";
+}
+
+.flag-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 13px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 1px;
+  line-height: 0;
+}
+
+.flag-icon svg {
+  display: block;
+  width: 20px;
+  height: 13px;
+}
+
+.language-arrow {
+  font-size: 11px;
+  margin-left: 1px;
+}
+
+.language-menu {
+  position: absolute;
+  top: 32px;
+  right: 0;
+  width: 85px;
+  background: #ffffff;
+  border: 1px solid #c9a45c;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  padding: 4px;
+  z-index: 9999;
+}
+
+.language-menu button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  padding: 8px 6px;
+  border: none;
+  background: transparent;
+  color: #222222;
+  text-align: left;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.language-menu button:hover,
+.language-menu button.active {
+  background: #eee4d2;
+}
+
+/* MAIN HEADER - PREMIUM SKY BLUE WAVES */
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding: 48px 7% 48px;
+  gap: 18px;
+
+  position: relative;
+  background: #FFFFFF;
+  border-bottom: none;
+}
+
+/* UPPER CURVED WAVE */
+
+.header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 44px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H1440 V36 C1320 52 1200 52 1080 36 S840 20 720 36 S480 52 360 36 S120 20 0 36Z' fill='%23D4EDF8'/%3E%3Cpath d='M0 0 H1440 V22 C1320 38 1200 38 1080 22 S840 6 720 22 S480 38 360 22 S120 6 0 22Z' fill='%2395D0EA'/%3E%3C/svg%3E");
+
+  background-size: 100% 100%;
+  background-position: top center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* LOWER CURVED WAVE */
+
+.header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 42px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 50' preserveAspectRatio='none'%3E%3Cpath d='M0 28 C180 -15 350 65 550 30 S850 -15 1080 25 S1300 48 1440 5 V50 H0Z' fill='%23D4EDF8'/%3E%3Cpath d='M0 39 C180 5 350 72 550 40 S850 5 1080 38 S1300 55 1440 20 V50 H0Z' fill='%2395D0EA'/%3E%3C/svg%3E");
+
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* LOGO AND NAVIGATION PROTECTION */
+
+.header .logo,
+.header nav {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 800px) {
+  .header::before,
+  .header::after {
+    height: 12px;
+  }
+
+  .header::before {
+    top: 0;
+  }
+}
+
+/* COMPANY LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.logo-circle {
+  width: 52px;
+  height: 52px;
+  border: 2px solid #c9a45c;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #17130d;
+  color: #d8b56b;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo h2 {
+  color: #29231a;
+  letter-spacing: 1.5px;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.logo p {
+  color: #756648;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+}
+
+/* NAVIGATION MENU */
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  flex-wrap: nowrap;
+}
+
+nav a {
+  color: #29251d;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #a17b35;
+}
+
+
+/* MAIN NAVIGATION UNDERLINE */
+
+#mainNavigation > a,
+#mainNavigation > .nav-dropdown > .dropdown-title {
+
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+
+  transition:
+    color 0.3s ease,
+    text-decoration-color 0.3s ease;
+
+}
+
+/* HOVER UNDERLINE */
+
+#mainNavigation > a:hover,
+#mainNavigation > .nav-dropdown > .dropdown-title:hover {
+
+  color: #a17b35;
+  text-decoration-line: underline;
+  text-decoration-color: #a17b35;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+
+}
+
+
+/* REMOVE DROPDOWN TOP BORDER */
+
+#mainNavigation .dropdown-menu {
+
+  border-top: none;
+
+}
+
+/* ACTIVE PAGE UNDERLINE */
+
+#mainNavigation > a.active,
+#mainNavigation > a[aria-current="page"],
+#mainNavigation > .nav-dropdown > .dropdown-title.active {
+
+  color: #315C43;
+  text-decoration-color: #315C43;
+
+}
+
+/* END NAVIGATION MENU */
+
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 570px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  padding: 65px 7%;
+  background-image: url("images/hero-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 560px;
+}
+
+.gold-text {
+  color: #d8b56b;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  color: #183D2B;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero h3 {
+  color: #ffffff;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.hero h4 {
+  color: #d8b56b;
+  font-size: 15px;
+  margin-bottom: 17px;
+}
+
+.hero-content > p:not(.gold-text) {
+  color: #26352D;
+  margin-bottom: 22px;
+}
+
+.hero-content h3 {
+  color: #292D2A;
+}
+
+.hero-content h4 {
+  color: #947542;
+}
+
+/* PORTUGAL BASED DESCRIPTION */
+.hero-content .company-description {
+  color: #222222;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 390px;
+  object-fit: contain;
+  display: block;
+  border: none;
+  border-radius: 0;
+}
+
+/* HERO GOLD TEXT */
+
+.hero-content .gold-text {
+  color: #315C43;
+  font-weight: 700;
+}
+
+/* GOLD BUTTON */
+
+.gold-button {
+  display: inline-block;
+  padding: 13px 23px;
+  background: #303A34;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.gold-button:hover {
+  background: #e2c47f;
+  transform: translateY(-2px);
+}
+
+/* COMMON SECTION */
+
+.section {
+  text-align: center;
+  padding: 85px 10%;
+}
+
+/* ABOUT OUR COMPANY - SKY BLUE BACKGROUND */
+
+/* ABOUT OUR COMPANY - GREEN SILK WAVES */
+
+.about {
+  background-color: #FCFCF8;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 400' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0%25' y1='0%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%2392B09B'/%3E%3Cstop offset='45%25' stop-color='%23F2F6EF'/%3E%3Cstop offset='100%25' stop-color='%23B6CDB9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 H1600 Q1000 85 520 30 T0 110Z' fill='url(%23silk)'/%3E%3Cpath d='M0 0 H1040 Q400 55 0 65Z' fill='%23D5E2D4'/%3E%3Cpath d='M0 65 Q200 8 520 28 T1600 0' fill='none' stroke='%2391AF98' stroke-width='2' opacity='.6'/%3E%3Cpath d='M0 400 Q400 285 880 350 T1600 255 V400Z' fill='url(%23silk)'/%3E%3Cpath d='M0 400 Q560 320 960 375 T1600 305 V400Z' fill='%23DCE8DA'/%3E%3Cpath d='M0 400 Q600 355 1040 390 T1600 345 V400Z' fill='url(%23silk)'/%3E%3C/svg%3E");
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-top: 140px;
+  padding-bottom: 140px;
+  min-height: 420px;
+}
+
+.about .gold-text {
+  color: #315C43;
+  font-weight: 700;
+}
+
+.about h2 {
+  color: #315C43;
+  font-weight: 800;
+  font-size: 38px;
+}
+
+.about > p:not(.gold-text) {
+  color: #755015 !important;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.9;
+  max-width: 1000px;
+  margin: auto;
+}
+
+
+.section h2,
+.team-content h2,
+.section-heading h2 {
+  color: #315C43;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.section > p:not(.gold-text) {
+  color: #bbbbbb;
+  max-width: 760px;
+  margin: auto;
+}
+
+
+/* OUR VENTURES */
+
+/* OUR VENTURES - PREMIUM GREEN SILK DESIGN */
+
+.ventures-section {
+  padding: 100px 7%;
+  text-align: center;
+
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 520' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='wavev'%3E%3Cstop stop-color='%2387A78E'/%3E%3Cstop offset='.55' stop-color='%23E7EDDF'/%3E%3Cstop offset='1' stop-color='%23B2C9B0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 H240 C100 90 170 170 0 310Z' fill='url(%23wavev)'/%3E%3Cpath d='M0 0 H160 C55 110 110 170 0 245Z' fill='%23B5CBB4'/%3E%3Cpath d='M0 0 H80 C20 100 65 130 0 180Z' fill='%2391AE95'/%3E%3Cpath d='M900 0 H830 C740 150 850 310 590 520 H900Z' fill='url(%23wavev)'/%3E%3Cpath d='M900 0 H860 C790 160 890 340 680 520 H900Z' fill='%23C1D3BC'/%3E%3Cpath d='M900 0 H885 C850 180 910 370 780 520 H900Z' fill='%2398B49A'/%3E%3Cpath d='M0 310 C170 170 100 90 240 0 M830 0 C740 150 850 310 590 520' fill='none' stroke='%23A8BBA2' stroke-width='1.5'/%3E%3C/svg%3E"),
+    linear-gradient(
+      110deg,
+      #D2E1D0 0%,
+      #F5F0E2 50%,
+      #DCE8D8 100%
+    );
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.section-heading {
+  max-width: 760px;
+  margin: 0 auto 38px;
+}
+
+.section-heading > p:not(.gold-text) {
+  color: #303A34;
+}
+
+.venture-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px 15px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.venture-icon {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  border: 2px solid #315C43;
+  border-radius: 50%;
+  color: #315C43;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.venture-card h3,
+.fleet-intro h3 {
+  color: #315C43;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.venture-card > p {
+  color: #303A34;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.platform-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.platform-list span {
+  display: inline-block;
+  min-width: 180px;
+  padding: 14px 28px;
+
+  background: linear-gradient(
+    135deg,
+    #82A889,
+    #426D4E
+  );
+
+  border: 1.5px solid #C9A45C;
+  border-radius: 6px;
+
+  color: #FFFFFF;
+  font-size: 23px;
+  font-weight: 800;
+  text-align: center;
+
+  box-shadow: 0 5px 12px rgba(49, 92, 67, 0.15);
+}
+
+/* OUR FLEET - COMPANY VEHICLES */
+
+.fleet-full-background {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 45px 7% 35px;
+  background-image: url("images/fleet-background.png");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  border-radius: 0;
+  overflow: hidden;
+  margin-top: 40px;
+}
+
+.fleet-full-background .fleet-intro {
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.fleet-full-background .fleet-intro h3 {
+  color: #234833;
+  font-size: 32px;
+  font-weight: 800;
+  text-shadow: 0 1px 5px #FFFFFF;
+}
+
+.fleet-full-background .fleet-intro p {
+  color: #234833;
+  font-weight: 700;
+  text-shadow: 0 1px 4px #FFFFFF;
+}
+
+.fleet-intro {
+  margin: 50px auto 25px;
+  text-align: center;
+}
+
+.fleet-intro h3 {
+  color: #315C43;
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.fleet-intro p {
+  color: #303A34;
+}
+
+/* FLEET BACKGROUND AND VEHICLE LAYOUT */
+
+.fleet-grid {
+  max-width: 1200px;
+  min-height: 450px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 35px;
+  margin: 40px auto;
+  padding: 100px 35px 25px;
+  overflow: hidden;
+}
+
+/* VEHICLE CARDS */
+
+.fleet-card {
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+  text-align: center;
+  opacity: 0;
+}
+
+.fleet-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* VEHICLE IMAGES */
+
+.fleet-image {
+  width: 100%;
+  height: 260px;
+  overflow: visible;
+  margin-bottom: 15px;
+  background: transparent;
+}
+
+.fleet-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* VEHICLE TEXT */
+
+.fleet-card h3 {
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 800;
+  margin-bottom: 7px;
+  text-shadow: 1px 2px 5px #000000;
+}
+
+.fleet-card p {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-shadow: 1px 2px 5px #000000;
+}
+
+/* VEHICLE ENTRY ANIMATION */
+
+.fleet-card.byd-enter {
+  animation: bydEnter 1.8s ease forwards;
+}
+
+.fleet-card.peugeot-enter {
+  animation: peugeotEnter 1.8s ease forwards;
+}
+
+@keyframes bydEnter {
+  from {
+    opacity: 0;
+    transform: translateX(-250px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes peugeotEnter {
+  from {
+    opacity: 0;
+    transform: translateX(250px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 700px) {
+  .fleet-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 40px 15px 25px;
+    background-position: center bottom;
+  }
+
+  .fleet-image {
+    height: 200px;
+  }
+
+  .fleet-card h3 {
+    font-size: 20px;
+  }
+
+  .fleet-card p {
+    font-size: 13px;
+  }
+}
+
+
+/* OUR PROJECTS SECTION */
+.projects-section {
+    background: #F4F1E8;
+    overflow: hidden;
+}
+
+.projects-section .gold-text {
+    color: #947542;
+    font-weight: 800;
+}
+
+.projects-section h2 {
+    color: #315C43;
+    font-weight: 800;
+}
+
+/* PROJECT SHOWCASE LAYOUT */
+.project-showcase {
+    max-width: 1150px;
+    margin: 55px auto 20px;
+    padding: 0 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: start;
+    column-gap: 65px;
+}
+
+/* LEFT SIDE */
+.project-info {
+    text-align: center;
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: opacity 1s ease, transform 1.2s ease;
+}
+
+.project-info.show-project {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* LOGO */
+.project-icon {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: transparent;
+}
+
+.project-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* PROJECT NAME */
+.project-info h3 {
+    color: #315C43;
+    font-size: 25px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+/* PROJECT DESCRIPTION */
+.project-info p {
+    color: #303A34;
+    line-height: 1.8;
+    font-size: 16px;
+    margin: 0 auto;
+    max-width: 480px;
+}
+
+/* SOCIAL ICONS */
+.project-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.project-social-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #315C43;
+    border: 1.5px solid #947542;
+    border-radius: 50%;
+}
+
+.project-social-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+/* RIGHT SIDE POSTER */
+.project-poster {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: opacity 1.1s ease, transform 1.2s ease;
+    transition-delay: 0.5s;
+}
+
+.project-poster.show-project {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.project-poster img {
+    display: block;
+    width: 110%;
+    max-width: none;
+    height: auto;
+    object-fit: contain;
+    margin-left: -5%;
+    border-radius: 8px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .project-showcase {
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+        margin-top: 35px;
+        padding: 0 18px;
+    }
+
+    .project-icon {
+        width: 135px;
+        height: 135px;
+    }
+
+    .project-info h3 {
+        font-size: 22px;
+    }
+
+    .project-info p {
+        font-size: 15px;
+    }
+
+    .project-poster {
+        transition-delay: 0.5s;
+    }
+}
+
+
+/* TEAM & MANAGEMENT */
+
+.team-section {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 45px;
+  padding: 80px 7%;
+  background: #EAF1E8;
+}
+
+.team-content h2 {
+  line-height: 1.25;
+  color: #315C43;
+}
+
+.team-content p:not(.gold-text) {
+  color: #303A34;
+  margin-bottom: 20px;
+}
+
+.team-content .gold-text {
+  color: #947542;
+  font-weight: 800;
+}
+
+.management-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.management-card {
+  min-width: 0;
+  padding: 28px 20px;
+  text-align: center;
+  background: #FFFFFF;
+  border: 1px solid #D8C59B;
+  border-radius: 8px;
+}
+
+.profile-initials {
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  border: 2px solid #315C43;
+  border-radius: 50%;
+  background: #F4F1E8;
+  color: #315C43;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.management-card h3 {
+  color: #315C43;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.management-role {
+  color: #947542;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.management-card > p:last-child {
+  color: #303A34;
+  font-size: 13px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+  background: #EDF2F3;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1050px;
+  margin: 40px auto 25px;
+}
+
+.contact-card {
+  padding: 27px 18px;
+  background: #FFFFFF;
+  border: 1px solid #D8C59B;
+  border-radius: 8px;
+}
+
+.contact-symbol {
+  color: #315C43;
+  font-size: 34px;
+  font-weight: 900;
+  -webkit-text-stroke: 1px #315C43;
+  margin-bottom: 12px;
+}
+
+.contact-card h3 {
+  color: #947542;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 13px;
+}
+
+.contact-card p {
+  color: #303A34;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.contact-card a {
+  color: #303A34;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  color: #315C43;
+}
+
+.company-nif {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  border: 1px solid #D8C59B;
+  border-radius: 5px;
+  color: #315C43;
+  font-size: 14px;
+  background: #FFFFFF;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+  .header {
+    gap: 12px;
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .logo h2 {
+    font-size: 14px;
+  }
+
+  .team-section {
+    grid-template-columns: 1fr;
+  }
+
+  .team-content {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+  .top-bar {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px 18px;
+    padding: 10px 5%;
+  }
+
+  .top-contact-group {
+    justify-content: center;
+    gap: 9px;
+  }
+
+  .top-bar a {
+    font-size: 11px;
+  }
+
+  .header {
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 18px 5%;
+    gap: 18px;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 16px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 45px 7%;
+    gap: 30px;
+  }
+
+  .hero-image img {
+    height: 280px;
+  }
+
+  .section {
+    padding: 65px 7%;
+  }
+
+  .section h2,
+  .team-content h2,
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .ventures-section {
+    padding: 65px 7%;
+    padding-bottom: 0;
+  }
+
+  .team-section {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+    gap: 30px;
+  }
+
+  .management-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+  .logo h2 {
+    font-size: 14px;
+  }
+
+  nav {
+    gap: 10px 12px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero h3 {
+    font-size: 18px;
+  }
+
+  .hero h4 {
+    font-size: 13px;
+  }
+
+  .top-bar a {
+    font-size: 10px;
+  }
+
+  .top-contact-group {
+    gap: 7px;
+  }
+
+  .fleet-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .venture-card,
+  .project-card {
+    padding: 25px 18px;
+  }
+}
+
+/* COMPANY LOGO SIZE */
+.company-logo {
+  width: 260px;
+  height: 85px;
+  object-fit: cover;
+  object-position: center 38%;
+  display: block;
+}
+
+
+/* OUR VENTURES - WHAT WE DO */
+.ventures-section .section-heading .gold-text {
+  color: #315C43;
+  font-weight: 800;
+}
+
+/* CONTACT - LET'S CONNECT */
+.contact > .gold-text {
+  font-weight: 800;
+}
+
+
+/* JOIN OUR DRIVING TEAM */
+
+.join-team-section {
+    background: #E8F4F8;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.join-team-section .gold-text {
+    color: #B08A48;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.join-team-section h2 {
+    color: #315C43;
+    font-weight: 800;
+}
+
+.join-description {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #000000;
+    font-weight: 800;
+    font-size: 18px;
+    text-shadow: 0.3px 0.3px 0px #000000;
+}
+
+.join-benefits {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.join-benefit-card {
+    background: #FFFFFF;
+    border: 1px solid #C6A66B;
+    border-radius: 12px;
+    padding: 25px;
+    width: 260px;
+    box-sizing: border-box;
+}
+
+.join-benefit-card h3 {
+    color: #315C43;
+    font-weight: 800;
+}
+
+.join-price {
+    color: #315C43;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 15px 0 5px;
+}
+
+.join-benefit-card p {
+    line-height: 1.7;
+    color: #263D45;
+    font-weight: 600;
+}
+
+
+/* SOCIAL MEDIA ICONS */
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: auto;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    width: 28px;
+    height: 28px;
+}
+
+
+/* FACEBOOK - NORMAL SIZE F */
+
+.facebook-icon {
+    background: transparent;
+    color: #315C43;
+    border: none;
+    width: 20px !important;
+    height: 24px !important;
+    font-size: 22px !important;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    line-height: 1;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* INSTAGRAM - NORMAL SIZE */
+
+.instagram-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* WHATSAPP - NORMAL SIZE */
+
+.whatsapp-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+
+
+/* =================================
+   SILENCIO FERTIL FOOTER
+================================= */
+
+.site-footer {
+  width: 100%;
+  background: #FFFFFF;
+  color: #FFFFFF;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* SMOOTH CURVED WAVE */
+
+.footer-wave {
+  display: block;
+  width: 100%;
+  height: 115px;
+  margin: 0;
+  background: #FFFFFF;
+}
+
+/* GREEN FOOTER AREA */
+
+.footer-content {
+  width: 100%;
+  background: #477A5C;
+  padding: 35px 6% 45px;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr 1.35fr;
+  gap: 38px;
+}
+
+/* COMPANY INTRODUCTION */
+
+.footer-about h3 {
+  color: #E5C477;
+  font-size: 22px;
+  font-weight: 900;
+  margin: 0 0 12px;
+}
+
+.footer-about h4 {
+  color: #E5C477;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+
+.footer-about p {
+  color: #FFFFFF;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 12px;
+}
+
+/* FOOTER COLUMNS */
+
+.footer-column h3 {
+  color: #E5C477;
+  font-size: 18px;
+  margin: 0 0 18px;
+}
+
+.footer-column p,
+.footer-column a {
+  color: #FFFFFF;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.footer-column p {
+  margin: 0 0 10px;
+}
+
+.footer-column a {
+  display: block;
+  text-decoration: none;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+
+.footer-column a::before {
+  content: "\203A";
+  color: #E5C477;
+  margin-right: 9px;
+  font-weight: bold;
+}
+
+.footer-column a:hover {
+  color: #E5C477;
+}
+
+/* PROJECT HEADING */
+
+.footer-column .project-heading {
+  margin-top: 24px;
+}
+
+/* OUR PROJECTS SMALL ARROWS */
+
+.footer-column .project-heading ~ a::before {
+  font-size: 11px;
+  font-weight: normal;
+}
+
+/* COPYRIGHT AREA */
+
+.footer-bottom {
+  background: #477A5C;
+  border-top: 1px solid #D4AF59;
+  padding: 18px 6% 22px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #FFFFFF;
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+  .footer-wave {
+    height: 75px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    padding: 25px 7% 35px;
+    gap: 25px;
+  }
+
+  .footer-about h3 {
+    font-size: 20px;
+  }
+
+  .footer-column h3 {
+    font-size: 17px;
+  }
+
+}
+
+.footer-about {
+  border-top: none !important;
+}
+
+.footer-about h3 {
+  border-top: none !important;
+}
+
+/* FACEBOOK POSTER HEADING */
+.poster-caption {
+    color: #315C43;
+    font-size: 22px;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+/* COMPANY BUILDING SCROLL ANIMATION */
+
+.hero {
+  overflow: hidden;
+}
+
+.building-scroll {
+  opacity: 0;
+  transform: translateX(100px);
+  transition: transform 1.5s ease,
+              opacity 1.5s ease;
+}
+
+.building-scroll.building-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* FOOTER SERVICES ARROWS */
+
+.footer-services .service-arrow::before {
+  content: "›";
+  color: #D4AF59;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+/* FOOTER CONTACT ICONS */
+
+.footer-contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.footer-contact-row svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #D4AF59;
+}
+
+.footer-contact-row a::before,
+.footer-contact-row a::after {
+  content: none !important;
+}
+
+.footer-contact-row a {
+  margin: 0;
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   NAVIGATION DROPDOWN MENUS
+   ========================================= */
+
+.nav-dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* SMALL DOWN ARROW */
+
+nav .dropdown-title::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  margin-left: 7px;
+  margin-bottom: 3px;
+  transition: transform 0.3s ease;
+}
+
+/* DROPDOWN BOX */
+
+nav .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 250px;
+  width: max-content;
+  max-width: 340px;
+  background: #FFFFFF;
+  border: 1px solid #D0B67F;
+  border-top: 3px solid #A68543;
+  border-radius: 0 0 8px 8px;
+  padding: 8px 0;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+}
+
+/* DROPDOWN LINKS */
+
+nav .dropdown-menu a {
+  display: block;
+  color: #315C43;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 11px 16px;
+  margin: 0;
+  text-decoration: none;
+  white-space: normal;
+  line-height: 1.5;
+  border-bottom: 1px solid #F0E9DD;
+  transition: background 0.2s ease;
+}
+
+/* SMALL GOLD ARROWS */
+
+nav .dropdown-menu a::before {
+  content: "›";
+  color: #A68543;
+  font-size: 17px;
+  font-weight: bold;
+  margin-right: 9px;
+}
+
+nav .dropdown-menu a:last-child {
+  border-bottom: none;
+}
+
+/* HOVER EFFECT */
+
+nav .dropdown-menu a:hover {
+  background: #E9E0CF;
+  color: #315C43;
+}
+
+/* OPEN DROPDOWN */
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+/* ROTATE DOWN ARROW */
+
+.nav-dropdown:hover .dropdown-title::after,
+.nav-dropdown:focus-within .dropdown-title::after {
+  transform: rotate(225deg);
+}
+
+/* MOBILE DROPDOWN */
+
+@media (max-width: 768px) {
+
+  .nav-dropdown {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav .dropdown-menu {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-shadow: none;
+    margin-top: 8px;
+  }
+
+  nav .dropdown-menu a {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+
+}
+
+/* END NAVIGATION DROPDOWN MENUS */
+
+
+/* =========================================
+   OUR TEAM & MANAGEMENT
+   ========================================= */
+
+.team-section {
+  background: #E9E0CF;
+  padding: 65px 7%;
+  overflow: hidden;
+}
+
+.team-section .team-content {
+  max-width: 950px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.team-section .gold-text {
+  color: #A68543;
+}
+
+.team-section .team-content h2 {
+  color: #315C43;
+}
+
+.team-section .team-content p:not(.gold-text) {
+  color: #755015;
+}
+
+/* OFFICE AND MANAGEMENT LAYOUT */
+
+.team-office-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* OFFICE IMAGE */
+
+.team-office-image {
+  width: 100%;
+}
+
+.team-office-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #A68543;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(49, 92, 67, 0.15);
+}
+
+.team-office-image .office-image-caption {
+  color: #755015;
+  text-align: center;
+  font-size: 11px;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* MANAGEMENT CARDS */
+
+.team-office-layout .management-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.team-office-layout .management-card {
+  background: #FFFFFF;
+  border: 1px solid #D0B67F;
+  border-left: 4px solid #A68543;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(49, 92, 67, 0.08);
+}
+
+/* PROFILE INITIALS */
+
+.team-office-layout .profile-initials {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #315C43;
+  color: #FFFFFF;
+  border: 2px solid #A68543;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+
+.team-office-layout .management-card h3 {
+  color: #315C43;
+  font-size: 21px;
+  margin-bottom: 5px;
+}
+
+.team-office-layout .management-role {
+  color: #A68543;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.team-office-layout .management-card p:not(.management-role) {
+  color: #755015;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* SCROLL ANIMATION */
+
+.team-office-layout.team-animate .team-office-image {
+  animation: teamZoomIn 1s ease both;
+}
+
+.team-office-layout.team-animate .management-card:first-child {
+  animation: teamSlideDown 1s ease both;
+}
+
+.team-office-layout.team-animate .management-card:last-child {
+  animation: teamSlideUp 1s ease both;
+}
+
+/* OFFICE ZOOM IN */
+
+@keyframes teamZoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* MANAGER FROM TOP */
+
+@keyframes teamSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-70px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MANAGING PARTNER FROM BOTTOM */
+
+@keyframes teamSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(70px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+
+  .team-office-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .team-section {
+    padding: 50px 5%;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .team-office-layout.team-animate .team-office-image,
+  .team-office-layout.team-animate .management-card {
+    animation: none;
+  }
+
+}
+
+/* END TEAM & MANAGEMENT */
+
+/* TEAM SECTION LAYOUT CORRECTION */
+
+section.team-section {
+  display: block;
+}
+
+.team-section > .team-content {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.team-section > .team-office-layout {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* MANAGEMENT PROFILE PHOTO */
+
+.team-office-layout .management-photo {
+  width: 150px;
+  max-width: 100%;
+  margin: 0 auto 15px;
+}
+
+.team-office-layout .management-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* CENTER PHOTO AND MANAGEMENT CONTENT */
+
+.team-office-layout .management-card:has(.management-photo) {
+  text-align: center;
+}
+
+/* FINAL TEAM TEXT CONTRAST */
+
+#team .team-content .gold-text {
+  color: #806020 !important;
+  font-weight: 700 !important;
+}
+
+#team .team-content h2 {
+  color: #315C43 !important;
+  font-weight: 700 !important;
+}
+
+#team .team-content p:not(.gold-text),
+#team .management-card p:not(.management-role) {
+  color: #30251A !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+#team .management-card h3 {
+  color: #315C43 !important;
+  font-weight: 700 !important;
+}
+
+#team .management-card .management-role {
+  color: #806020 !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+#team .office-image-caption {
+  color: #315C43 !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+}
+
+/* TEAM TOP HEADING COLOR */
+
+#team .team-content .gold-text {
+  color: #30251A !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+/* =========================================
+   OUR PROJECTS - NEW DESIGN
+   ========================================= */
+
+#projects {
+  overflow: hidden;
+}
+
+/* PROJECT OFFICE IMAGE */
+
+#projects .project-office-photo {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  margin: 0 auto 18px;
+  border: 2px solid #A68543;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* FACEBOOK AND INSTAGRAM POSTER */
+
+#projects img[src*="tvde_exam_portugal"] {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  margin: 0 auto 18px;
+  border: 2px solid #A68543;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* LOOKING AHEAD */
+
+#projects .gold-text {
+  color: #30251A !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+/* PROJECT HEADINGS */
+
+#projects h2,
+#projects h3,
+#projects h4 {
+  color: #315C43 !important;
+  font-weight: 700 !important;
+}
+
+/* PROJECT DESCRIPTION */
+
+#projects p:not(.gold-text) {
+  color: #30251A !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.7;
+}
+
+/* =========================================
+   PROJECT SCROLL ANIMATION
+   ========================================= */
+
+/* OFFICE PHOTO FROM BOTTOM */
+
+#projects.project-animate .project-office-photo {
+  animation: projectFromBottom 1.2s ease both;
+}
+
+/* POSTER FROM TOP */
+
+#projects.project-animate img[src*="tvde_exam_portugal"] {
+  animation: projectFromTop 1.2s ease both;
+}
+
+@keyframes projectFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(120px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes projectFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-120px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #projects.project-animate .project-office-photo,
+  #projects.project-animate img[src*="tvde_exam_portugal"] {
+    animation: none;
+  }
+
+}
+
+/* END OUR PROJECTS DESIGN */
+
+
+/* =========================================
+   OUR PROJECTS - FULL SCREEN ANIMATION
+   ========================================= */
+
+#projects {
+  overflow: hidden;
+}
+
+/* OFFICE IMAGE FROM FULL BOTTOM */
+
+#projects.project-animate .project-office-photo {
+  animation: projectFromBottom 2.4s
+    cubic-bezier(0.25, 0.65, 0.3, 1) both;
+}
+
+/* FACEBOOK POSTER FROM FULL TOP */
+
+#projects.project-animate
+img[src*="tvde_exam_portugal"] {
+  animation: projectFromTop 2.4s
+    cubic-bezier(0.25, 0.65, 0.3, 1) both;
+}
+
+@keyframes projectFromBottom {
+  from {
+    transform: translateY(110vh);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes projectFromTop {
+  from {
+    transform: translateY(-110vh);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #projects.project-animate .project-office-photo,
+  #projects.project-animate
+  img[src*="tvde_exam_portugal"] {
+    animation: none !important;
+  }
+}
+
+/* END OUR PROJECTS FULL ANIMATION */
+
+/* =========================================
+   OUR TEAM - FULL SCREEN ANIMATION
+   ========================================= */
+
+#team {
+  overflow: hidden;
+}
+
+/* OFFICE IMAGE FROM FULL BOTTOM */
+
+#team .team-office-layout.team-animate
+.team-office-image {
+  animation: teamFullBottom 2.8s
+    cubic-bezier(0.25, 0.65, 0.3, 1) both;
+}
+
+/* OPERATIONS MANAGER FROM FULL TOP */
+
+#team .team-office-layout.team-animate
+.management-card:first-child {
+  animation: teamFullTop 2.8s
+    cubic-bezier(0.25, 0.65, 0.3, 1) both;
+}
+
+/* MANAGING PARTNER FROM FULL BOTTOM */
+
+#team .team-office-layout.team-animate
+.management-card:last-child {
+  animation: teamFullBottom 2.8s
+    cubic-bezier(0.25, 0.65, 0.3, 1) both;
+}
+
+/* FULL TOP MOVEMENT */
+
+@keyframes teamFullTop {
+
+  from {
+    transform: translateY(-110vh);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+/* FULL BOTTOM MOVEMENT */
+
+@keyframes teamFullBottom {
+
+  from {
+    transform: translateY(110vh);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #team .team-office-layout.team-animate
+  .team-office-image,
+
+  #team .team-office-layout.team-animate
+  .management-card {
+    animation: none !important;
+    transform: none !important;
+  }
+
+}
+
+/* END OUR TEAM FULL SCREEN ANIMATION */
+
+
+/* =========================================
+   OUR SERVICES - FINAL PREMIUM DESIGN
+   ========================================= */
+
+#services {
+  width: 100%;
+  padding: 60px 7%;
+  scroll-margin-top: 100px;
+  position: relative;
+  overflow: hidden;
+  background-color: #E9E0CF;
+  background-image: url("images/services-background-new.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* SERVICES SECTION HEADING */
+
+#services .services-heading {
+  text-align: center;
+  max-width: 1050px;
+  margin: 0 auto 30px;
+  padding: 20px;
+  background: transparent;
+}
+
+#services .services-subtitle {
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-shadow: 0 1px 4px #000000,
+               0 0 6px #000000;
+}
+
+#services .services-heading h2 {
+  color: #234833;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  text-shadow: 0 1px 5px #FFFFFF;
+}
+
+#services .services-intro {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 700;
+  max-width: 700px;
+  margin: 0 auto;
+  text-shadow: 0 1px 4px #000000,
+               0 0 6px #000000;
+}
+
+/* SIX SERVICES CARDS GRID */
+
+#services .company-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* PREMIUM CARD DESIGN */
+
+#services .company-service-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #A68543;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+  transition: box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+#services .company-service-card:hover {
+  border-color: #FFE0A0;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* CARD 1 - FOREST GREEN */
+
+#services .company-service-card:nth-child(1) {
+  background: #24563D;
+}
+
+/* CARD 2 - OCEAN BLUE */
+
+#services .company-service-card:nth-child(2) {
+  background: #165775;
+}
+
+/* CARD 3 - BRONZE GOLD */
+
+#services .company-service-card:nth-child(3) {
+  background: #80561C;
+}
+
+/* CARD 4 - TERRACOTTA */
+
+#services .company-service-card:nth-child(4) {
+  background: #853F2E;
+}
+
+/* CARD 5 - ROYAL PURPLE */
+
+#services .company-service-card:nth-child(5) {
+  background: #594374;
+}
+
+/* CARD 6 - TURQUOISE */
+
+#services .company-service-card:nth-child(6) {
+  background: #14635E;
+}
+
+/* GOLDEN SERVICE ICONS */
+
+#services .service-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  background: transparent;
+  border: none;
+  color: #FFDA85;
+}
+
+#services .service-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #FFDA85;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* LIGHT GOLDEN CARD HEADINGS */
+
+#services .company-service-card h3 {
+  color: #FFE0A0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 224, 160, 0.40);
+}
+
+/* SOFT CREAM DESCRIPTION */
+
+#services .company-service-card p {
+  color: #F5E9D2;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* SERVICES LIST */
+
+#services .company-service-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+}
+
+#services .company-service-card li {
+  position: relative;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.7;
+  padding-left: 23px;
+  margin-bottom: 7px;
+}
+
+/* GOLDEN CHECK MARKS */
+
+#services .company-service-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #FFDA85;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* GET ASSISTANCE LINK */
+
+#services .service-assistance-link {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid rgba(255, 224, 160, 0.40);
+  color: #FFE0A0;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#services .service-assistance-link:hover {
+  color: #FFFFFF;
+}
+
+/* SERVICES CONTACT AREA */
+
+#services .services-contact {
+  text-align: center;
+  max-width: 1050px;
+  margin: 30px auto 0;
+  padding: 20px;
+  background: transparent;
+}
+
+#services .services-contact p {
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 0 1px 4px #000000,
+               0 0 6px #000000;
+}
+
+/* CONTACT US BUTTON */
+
+#services .services-contact-btn {
+  display: inline-block;
+  background: #315C43;
+  color: #FFFFFF;
+  border: 1px solid #A68543;
+  border-radius: 6px;
+  padding: 15px 28px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: background 0.3s ease,
+              color 0.3s ease;
+}
+
+#services .services-contact-btn:hover {
+  background: #A68543;
+  color: #FFFFFF;
+}
+
+/* SERVICES NOTICE */
+
+#services .services-contact .services-notice {
+  max-width: 750px;
+  margin: 20px auto 0;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.7;
+  text-shadow: 0 1px 3px #000000,
+               0 0 5px #000000;
+}
+
+/* =========================================
+   SERVICES FULL SCREEN SCROLL ANIMATION
+   ========================================= */
+
+/* FIRST THREE CARDS FROM LEFT */
+
+#services.services-animate
+.company-service-card:nth-child(-n+3) {
+  animation: servicesFullLeft 2.4s
+    cubic-bezier(0.25, 0.65, 0.3, 1) both;
+}
+
+/* LAST THREE CARDS FROM RIGHT */
+
+#services.services-animate
+.company-service-card:nth-child(n+4) {
+  animation: servicesFullRight 2.4s
+    cubic-bezier(0.25, 0.65, 0.3, 1) both;
+}
+
+/* FULL LEFT MOVEMENT */
+
+@keyframes servicesFullLeft {
+  from {
+    transform: translateX(-110vw);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* FULL RIGHT MOVEMENT */
+
+@keyframes servicesFullRight {
+  from {
+    transform: translateX(110vw);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+  #services .company-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+  #services {
+    padding: 55px 5%;
+  }
+
+  #services .company-services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  #services .services-heading h2 {
+    font-size: 30px;
+  }
+
+  #services .services-intro {
+    font-size: 14px;
+  }
+
+  #services .company-service-card {
+    padding: 20px;
+  }
+
+  #services .company-service-card h3 {
+    font-size: 19px;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #services.services-animate
+  .company-service-card {
+    animation: none !important;
+    transform: none !important;
+  }
+
+}
+
+/* =========================================
+   END OUR SERVICES FINAL PREMIUM DESIGN
+   ========================================= */
+
+   /* =========================================
+   CALL US - ASSISTANCE HIGHLIGHT
+   ========================================= */
+
+#call-us {
+  scroll-margin-top: 160px;
+}
+
+#call-us:target {
+  outline: 3px solid #D4AF37;
+  outline-offset: 3px;
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.75);
+}
+
+#call-us:target .contact-symbol {
+  color: #D4AF37;
+}
+
+#call-us:target a {
+  font-weight: 800;
+  text-decoration: underline;
+}
+
+/* END CALL US ASSISTANCE HIGHLIGHT */
+
+/* REMOVE GAP BETWEEN FLEET AND SERVICES */
+
+#ventures.ventures-section {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.fleet-full-background {
+  margin-bottom: 0 !important;
+}
+
+#services {
+  margin-top: 0 !important;
+}
+
+/* END FLEET GAP CORRECTION */
+
+/* OUR FLEET - FULL SCREEN DRIVING ANIMATION */
+
+.fleet-grid {
+  overflow: visible;
+}
+
+.fleet-card.byd-enter {
+  animation-duration: 3.5s !important;
+  animation-timing-function:
+    cubic-bezier(0.20, 0.65, 0.30, 1) !important;
+}
+
+.fleet-card.peugeot-enter {
+  animation-duration: 3.5s !important;
+  animation-timing-function:
+    cubic-bezier(0.20, 0.65, 0.30, 1) !important;
+}
+
+/* END FLEET DRIVING ANIMATION */
+
+/* HERO FULL SCREEN ANIMATION */
+
+.hero {
+  overflow: hidden;
+}
+
+.hero.hero-animate .hero-content {
+  animation: heroFullLeft 3.5s
+    cubic-bezier(0.20, 0.65, 0.30, 1)
+    both !important;
+}
+
+.hero.hero-animate .hero-image {
+  animation: heroFullRight 3.5s
+    cubic-bezier(0.20, 0.65, 0.30, 1)
+    both !important;
+}
+
+@keyframes heroFullLeft {
+  from {
+    transform: translateX(-110vw);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes heroFullRight {
+  from {
+    transform: translateX(110vw);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   SERVICES CONTINUOUS SCROLLING STRIP
+   ========================================= */
+
+.sf-scrolling-strip {
+  width: 100%;
+  overflow: hidden;
+  background: #315C43;
+  border-top: 2px solid #C5A45E;
+  border-bottom: 2px solid #C5A45E;
+  padding: 18px 0;
+}
+
+.sf-scrolling-track {
+  display: flex;
+  width: max-content;
+  animation: sfContinuousScroll 25s linear infinite;
+}
+
+.sf-scrolling-content {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.sf-scrolling-content span {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.sf-scrolling-content b {
+  color: #E5C779;
+  font-size: 25px;
+  margin: 0 30px;
+}
+
+@keyframes sfContinuousScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 768px) {
+
+  .sf-scrolling-strip {
+    padding: 14px 0;
+  }
+
+  .sf-scrolling-content span {
+    font-size: 18px;
+  }
+
+  .sf-scrolling-content b {
+    font-size: 20px;
+    margin: 0 20px;
+  }
+
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .sf-scrolling-track {
+    animation: none;
+  }
+}
+
+/* PREVENT HORIZONTAL SCROLLING */
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* OUR VENTURES - TEXT STYLING */
+
+.ventures-section .gold-text {
+  color: #315C43;
+  font-weight: 800;
+}
+
+.ventures-section .section-heading {
+  max-width: 1000px;
+}
+
+.ventures-section .section-heading h2 {
+  color: #315C43;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.ventures-section .section-heading > p:not(.gold-text) {
+  color: #303A34;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.ventures-section .venture-card h3 {
+  color: #315C43;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.ventures-section .venture-card > p {
+  color: #303A34;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.9;
+  max-width: 1000px;
+}
+
+/* OUR PROJECTS - SOFT SILVER BLUE DESIGN */
+
+#projects {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 340' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='softedge' x2='1' y2='.6'%3E%3Cstop stop-color='%2391ABC3'/%3E%3Cstop offset='.55' stop-color='%23D8E4EE'/%3E%3Cstop offset='1' stop-color='%23F4F7FA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 H220 Q80 65 0 220Z' fill='url(%23softedge)'/%3E%3Cpath d='M0 0 H140 Q40 65 0 140Z' fill='%23A8BFD2'/%3E%3Cpath d='M700 340 H460 Q630 270 700 100Z' fill='url(%23softedge)'/%3E%3Cpath d='M700 340 H550 Q665 280 700 210Z' fill='%23A8BFD2'/%3E%3C/svg%3E"),
+    linear-gradient(
+      135deg,
+      #B6C9DB 0%,
+      #F0F5F9 48%,
+      #CADAE7 100%
+    );
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* OUR PROJECTS - TEXT STYLING */
+
+#projects .gold-text {
+  color: #315C43;
+  font-weight: 800;
+}
+
+#projects h2 {
+  color: #315C43;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+#projects h3 {
+  color: #315C43;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+#projects p:not(.gold-text) {
+  color: #303A34;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+/* =========================================
+   OUR TEAM & MANAGEMENT
+   PLATINUM SILVER CORPORATE BACKGROUND
+   ========================================= */
+
+#team {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 520' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silver' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23A5ACA7'/%3E%3Cstop offset='.5' stop-color='%23D9DED9'/%3E%3Cstop offset='1' stop-color='%23F4F5F2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 H260 Q60 100 0 390Z' fill='url(%23silver)'/%3E%3Cpath d='M0 0 H170 Q35 95 0 260Z' fill='%23C9CECA'/%3E%3Cpath d='M0 0 H85 Q15 70 0 150Z' fill='%23A5ACA7'/%3E%3Cpath d='M900 520 H640 Q840 420 900 110Z' fill='url(%23silver)'/%3E%3Cpath d='M900 520 H730 Q865 420 900 260Z' fill='%23C9CECA'/%3E%3Cpath d='M900 520 H815 Q885 450 900 370Z' fill='%23A5ACA7'/%3E%3C/svg%3E"),
+    linear-gradient(
+      135deg,
+      #C5C6C3 0%,
+      #FAFAF8 48%,
+      #DCDEDB 100%
+    );
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* =========================================
+   JOIN OUR DRIVING TEAM
+   ROYAL BLUE SILK WAVES
+   ========================================= */
+
+#join-team {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 520' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0' y1='0' x2='1' y2='.5'%3E%3Cstop stop-color='%2329465E'/%3E%3Cstop offset='.45' stop-color='%237698B3'/%3E%3Cstop offset='.75' stop-color='%23365D7B'/%3E%3Cstop offset='1' stop-color='%23172D43'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 200 C140 365 40 470 350 520 H0Z' fill='url(%23silk)'/%3E%3Cpath d='M0 300 C115 400 50 485 250 520 H0Z' fill='%237191A9' opacity='.55'/%3E%3Cpath d='M0 390 C65 450 90 495 185 520 H0Z' fill='%23B3C5D3' opacity='.35'/%3E%3Cpath d='M900 0 H585 C825 60 750 190 900 330Z' fill='url(%23silk)'/%3E%3Cpath d='M900 0 H700 C850 85 790 165 900 235Z' fill='%237191A9' opacity='.5'/%3E%3Cpath d='M900 0 H800 C875 70 840 120 900 155Z' fill='%23B3C5D3' opacity='.35'/%3E%3C/svg%3E"),
+
+    linear-gradient(
+      135deg,
+      #102335 0%,
+      #29465E 50%,
+      #142B40 100%
+    );
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 90px 7%;
+  text-align: center;
+}
+
+/* GROW WITH US */
+
+#join-team .gold-text {
+  color: #D5E4F0;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* MAIN HEADING */
+
+#join-team h2 {
+  color: #FFFFFF;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: normal;
+}
+
+/* MIDDLE DESCRIPTION */
+
+#join-team .join-description {
+  color: #FFFFFF;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: normal;
+  word-spacing: normal;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 20px auto 35px;
+  text-align: center;
+  opacity: 1;
+  text-shadow: none;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  #join-team {
+    padding: 65px 6%;
+  }
+
+  #join-team h2 {
+    font-size: 28px;
+  }
+
+  #join-team .join-description {
+    font-size: 16px;
+  }
+
+}
+
+/* =========================================
+   JOIN OUR DRIVING TEAM
+   PREMIUM COLOURED 3D CARDS
+   ========================================= */
+
+#join-team .join-benefits {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+/* BOTH CARDS */
+
+#join-team .join-benefit-card {
+  width: 270px;
+  min-height: 310px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+
+  background: linear-gradient(
+    180deg,
+    #FFFFFF,
+    #E9EEF2
+  );
+
+  box-shadow:
+    0 15px 30px rgba(0, 0, 0, 0.30),
+    0 4px 8px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+/* CARD HOVER EFFECT */
+
+#join-team .join-benefit-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 22px 40px rgba(0, 0, 0, 0.40);
+}
+
+/* COLOURED CARD HEADER */
+
+#join-team .join-card-header {
+  min-height: 140px;
+  padding: 22px 15px 30px;
+  border-radius: 0 0 50% 50% / 0 0 18% 18%;
+}
+
+/* GREEN CARD */
+
+#join-team .monthly-card .join-card-header {
+  background: linear-gradient(
+    135deg,
+    #315C43,
+    #80AC8E
+  );
+}
+
+/* BLUE CARD */
+
+#join-team .surprise-card .join-card-header {
+  background: linear-gradient(
+    135deg,
+    #365D7B,
+    #83B4D2
+  );
+}
+
+/* EURO AND GIFT ICONS */
+
+#join-team .join-card-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #FFFFFF;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+
+  font-size: 30px;
+  font-weight: 700;
+}
+
+#join-team .join-card-icon svg {
+  width: 29px;
+  height: 29px;
+}
+
+/* CARD HEADINGS */
+
+#join-team .join-card-header h3 {
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: normal;
+  margin: 0;
+}
+
+/* WHITE CARD BODY */
+
+#join-team .join-card-body {
+  padding: 20px 15px 25px;
+  text-align: center;
+}
+
+/* LARGE EURO AMOUNTS */
+
+#join-team .join-price {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+#join-team .monthly-card .join-price {
+  color: #315C43;
+}
+
+#join-team .surprise-card .join-price {
+  color: #29465E;
+}
+
+/* CARD DESCRIPTION */
+
+#join-team .join-card-label {
+  color: #394957;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: normal;
+  margin: 0;
+}
+
+#join-team .join-card-note {
+  color: #394957;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: normal;
+  margin: 5px 0 0;
+}
+
+/* BOTTOM COLOURED LINE */
+
+#join-team .join-card-line {
+  width: 90px;
+  height: 4px;
+  border-radius: 10px;
+  margin: 20px auto 0;
+}
+
+#join-team .monthly-card .join-card-line {
+  background: linear-gradient(
+    90deg,
+    #315C43,
+    #80AC8E
+  );
+}
+
+#join-team .surprise-card .join-card-line {
+  background: linear-gradient(
+    90deg,
+    #365D7B,
+    #83B4D2
+  );
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  #join-team .join-benefits {
+    gap: 25px;
+  }
+
+  #join-team .join-benefit-card {
+    width: 100%;
+    max-width: 280px;
+  }
+
+}
+
+/* =========================================
+   CONTACT US
+   BOTANICAL GREEN & PREMIUM PASTEL CARDS
+   ========================================= */
+
+#contact {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 500' preserveAspectRatio='none'%3E%3Cg fill='%237DA88A' opacity='.18'%3E%3Cpath d='M0 500 Q-60 230 180 120 Q250 350 0 500Z'/%3E%3Cpath d='M0 330 Q-30 100 130 20 Q180 230 0 330Z'/%3E%3Cpath d='M1000 0 Q760 30 850 250 Q1010 170 1000 0Z'/%3E%3Cpath d='M1000 180 Q750 220 820 470 Q1020 390 1000 180Z'/%3E%3C/g%3E%3Cg stroke='%23FFFFFF' stroke-width='2' fill='none' opacity='.45'%3E%3Cpath d='M0 500 Q110 320 180 120 M0 330 Q90 180 130 20 M1000 0 Q900 110 850 250 M1000 180 Q900 320 820 470'/%3E%3C/g%3E%3C/svg%3E"),
+
+    linear-gradient(
+      135deg,
+      #C5DDCD 0%,
+      #F8FAF5 50%,
+      #C1D9CA 100%
+    );
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 85px 7%;
+  text-align: center;
+}
+
+/* LET'S CONNECT */
+
+#contact .gold-text {
+  color: #315C43;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* CONTACT US HEADING */
+
+#contact h2 {
+  color: #315C43;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 45px;
+}
+
+/* THREE CARD LAYOUT */
+
+#contact .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* COMMON CARD DESIGN */
+
+#contact .contact-card {
+  position: relative;
+
+  min-width: 0;
+  min-height: 270px;
+
+  padding: 35px 18px 25px;
+
+  border: 2px solid rgba(255,255,255,0.9);
+  border-radius: 22px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-shadow:
+    0 12px 25px rgba(35,62,50,0.18),
+    0 4px 8px rgba(35,62,50,0.08);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+/* GREEN REGISTERED OFFICE CARD */
+
+#contact .office-card {
+  background: linear-gradient(
+    145deg,
+    #EAF5EC,
+    #C7E0CE
+  );
+
+  --card-dark: #315C43;
+  --card-light: #80AC8E;
+}
+
+/* BLUE CALL US CARD */
+
+#contact .phone-card {
+  background: linear-gradient(
+    145deg,
+    #EDF5FC,
+    #CADFED
+  );
+
+  --card-dark: #365D7B;
+  --card-light: #83B4D2;
+}
+
+/* LAVENDER EMAIL CARD */
+
+#contact .email-card {
+  background: linear-gradient(
+    145deg,
+    #F5EFFA,
+    #DDD0EC
+  );
+
+  --card-dark: #75628E;
+  --card-light: #AA94C4;
+}
+
+/* CURVED COLOUR HEADER */
+
+#contact .contact-card-wave {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100px;
+
+  background: linear-gradient(
+    135deg,
+    var(--card-dark),
+    var(--card-light)
+  );
+
+  border-radius:
+    0 0 50% 50% / 0 0 30% 30%;
+}
+
+/* ROUND COLOURED ICONS */
+
+#contact .contact-symbol {
+  position: relative;
+  z-index: 1;
+
+  width: 72px;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 30px;
+
+  color: #FFFFFF;
+  background: var(--card-dark);
+
+  border: 3px solid #FFFFFF;
+  border-radius: 50%;
+
+  box-shadow:
+    0 6px 12px rgba(0,0,0,0.20);
+}
+
+#contact .contact-symbol svg {
+  width: 32px;
+  height: 32px;
+}
+
+/* CARD HEADINGS */
+
+#contact .contact-card h3 {
+  position: relative;
+
+  color: var(--card-dark);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+
+  margin: 0 0 15px;
+}
+
+/* CONTACT DETAILS */
+
+#contact .contact-card p,
+#contact .contact-card a {
+  color: #293A34;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.7;
+  letter-spacing: normal;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+#contact .contact-card p {
+  margin: 0 0 20px;
+}
+
+#contact .contact-card a:hover {
+  color: var(--card-dark);
+  text-decoration: underline;
+}
+
+/* BOTTOM COLOURED LINE */
+
+#contact .contact-card-line {
+  width: 85px;
+  height: 4px;
+
+  margin: auto auto 0;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    var(--card-dark),
+    var(--card-light)
+  );
+}
+
+/* 3D HOVER EFFECT */
+
+#contact .contact-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 20px 35px rgba(35,62,50,0.25);
+}
+
+/* COMPANY NIF */
+
+#contact .company-nif {
+  display: inline-block;
+
+  margin: 35px auto 0;
+  padding: 12px 28px;
+
+  background: #315C43;
+  color: #FFFFFF;
+
+  border: none;
+  border-radius: 30px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  box-shadow:
+    0 5px 12px rgba(49,92,67,0.20);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  #contact {
+    padding: 65px 6%;
+  }
+
+  #contact h2 {
+    font-size: 30px;
+  }
+
+  #contact .contact-grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    gap: 25px;
+  }
+
+  #contact .contact-card {
+    min-height: 250px;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #contact .contact-card {
+    transition: none;
+  }
+
+  #contact .contact-card:hover {
+    transform: none;
+  }
+
+}
+
+
+/* =========================================
+   PREMIUM SKY BLUE COMPANY FOOTER
+   ========================================= */
+
+
+.site-footer {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  padding: 125px 0 0;
+  overflow: hidden;
+  color: #17251E;
+
+  background-color: #A4D8F0;
+
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 650' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='mint' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop stop-color='%23E8F2D9'/%3E%3Cstop offset='1' stop-color='%23A9C88D'/%3E%3C/linearGradient%3E%3ClinearGradient id='leaf' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23B4D879'/%3E%3Cstop offset='.35' stop-color='%2377B34C'/%3E%3Cstop offset='.7' stop-color='%233F7C32'/%3E%3Cstop offset='1' stop-color='%23174C28'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold'%3E%3Cstop stop-color='%23BFA36B'/%3E%3Cstop offset='.5' stop-color='%23EAD9AB'/%3E%3Cstop offset='1' stop-color='%23C8B078'/%3E%3C/linearGradient%3E%3Cg id='leafshape'%3E%3Cpath d='M0 0 Q45 -85 150 -40 Q100 45 0 0Z' fill='url(%23leaf)'/%3E%3Cpath d='M0 0 Q75 -20 150 -40' stroke='%23D4E9B3' stroke-width='1.5' fill='none'/%3E%3Cpath d='M30 -8 L48 -40 M55 -15 L80 -55 M85 -23 L112 -51 M35 -10 L65 10 M65 -18 L95 0 M95 -26 L125 -15' stroke='%23D4E9B3' stroke-opacity='.45' fill='none'/%3E%3C/g%3E%3C/defs%3E%3Cpath d='M0 0 H1440 V95 C1260 150 1150 10 930 65 S650 145 440 80 S140 25 0 100Z' fill='url(%23mint)'/%3E%3Cpath d='M0 100 C140 25 230 15 440 80 S710 120 930 65 S1260 150 1440 95' stroke='%23315C43' stroke-width='15' fill='none'/%3E%3Cpath d='M0 107 C140 32 230 22 440 87 S710 127 930 72 S1260 157 1440 102' stroke='url(%23gold)' stroke-width='4' fill='none'/%3E%3Cg opacity='.95'%3E%3Cuse href='%23leafshape' transform='translate(0 0) rotate(65)'/%3E%3Cuse href='%23leafshape' transform='translate(55 0) rotate(48) scale(.85)'/%3E%3Cuse href='%23leafshape' transform='translate(120 0) rotate(30) scale(.75)'/%3E%3C/g%3E%3C/svg%3E"),
+
+    radial-gradient(
+      ellipse at 30% 35%,
+      #D1EDF8,
+      transparent 65%
+    ),
+
+    linear-gradient(
+      120deg,
+      #91CCE7,
+      #B7E2F4,
+      #83C5E4
+    );
+
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* REMOVE OLD WAVE DESIGN */
+
+.site-footer .footer-wave,
+.site-footer .footer-brush-design,
+.site-footer::before,
+.site-footer::after {
+  display: none;
+}
+
+/* FIVE COLUMN OPEN LAYOUT */
+
+.site-footer .footer-content {
+  position: relative;
+  display: grid;
+
+  grid-template-columns:
+    1.65fr 0.9fr 1.1fr 1.15fr 1.3fr;
+
+  gap: 28px;
+  align-items: start;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 40px 4% 85px;
+
+  background: transparent !important;
+}
+
+/* TRANSPARENT COMPANY LOGO */
+
+.site-footer .footer-brand {
+  margin-bottom: 20px;
+}
+
+.site-footer .footer-company-logo {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  filter: none;
+  opacity: 1;
+}
+
+/* REMOVE ALL COLUMN LINES AND BOXES */
+
+.site-footer .footer-column,
+.site-footer .footer-about {
+  min-width: 0;
+  padding-left: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0;
+}
+
+.site-footer .footer-column::before,
+.site-footer .footer-column::after {
+  display: none;
+}
+
+/* DARK GREEN HEADINGS */
+
+.site-footer h3 {
+  position: relative;
+  font-family: Georgia, serif;
+  color: #164D30;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 26px;
+  line-height: 1.3;
+}
+
+/* SOFT GOLDEN HEADING UNDERLINE */
+
+.site-footer h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 55px;
+  height: 1.5px;
+
+  background: linear-gradient(
+    90deg,
+    #BFA36B,
+    #EAD9AB,
+    transparent
+  );
+}
+
+/* COMPANY TAGLINE */
+
+.site-footer .footer-about h4 {
+  font-family: Georgia, serif;
+  color: #164D30;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 22px;
+}
+
+/* DARK READABLE CONTENT */
+
+.site-footer p,
+.site-footer a,
+.site-footer span {
+  color: #17251E;
+  font-size: 14px;
+  line-height: 1.7;
+  letter-spacing: 0;
+}
+
+.site-footer .footer-about p {
+  margin: 0 0 16px;
+}
+
+/* QUICK LINKS AND SERVICES */
+
+.site-footer .footer-column > a,
+.site-footer .service-arrow {
+  position: relative;
+  display: block;
+  padding-left: 16px;
+  margin: 0 0 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* GREEN ARROWS */
+
+.site-footer .footer-column > a::before,
+.site-footer .service-arrow::before {
+  content: "›";
+  position: absolute;
+  top: -3px;
+  left: 0;
+  color: #24633D;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.site-footer a:hover {
+  color: #287A42;
+}
+
+.site-footer .project-heading {
+  margin-top: 30px;
+}
+
+/* COMPANY LOCATION */
+
+.site-footer .footer-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.site-footer .footer-location svg {
+  width: 24px;
+  height: 24px;
+  color: #164D30;
+  flex-shrink: 0;
+}
+
+.site-footer .footer-location span {
+  font-family: Georgia, serif;
+  color: #164D30;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.site-footer .footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 22px 0 0 32px;
+}
+
+.site-footer .footer-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  color: #164D30;
+  background: transparent;
+  border: none;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.site-footer .footer-socials svg {
+  width: 28px;
+  height: 28px;
+}
+
+.site-footer .footer-socials a:hover {
+  transform: translateY(-4px);
+  color: #B99850;
+}
+
+/* CONTACT INFORMATION */
+
+.site-footer .footer-contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.site-footer .footer-contact-row > div {
+  min-width: 0;
+}
+
+.site-footer .footer-contact-row svg {
+  width: 24px;
+  height: 24px;
+  color: #164D30;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.site-footer .footer-contact-row strong {
+  display: block;
+  font-family: Georgia, serif;
+  color: #164D30;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.site-footer .footer-contact-row p {
+  margin: 0;
+}
+
+.site-footer .footer-contact-row a {
+  display: block;
+  padding: 0;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.site-footer .footer-contact-row a::before {
+  content: none;
+}
+
+/* DARK GREEN COPYRIGHT BASE */
+
+.site-footer .footer-bottom {
+  position: relative;
+  padding: 28px 15px;
+  text-align: center;
+  background: linear-gradient(
+    120deg,
+    #185B39,
+    #064D32,
+    #06351D
+  );
+  border: none;
+}
+
+/* BOTTOM SOFT GOLDEN WAVE */
+
+.site-footer .footer-bottom::before {
+  content: "";
+  position: absolute;
+  top: -44px;
+  left: 0;
+  width: 100%;
+  height: 46px;
+
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 65' preserveAspectRatio='none'%3E%3Cpath d='M0 35 C240 85 380 -5 650 25 S1100 65 1440 8 V65 H0Z' fill='%23064D32'/%3E%3Cpath d='M0 35 C240 85 380 -5 650 25 S1100 65 1440 8' fill='none' stroke='%23C8B078' stroke-width='4'/%3E%3C/svg%3E");
+
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.site-footer .footer-bottom p {
+  position: relative;
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  color: #FFFFFF;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+  .site-footer .footer-content {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+    gap: 35px;
+  }
+
+  .site-footer {
+    background-size: 100% 230px, cover, cover;
+    background-position: top center, center, center;
+  }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+  .site-footer {
+    padding-top: 100px;
+    background-size: 100% 160px, cover, cover;
+  }
+
+  .site-footer .footer-content {
+    grid-template-columns: 1fr;
+    padding: 30px 7% 75px;
+    gap: 35px;
+  }
+
+  .site-footer .footer-column {
+    border: none;
+    padding-left: 0;
+  }
+
+  .site-footer .footer-company-logo {
+    max-width: 290px;
+  }
+
+  .site-footer .footer-socials {
+    margin-left: 0;
+  }
+
+  .site-footer h3 {
+    font-size: 22px;
+  }
+
+}
+
+
+/* =========================================
+   FOOTER FINAL SPACING ADJUSTMENT
+   ========================================= */
+
+/* MOVE ALL FOUR COLUMNS DOWN */
+
+.site-footer .footer-content > .footer-column {
+  padding-top: 40px;
+}
+
+/* REDUCE LOGO AND TAGLINE GAP */
+
+.site-footer .footer-brand {
+  margin-bottom: 5px;
+}
+
+.site-footer .footer-company-logo {
+  margin-top: -15px;
+  margin-bottom: -20px;
+}
+
+/* COMPANY TAGLINE SPACING */
+
+.site-footer .footer-about h4 {
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+/* SOFT GOLDEN HEADING LINE */
+
+.site-footer h3::after {
+  width: 65px;
+  height: 2px;
+}
+
+/* REDUCE EXTRA EMPTY SPACE */
+
+.site-footer .footer-content {
+  padding-bottom: 65px;
+}
+
+/* MOBILE SPACING */
+
+@media (max-width: 650px) {
+
+  .site-footer .footer-content > .footer-column {
+    padding-top: 0;
+  }
+
+}
+
+/* FOOTER LOGO LEFT ALIGNMENT */
+
+.site-footer .footer-company-logo {
+  transform: translateX(-20px);
+}
+
+@media (max-width: 650px) {
+  .site-footer .footer-company-logo {
+    transform: none;
+  }
+}
+
+
+/* =========================================
+   FOOTER BOTTOM LEAVES FIX
+   ========================================= */
+
+.site-footer::before,
+.site-footer::after {
+  content: "";
+  display: block;
+  position: absolute;
+  bottom: 0;
+  width: 155px;
+  height: 145px;
+  z-index: 3;
+  pointer-events: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 170'%3E%3Cdefs%3E%3ClinearGradient id='leaf' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2398C76A'/%3E%3Cstop offset='.5' stop-color='%235B963E'/%3E%3Cstop offset='1' stop-color='%232D6034'/%3E%3C/linearGradient%3E%3Cg id='l'%3E%3Cpath d='M0 0 Q-38 -65 0 -125 Q45 -65 0 0Z' fill='url(%23leaf)'/%3E%3Cpath d='M0 0 L0 -115 M0 -30 L-20 -55 M0 -50 L22 -77 M0 -75 L-14 -95' stroke='%23C7DDA6' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23l' transform='translate(12 170) rotate(-5)'/%3E%3Cuse href='%23l' transform='translate(12 170) rotate(45) scale(1.05)'/%3E%3Cuse href='%23l' transform='translate(12 170) rotate(75) scale(1.2)'/%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: bottom;
+}
+
+/* LEFT SIDE LEAVES */
+
+.site-footer::before {
+  left: 0;
+}
+
+/* RIGHT SIDE LEAVES */
+
+.site-footer::after {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+/* KEEP CONTENT ABOVE DECORATION */
+
+.site-footer .footer-content {
+  z-index: 4;
+}
+
+.site-footer .footer-bottom p {
+  position: relative;
+  z-index: 4;
+}
+
+/* MOBILE LEAVES */
+
+@media (max-width: 650px) {
+
+  .site-footer::before,
+  .site-footer::after {
+    width: 65px;
+    height: 65px;
+  }
+
+  .site-footer .footer-bottom {
+    padding-left: 65px;
+    padding-right: 65px;
+  }
+
+}
+
+/* FINAL BOTTOM LEAVES POSITION */
+
+@media (min-width: 651px) {
+
+  .site-footer::before,
+  .site-footer::after {
+    width: 185px;
+    height: 180px;
+    bottom: 12px;
+  }
+
+}
+
+/* WEBSITE DESIGN AND DEVELOPER CREDIT */
+
+.footer-bottom .developer-credit {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #FFFFFF;
+  text-align: center;
+  letter-spacing: 0.4px;
+}
+
+.footer-bottom .developer-credit strong {
+  color: #E8CB85;
+  font-weight: 700;
+}
+
+.footer-bottom .developer-credit span {
+  color: #FFFFFF !important;
+}
+
+/* FOOTER COPYRIGHT TEXT SIZE */
+
+.footer-bottom p {
+  font-size: 15px !important;
+  line-height: 1.7;
+}
+
+.footer-bottom .developer-credit {
+  font-size: 15px !important;
+  margin-top: 5px;
+}
+
+.footer-bottom .developer-credit strong {
+  font-size: 16px;
+  color: #E8CB85;
+  font-weight: 700;
+}
+
+/* =========================================
+   OUR FLEET - MOBILE ONLY CORRECTION
+   ========================================= */
+
+@media (max-width: 700px) {
+
+  .fleet-full-background {
+    background-image: none;
+    background-color: #EAF1E8;
+    padding: 35px 5% 25px;
+  }
+
+  .fleet-grid {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 25px;
+    padding: 0;
+    margin: 25px auto 0;
+  }
+
+  .fleet-card {
+    background: transparent;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 15px;
+  }
+
+  .fleet-image {
+    background-image: url("images/fleet-background.png");
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    height: 240px;
+    padding: 35px 12px 12px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+
+  .fleet-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  .fleet-card h3 {
+    color: #315C43;
+    font-size: 22px;
+    text-shadow: none;
+  }
+
+  .fleet-card p {
+    color: #303A34;
+    font-size: 14px;
+    text-shadow: none;
+  }
+
+}
+
+/* END MOBILE FLEET CORRECTION */
+
+/* MOBILE SIDEBAR - DESKTOP PROTECTION */
+
+.mobile-menu-toggle,
+.mobile-menu-overlay,
+.mobile-sidebar-header {
+  display: none;
+}
+
+/* =========================================
+   MOBILE LEFT SIDEBAR NAVIGATION
+   ========================================= */
+
+@media (max-width: 800px) {
+
+  .header {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    padding: 22px 45px;
+  }
+
+  .header .company-logo {
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  /* MOBILE MENU BUTTON */
+
+  .mobile-menu-toggle {
+    display: block;
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #315C43;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 5;
+  }
+
+  /* LEFT SIDEBAR */
+
+  .header #mainNavigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 85%;
+    max-width: 340px;
+    height: 100dvh;
+    background: #315C43;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 20px;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.35s ease,
+                visibility 0.35s;
+    z-index: 10001;
+  }
+
+  .header #mainNavigation.mobile-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  /* SIDEBAR COMPANY LOGO */
+
+  .mobile-sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+    background: transparent;
+    border-radius: 8px;
+  }
+
+  .mobile-sidebar-logo {
+    width: 80%;
+    min-width: 0;
+    height: auto;
+    object-fit: contain;
+  }
+
+  /* CLOSE BUTTON */
+
+  .mobile-menu-close {
+    background: transparent;
+    border: none;
+    color: #315C43;
+    font-size: 32px;
+    cursor: pointer;
+  }
+
+  /* NAVIGATION LINKS */
+
+  #mainNavigation > a,
+  #mainNavigation .dropdown-title {
+    display: block;
+    width: 100%;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 15px 5px;
+    white-space: normal;
+    border-bottom: 1px solid #A8BBA2;
+  }
+
+  /* DROPDOWN MENUS */
+
+  #mainNavigation .nav-dropdown {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  #mainNavigation .dropdown-title::after {
+    float: right;
+    color: #E5C477;
+    margin-top: 6px;
+}
+
+  #mainNavigation .dropdown-menu {
+    display: none;
+    position: static;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    background: #426D4E;
+    border: none;
+    box-shadow: none;
+    margin: 0;
+  }
+
+  #mainNavigation .nav-dropdown.dropdown-open
+  .dropdown-menu {
+    display: block;
+  }
+
+  #mainNavigation .dropdown-menu a {
+    color: #FFFFFF;
+    font-size: 14px;
+    white-space: normal;
+    border-bottom: 1px solid #668A70;
+    padding: 12px;
+  }
+
+  /* DARK SCREEN OVERLAY */
+
+  .mobile-menu-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.50);
+    z-index: 10000;
+  }
+
+  .mobile-menu-overlay.mobile-open {
+    display: block;
+  }
+
+}
+
+/* END MOBILE SIDEBAR NAVIGATION */
+
+/* MOBILE SIDEBAR - FINAL CREAM THEME */
+
+@media (max-width: 800px) {
+
+  .header #mainNavigation {
+    background: #E9E0CF;
+  }
+
+  .mobile-sidebar-header {
+    background: transparent;
+    border-bottom: 2px solid #C9A45C;
+    border-radius: 0;
+  }
+
+  .mobile-menu-close {
+    color: #315C43;
+  }
+
+  #mainNavigation > a,
+  #mainNavigation .dropdown-title {
+    color: #315C43;
+    font-weight: 700;
+    border-bottom: 1px solid #C9B78F;
+  }
+
+  #mainNavigation .dropdown-title::after {
+    color: #947542;
+  }
+
+  #mainNavigation .dropdown-menu {
+    background: #F7F3E9;
+  }
+
+  #mainNavigation .dropdown-menu a {
+    color: #315C43;
+    border-bottom: 1px solid #D8C59B;
+  }
+
+}
+
+/* END MOBILE SIDEBAR CREAM THEME */
+
+/* =========================================
+   OUR SERVICES - SELECTED CARD HIGHLIGHT
+   ========================================= */
+
+.company-service-card {
+  scroll-margin-top: 120px;
+}
+
+.company-service-card:target {
+  outline: 3px solid #C9A45C;
+  outline-offset: 3px;
+  box-shadow: 0 0 25px rgba(201, 164, 92, 0.65);
+}
+
+/* END SERVICE CARD HIGHLIGHT */
+
+/* SERVICE CARD HEADING HIGHLIGHT */
+
+#residency:target h3,
+#green-receipt:target h3,
+#employment:target h3,
+#financas:target h3,
+#social-security:target h3,
+#health-passport:target h3 {
+  transform: scale(1.02);
+  transform-origin: left center;
+  font-weight: 900;
+  text-shadow: 0 0 10px currentColor;
+  transition: transform 0.3s ease;
+}
+
+/* REMOVE OUTER SERVICE CARD HIGHLIGHT */
+
+#residency:target,
+#green-receipt:target,
+#employment:target,
+#financas:target,
+#social-security:target,
+#health-passport:target {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* FOOTER ARROW ALIGNMENT FIX */
+
+.site-footer .footer-column > a::before,
+.site-footer .service-arrow::before {
+    top: 0;
+    line-height: 23.8px;
+    transform: translateY(-2px);
+}
+
+/* OUR SERVICES - MOBILE HEADING FINAL */
+
+@media (max-width: 768px) {
+
+  #services .services-heading {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding-top: 170px;
+    padding-bottom: 10px;
+  }
+
+  #services .services-subtitle {
+    color: #234833;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    text-shadow: none;
+  }
+
+  #services .services-heading h2 {
+    font-size: 28px;
+    letter-spacing: 0;
+    line-height: 1.3;
+    text-shadow: none;
+  }
+
+  #services .services-intro {
+    color: #234833;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.5;
+    text-shadow: none;
+  }
+
+}
+
+/* PROJECT POSTER ALIGNMENT */
+@media (min-width: 769px) {
+    .project-poster {
+        margin-top: 35px;
+    }
+}
+
+/* =====================================
+   TVDE POSTS & REELS SECTION
+   ===================================== */
+
+.posts-reels-section {
+    background: linear-gradient(
+        135deg,
+        #F0F7FA,
+        #DFEDF5,
+        #F5FAFC
+    );
+    padding: 65px 7%;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* SECTION HEADINGS */
+
+.posts-reels-section .gold-text {
+    color: #947542;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.posts-reels-section h2 {
+    color: #315C43;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.reels-subtitle {
+    color: #755015;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* POSTER AND VIDEO LAYOUT */
+
+.posts-reels-grid {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+/* POSTER CARD */
+
+.tvde-post-card {
+    text-align: center;
+    animation: tvdePostEnter 1.2s ease both;
+}
+
+.tvde-post-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    border: 1px solid #B89B62;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* VIDEO CARD */
+
+.tvde-reel-card {
+    text-align: center;
+    animation: tvdeReelEnter 1.2s ease both;
+}
+
+.tvde-reel-card video {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    max-height: 420px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 12px;
+    border: 1px solid #B89B62;
+    background: #000000;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* POSTER AND VIDEO TITLES */
+
+.tvde-post-card h3,
+.tvde-reel-card h3 {
+    color: #315C43;
+    font-size: 19px;
+    font-weight: 700;
+    margin-top: 18px;
+}
+
+/* SLIDE ANIMATIONS */
+
+@keyframes tvdePostEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes tvdeReelEnter {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .posts-reels-section {
+        padding: 45px 6%;
+    }
+
+    .posts-reels-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .posts-reels-section h2 {
+        font-size: 28px;
+    }
+
+    .reels-subtitle {
+        font-size: 19px;
+    }
+
+    .tvde-reel-card video {
+        max-height: 380px;
+    }
+
+    .tvde-post-card h3,
+    .tvde-reel-card h3 {
+        font-size: 17px;
+    }
+}
+
+/* POSTS & REELS VIDEO SIZE FIX */
+
+.tvde-reel-card video {
+    width: auto;
+    max-width: 100%;
+    height: 380px;
+    max-height: none;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.posts-reels-grid {
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .tvde-reel-card video {
+        height: 340px;
+    }
+}
+
+/* =====================================
+   POSTS & REELS BACKGROUND DESIGN
+   ===================================== */
+
+.posts-reels-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: linear-gradient(
+        135deg,
+        #E4EDE6 0%,
+        #F7F6EF 50%,
+        #E1EBE4 100%
+    );
+}
+
+/* TOP LEFT DECORATIVE WAVE */
+
+.posts-reels-section::before {
+    content: "";
+    position: absolute;
+    top: -220px;
+    left: -180px;
+    width: 650px;
+    height: 420px;
+
+    background: linear-gradient(
+        135deg,
+        #A5C0AD,
+        #D4E3D8
+    );
+
+    border-radius: 50%;
+    border-bottom: 2px solid #C4A66B;
+    box-shadow: 0 18px 0 #DCE8DF;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* BOTTOM RIGHT DECORATIVE WAVE */
+
+.posts-reels-section::after {
+    content: "";
+    position: absolute;
+    bottom: -240px;
+    right: -180px;
+    width: 700px;
+    height: 430px;
+
+    background: linear-gradient(
+        135deg,
+        #D4E3D8,
+        #A5C0AD
+    );
+
+    border-radius: 50%;
+    border-top: 2px solid #C4A66B;
+    box-shadow: 0 -18px 0 #DCE8DF;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* SECTION HEADING COLORS */
+
+.posts-reels-section .gold-text {
+    color: #947542;
+    font-weight: 800;
+}
+
+.posts-reels-section h2 {
+    color: #315C43;
+    font-weight: 800;
+}
+
+.posts-reels-section .reels-subtitle {
+    color: #303A34;
+}
+
+/* MOBILE BACKGROUND DESIGN */
+
+@media (max-width: 768px) {
+
+    .posts-reels-section::before {
+        width: 400px;
+        height: 300px;
+        top: -190px;
+        left: -180px;
+    }
+
+    .posts-reels-section::after {
+        width: 400px;
+        height: 300px;
+        bottom: -190px;
+        right: -180px;
+    }
+}
+
+/* TVDE EXAM APP SUB DROPDOWN */
+
+.tvde-sub-dropdown {
+    width: 100%;
+}
+
+.tvde-sub-dropdown summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    color: #315C43;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    gap: 15px;
+}
+
+.tvde-sub-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.tvde-sub-dropdown summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid #947542;
+    border-bottom: 2px solid #947542;
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+}
+
+.tvde-sub-dropdown[open] summary::after {
+    transform: rotate(225deg);
+}
+
+.tvde-sub-menu {
+    padding: 5px 0 8px 12px;
+    background: #F4F1E8;
+    border-left: 2px solid #947542;
+    margin: 0 10px 8px;
+}
+
+.tvde-sub-menu a {
+    display: block;
+    padding: 10px 12px;
+    color: #315C43;
+    font-size: 13px;
+}
+
+.tvde-sub-menu a:hover {
+    background: #E1EBE4;
+}
+
+/* POSTS & REELS SCROLL ANIMATION */
+
+.posts-reels-section .tvde-post-card,
+.posts-reels-section .tvde-reel-card {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: transform 1.2s ease,
+                opacity 1.2s ease;
+}
+
+/* POSTER ENTER FROM LEFT */
+
+.posts-reels-section.scroll-ready .tvde-post-card {
+    opacity: 0;
+    transform: translateX(-100px);
+}
+
+/* VIDEO ENTER FROM RIGHT */
+
+.posts-reels-section.scroll-ready .tvde-reel-card {
+    opacity: 0;
+    transform: translateX(100px);
+}
+
+/* FINAL POSITION */
+
+.posts-reels-section.scroll-ready.show-reels .tvde-post-card,
+.posts-reels-section.scroll-ready.show-reels .tvde-reel-card {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* MOBILE ANIMATION */
+
+@media (max-width: 768px) {
+
+    .posts-reels-section.scroll-ready .tvde-post-card {
+        transform: translateX(-35px);
+    }
+
+    .posts-reels-section.scroll-ready .tvde-reel-card {
+        transform: translateX(35px);
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .posts-reels-section .tvde-post-card,
+    .posts-reels-section .tvde-reel-card {
+        transition: none;
+    }
+}
+
+/* =====================================
+   FOOTER LEGAL LINKS
+   ===================================== */
+
+.footer-legal-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 5px;
+}
+
+.footer-legal-links a {
+    color: #E5CD96;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-legal-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.legal-separator {
+    color: #E5CD96;
+    font-size: 13px;
+}
+
+/* FOOTER LEGAL LINKS - GOLDEN ARROWS */
+
+.footer-legal-links a::before {
+    content: "\203A";
+    color: #E5CD96;
+    font-size: 19px;
+    font-weight: bold;
+    margin-right: 7px;
+}
+
+.footer-legal-links a {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.footer-legal-links a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.footer-legal-links a:hover::before {
+    color: #FFFFFF;
+}
+
+
+/* =====================================
+   COOKIE CONSENT BANNER
+===================================== */
+
+.cookie-consent {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    z-index: 9999;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px;
+    box-sizing: border-box;
+    background: linear-gradient(
+        135deg, #EAF6FC, #DCEAF0
+    );
+    border: 1px solid #C5A66B;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.18);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    animation: cookieSlideUp 0.6s ease;
+}
+
+.cookie-consent[hidden],
+.cookie-preferences[hidden] {
+    display: none !important;
+}
+
+.cookie-content {
+    flex: 1;
+}
+
+.cookie-content h3 {
+    color: #315C43;
+    font-size: 23px;
+    margin: 0 0 10px;
+    font-weight: 700;
+}
+
+.cookie-content p {
+    color: #315C43;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 10px;
+}
+
+.cookie-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: #755015;
+}
+
+.cookie-links a {
+    color: #755015;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.cookie-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 200px;
+}
+
+.cookie-buttons button,
+.cookie-preferences button {
+    background: #315C43;
+    color: white;
+    padding: 12px 20px;
+    border: 1px solid #315C43;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cookie-buttons button:hover,
+.cookie-preferences button:hover {
+    background: #244733;
+}
+
+#manageCookies {
+    background: #F3E9D7;
+    color: #315C43;
+    border: 1px solid #C5A66B;
+}
+
+#manageCookies:hover {
+    background: #E9DCC4;
+}
+
+.cookie-preferences {
+    background: rgba(255,255,255,0.7);
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.cookie-preferences label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #315C43;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.cookie-preferences input {
+    accent-color: #315C43;
+}
+
+@keyframes cookieSlideUp {
+    from {
+        transform: translateY(120%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .cookie-consent {
+        flex-direction: column;
+        align-items: stretch;
+        bottom: 10px;
+        left: 10px;
+        right: 10px;
+        padding: 18px;
+        gap: 15px;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+    .cookie-content h3 {
+        font-size: 20px;
+    }
+
+    .cookie-buttons {
+        min-width: 0;
+    }
+
+    .cookie-buttons button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cookie-consent {
+        animation: none;
+    }
+}
+
+/* COOKIE BANNER TEXT IMPROVEMENT */
+
+.cookie-content h3 {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.cookie-content p {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.cookie-links {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cookie-preferences label {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.cookie-buttons button {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   ABOUT US PAGE BANNER
+   ===================================== */
+
+.about-us-page .about-page-banner {
+
+    background-image: url("images/about-background.png");
+    background-size: 100% 100%;
+    background-position: center top;
+    background-repeat: no-repeat;
+
+    min-height: 340px;
+    padding: 35px 15px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    overflow: hidden;
+    gap: 0;
+}
+
+
+/* ABOUT US COMPANY ICON */
+
+.about-us-page .about-banner-icon {
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+    background: #315C43;
+    border: 2px solid #C5A45D;
+
+    color: #E5CD96;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.about-us-page .about-banner-icon svg {
+
+    width: 36px;
+    height: 36px;
+
+}
+
+
+/* ABOUT US HEADING */
+
+.about-us-page .about-page-banner h1 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 2.5vw, 34px);
+    color: #315C43;
+    margin: 5px 0 10px;
+    font-weight: bold;
+    line-height: 1.6;
+    text-shadow: none;
+
+}
+
+
+/* HOME - ABOUT US BREADCRUMB */
+
+.about-us-page .about-page-breadcrumb {
+
+    background: #F5EBD7;
+    border: 1.5px solid #C5A45D;
+    border-radius: 40px;
+
+    padding: 9px 22px;
+
+    color: #315C43;
+    font-size: 13px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+    box-shadow: none;
+
+}
+
+
+/* BREADCRUMB HOME LINK */
+
+.about-us-page .about-page-breadcrumb a {
+
+    color: #315C43;
+    text-decoration: none;
+
+}
+
+.about-us-page .about-page-breadcrumb a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* BREADCRUMB SMALL LINE */
+
+.about-us-page .about-breadcrumb-hyphen {
+
+    display: inline-block;
+    width: 10px;
+    height: 2px;
+
+    background: #315C43;
+    vertical-align: middle;
+    margin: 0 3px;
+
+}
+
+/* ABOUT US BANNER POSITION */
+
+.about-us-page .about-banner-icon,
+.about-us-page .about-page-banner h1,
+.about-us-page .about-page-breadcrumb {
+
+    transform: translate(10px, -30px);
+
+}
+
+/* =====================================
+   ABOUT US BANNER ANIMATION
+   ===================================== */
+.about-us-page .about-page-banner.is-visible .about-banner-icon,
+.about-us-page .about-page-banner.is-visible h1,
+.about-us-page .about-page-banner.is-visible .about-page-breadcrumb {
+
+    animation: aboutSlideFromLeft 2.5s ease-out 0.6s both;
+
+}
+
+
+@keyframes aboutSlideFromLeft {
+
+    from {
+        opacity: 0;
+        transform: translate(-100vw, -30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(10px, -30px);
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-us-page .about-banner-icon,
+    .about-us-page .about-page-banner h1,
+    .about-us-page .about-page-breadcrumb {
+
+        animation: none;
+        opacity: 1;
+        transform: translate(10px, -30px);
+
+    }
+
+}
+
+/* MOBILE RESPONSIVE BANNER */
+
+@media (max-width: 800px) {
+
+    .about-us-page .about-page-banner {
+
+        min-height: 250px;
+        padding: 25px 15px;
+        background-size: 100% 100%;
+        background-position: center;
+        background-attachment: scroll;
+
+    }
+
+    .about-us-page .about-banner-icon {
+
+        width: 48px;
+        height: 48px;
+
+    }
+
+    .about-us-page .about-page-banner h1 {
+
+        font-size: 25px;
+        text-shadow: 0 0 6px #ffffff,
+                     0 0 10px #ffffff;
+
+    }
+
+    .about-us-page .about-banner-icon,
+    .about-us-page .about-page-banner h1,
+    .about-us-page .about-page-breadcrumb {
+
+        position: relative;
+        left: -35px;
+
+    }
+
+}
+
+/* END MOBILE RESPONSIVE BANNER */
+
+/* END ABOUT US PAGE BANNER */
+
+/* =====================================
+   ABOUT OUR COMPANY
+   PORTUGUESE HERITAGE DESIGN
+   ===================================== */
+
+.about-us-page .about-page-content {
+
+    background:
+     linear-gradient(
+    90deg,
+    rgba(247,241,228,0.05) 0%,
+    rgba(247,241,228,0.35) 24%,
+    rgba(247,241,228,0.65) 50%,
+    rgba(247,241,228,0.35) 76%,
+    rgba(247,241,228,0.05) 100%
+       ),
+
+        url("images/about-company-background.png")
+        center center / cover no-repeat;
+
+    background-color: #F7F1E4;
+
+    padding: 65px 6%;
+    text-align: center;
+    color: #315C43;
+
+}
+
+
+/* COMPANY CONTENT AREA */
+
+.about-us-page .about-company-inner {
+
+    max-width: 850px;
+    margin: 0 auto;
+
+}
+
+
+/* WHO WE ARE */
+
+.about-us-page .about-company-label {
+
+    color: #755015;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+
+}
+
+
+/* ABOUT OUR COMPANY HEADING */
+
+.about-us-page .about-company-inner h2 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 3vw, 38px);
+    color: #315C43;
+
+}
+
+
+/* GOLDEN DIVIDER */
+
+.about-us-page .about-company-divider {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    max-width: 350px;
+    margin: 14px auto 22px;
+
+    color: #A68543;
+    font-size: 24px;
+
+}
+
+.about-us-page .about-company-divider::before,
+.about-us-page .about-company-divider::after {
+
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #C5A45D;
+
+}
+
+
+/* COMPANY NAME */
+
+.about-us-page .about-company-inner h3 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3vw, 34px);
+    color: #315C43;
+
+}
+
+
+/* ESTABLISHED IN 2025 */
+
+.about-us-page .about-company-established {
+
+    color: #755015;
+    font-weight: 700;
+    margin: 8px 0 15px;
+
+}
+
+
+/* COMPANY TAGLINE */
+
+.about-us-page .about-company-inner h4 {
+
+    font-size: 20px;
+    color: #315C43;
+    margin-bottom: 24px;
+
+}
+
+
+/* COMPANY DESCRIPTION */
+.about-us-page .about-company-description {
+
+    color: #183528;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.85;
+
+    text-shadow:
+        0 0 4px #F7F1E4,
+        0 0 8px #F7F1E4;
+
+    margin: 0 auto 18px;
+
+}
+
+/* COMPANY MOTTO */
+
+.about-us-page .about-company-motto {
+
+    color: #315C43;
+    font-size: 17px;
+    font-weight: 700;
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+   ===================================== */
+
+@media (max-width: 800px) {
+
+    .about-us-page .about-page-content {
+
+        padding: 40px 6%;
+        background-color: #F7F1E4;
+        background-blend-mode: normal;
+
+    }
+
+    .about-us-page .about-company-inner {
+
+        text-shadow: 0 0 8px #F7F1E4;
+
+    }
+
+    .about-us-page .about-company-description {
+
+        font-size: 15px;
+
+    }
+
+    .about-us-page .about-company-inner h4 {
+
+        font-size: 18px;
+
+    }
+
+}
+
+/* END ABOUT OUR COMPANY */
+
+/* ABOUT COMPANY TEXT CLARITY */
+
+.about-us-page .about-company-established,
+.about-us-page .about-company-inner h4,
+.about-us-page .about-company-motto {
+
+    color: #183528;
+    font-weight: 800;
+
+    text-shadow:
+        0 0 4px #F7F1E4,
+        0 0 8px #F7F1E4;
+
+}
+
+/* =====================================
+   ABOUT COMPANY SHARED BACKGROUND
+   ===================================== */
+
+.about-us-page .about-company-shared-background {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(247,241,228,0.05) 0%,
+            rgba(247,241,228,0.35) 24%,
+            rgba(247,241,228,0.65) 50%,
+            rgba(247,241,228,0.35) 76%,
+            rgba(247,241,228,0.05) 100%
+        ),
+        url("images/about-company-background.png");
+
+   background-size: 100% 130%;
+background-position: center bottom;
+background-repeat: no-repeat;
+
+}
+
+.about-us-page .about-page-content {
+
+    background: transparent;
+    padding-bottom: 30px;
+
+}
+
+
+/* =====================================
+   OUR CORPORATE IDENTITY
+   ===================================== */
+
+.about-us-page .about-corporate-identity {
+
+    background: transparent;
+    padding: 25px 6% 60px;
+    text-align: center;
+
+}
+
+
+/* SECTION LABEL */
+
+.about-us-page .corporate-label {
+
+    color: #755015;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+
+}
+
+
+/* SECTION HEADING */
+
+.about-us-page .about-corporate-identity h2 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 3vw, 38px);
+    font-weight: 800;
+    color: #315C43;
+    margin-bottom: 10px;
+
+}
+
+
+/* CORPORATE GRID */
+
+.about-us-page .corporate-identity-grid {
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+    max-width: 1000px;
+    margin: 35px auto 0;
+
+}
+
+
+/* CORPORATE CARDS */
+
+.about-us-page .corporate-identity-card {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    text-align: center;
+    padding: 18px 10px;
+
+    transition: transform 0.3s ease;
+
+}
+
+.about-us-page .corporate-identity-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+/* CREAM CIRCLES AND GREEN ICONS */
+
+.about-us-page .corporate-icon {
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #F5EBD7;
+    color: #315C43;
+
+    border: 2px solid #C5A45D;
+    border-radius: 50%;
+
+    font-size: 27px;
+
+    margin: 0 auto 15px;
+
+    box-shadow: 0 3px 8px rgba(49,92,67,0.12);
+
+}
+
+
+/* GOLDEN BROWN MAIN WORDING */
+
+.about-us-page .corporate-identity-card h3 {
+
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: #98651E;
+
+    line-height: 1.3;
+    margin: 0 0 8px;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* DARK GREEN SMALL WORDING */
+
+.about-us-page .corporate-identity-card p {
+
+    font-size: 15px;
+    font-weight: 700;
+    color: #183528;
+
+    line-height: 1.5;
+    margin: 0;
+
+}
+
+
+/* CORPORATE TEXT CLARITY */
+
+.about-us-page .corporate-identity-card h3,
+.about-us-page .corporate-identity-card p,
+.about-us-page .about-corporate-identity h2,
+.about-us-page .corporate-label {
+
+    text-shadow:
+        0 0 4px #F7F1E4,
+        0 0 8px #F7F1E4;
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+   ===================================== */
+
+@media (max-width: 800px) {
+
+   .about-us-page .about-company-shared-background {
+
+    background-image:
+        url("images/about-company-mobile-background.png");
+
+    background-size: 100% 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-blend-mode: normal;
+    background-color: #F7F1E4;
+
+    padding-top: 160px;
+padding-bottom: 130px;
+
+}
+
+    .about-us-page .about-corporate-identity {
+
+        padding: 20px 5% 40px;
+
+    }
+
+    .about-us-page .corporate-identity-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+
+    }
+
+    .about-us-page .corporate-identity-card {
+
+        padding: 18px 8px;
+
+    }
+
+    .about-us-page .corporate-icon {
+
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+
+    }
+
+    .about-us-page .corporate-identity-card h3 {
+
+        font-size: 20px;
+
+    }
+
+    .about-us-page .corporate-identity-card p {
+
+        font-size: 13px;
+
+    }
+
+}
+
+/* END OUR CORPORATE IDENTITY */
+
+/* =====================================
+   OUR BUSINESS ACTIVITIES
+   ===================================== */
+.about-us-page .about-business-activities {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    padding: 105px 6% 115px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #DCEAF0 0%,
+        #E8F0E4 50%,
+        #CFE3EC 100%
+    );
+}
+
+/* TOP AND BOTTOM WAVES */
+
+.about-us-page .about-business-activities::before,
+.about-us-page .about-business-activities::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    z-index: -1;
+    pointer-events: none;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+/* TOP WAVE */
+
+.about-us-page .about-business-activities::before {
+    top: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V30Q1080 110 720 45T0 55Z' fill='%23E8E8DB'/%3E%3Cpath d='M0 55Q360 -10 720 45T1440 30' fill='none' stroke='%23C5A45D' stroke-width='2'/%3E%3Cpath d='M0 63Q360 -2 720 53T1440 38' fill='none' stroke='%23315C43' stroke-width='4'/%3E%3C/svg%3E");
+}
+
+/* BOTTOM WAVE */
+
+.about-us-page .about-business-activities::after {
+    bottom: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 45Q360 -35 720 45T1440 20V100H0Z' fill='%23BBD5C0'/%3E%3Cpath d='M0 65Q360 -15 720 65T1440 40V100H0Z' fill='%23A4D8F0'/%3E%3Cpath d='M0 65Q360 -15 720 65T1440 40' fill='none' stroke='%23315C43' stroke-width='4'/%3E%3Cpath d='M0 57Q360 -23 720 57T1440 32' fill='none' stroke='%23C5A45D' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+
+/* SECTION LABEL */
+
+.about-us-page .business-section-label {
+    color: #755015;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+
+/* SECTION HEADING */
+
+.about-us-page .about-business-activities h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 3vw, 38px);
+    font-weight: 800;
+    color: #315C43;
+    margin-bottom: 10px;
+}
+
+
+/* SECTION INTRODUCTION */
+
+.about-us-page .business-section-intro {
+    font-size: 18px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 15px auto 30px;
+}
+
+
+/* BUSINESS ACTIVITIES GRID */
+
+.about-us-page .business-activities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+
+/* BUSINESS CARDS */
+
+.about-us-page .business-activity-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: 28px 22px;
+
+    border-radius: 12px;
+    border: 1px solid rgba(197,164,93,0.35);
+
+    text-align: left;
+
+    box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* DARK GREEN CARD */
+
+.about-us-page .mobility-card {
+    background: linear-gradient(
+        145deg,
+        #123326,
+        #24563E
+    );
+}
+
+
+/* DARK BLUE CARD */
+
+.about-us-page .administrative-card {
+    background: linear-gradient(
+        145deg,
+        #103653,
+        #195B80
+    );
+}
+
+
+/* DARK BROWN CARD */
+
+.about-us-page .digital-card {
+    background: linear-gradient(
+        145deg,
+        #432B17,
+        #704B29
+    );
+}
+
+
+/* CARD HOVER EFFECT */
+
+.about-us-page .business-activity-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.22);
+}
+
+
+/* GOLDEN ICONS WITHOUT CIRCLES */
+
+.about-us-page .business-activity-icon {
+    width: auto;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+
+    color: #E5CD96;
+    font-size: 36px;
+
+    margin: 0 auto 18px;
+}
+
+
+/* CARD HEADINGS */
+
+.about-us-page .business-activity-card h3 {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    color: #F5EBD7;
+
+    line-height: 1.4;
+    min-height: 60px;
+
+    display: flex;
+    align-items: center;
+
+    text-align: left;
+    margin: 0;
+}
+
+
+/* GOLDEN CARD DIVIDER */
+
+.about-us-page .business-card-line {
+    width: 100%;
+    height: 1px;
+
+    background: rgba(229,205,150,0.45);
+
+    margin: 12px 0 18px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.about-us-page .business-activity-card p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+
+    line-height: 1.8;
+    text-align: left;
+
+    margin: 0;
+}
+
+
+/* BOTTOM WORDING */
+
+.about-us-page .business-section-bottom {
+    font-size: 18px;
+    font-weight: 800;
+    color: #755015;
+
+    margin: 35px auto 0;
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+   ===================================== */
+
+@media (max-width: 800px) {
+
+    .about-us-page .about-business-activities {
+        padding: 95px 5% 95px;
+    }
+
+    .about-us-page .business-activities-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 450px;
+    }
+
+    .about-us-page .business-activity-card {
+        padding: 25px 20px;
+    }
+
+    .about-us-page .business-activity-icon {
+        font-size: 32px;
+    }
+
+    .about-us-page .business-activity-card h3 {
+        font-size: 20px;
+        min-height: auto;
+    }
+
+    .about-us-page .business-activity-card p {
+        font-size: 15px;
+    }
+
+    .about-us-page .business-section-intro,
+    .about-us-page .business-section-bottom {
+        font-size: 16px;
+    }
+
+}
+
+/* =====================================
+   BUSINESS CARDS SCROLL ANIMATION
+   ===================================== */
+
+.about-us-page .business-activities-grid.is-visible
+.mobility-card {
+    animation: sfBusinessLeft 2.5s ease-out 0.3s both;
+}
+
+.about-us-page .business-activities-grid.is-visible
+.administrative-card {
+    animation: sfBusinessBottom 2.5s ease-out 0.6s both;
+}
+
+.about-us-page .business-activities-grid.is-visible
+.digital-card {
+    animation: sfBusinessRight 2.5s ease-out 0.9s both;
+}
+
+
+/* FIRST CARD FROM LEFT */
+
+@keyframes sfBusinessLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-450px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* SECOND CARD FROM BOTTOM */
+
+@keyframes sfBusinessBottom {
+
+    from {
+        opacity: 0;
+        transform: translateY(250px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* THIRD CARD FROM RIGHT */
+
+@keyframes sfBusinessRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(450px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-us-page .business-activities-grid.is-visible
+    .business-activity-card {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+/* END BUSINESS CARDS SCROLL ANIMATION */
+
+/* =====================================
+   OUR MISSION AND VISION
+   ===================================== */
+
+.about-us-page .about-mission-vision {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 7% 90px;
+    text-align: center;
+
+    background-image:
+    linear-gradient(
+        rgba(255, 250, 240, 0.30),
+        rgba(255, 250, 240, 0.30)
+    ),
+    url("images/mission-vision-background.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* SECTION TOP LABEL */
+
+.about-us-page .mv-section-label {
+    color: #755015;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+
+/* MAIN HEADING */
+
+.about-us-page .about-mission-vision h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 3vw, 38px);
+    font-weight: 800;
+    color: #315C43;
+    margin-bottom: 10px;
+}
+
+
+/* TWO COLUMN LAYOUT */
+
+.about-us-page .mission-vision-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 1150px;
+    margin: 10px auto 40px;
+    align-items: stretch;
+}
+
+/* MISSION AND VISION CONTENT */
+
+.about-us-page .mv-item {
+    padding: 5px 45px 45px;
+    text-align: center;
+    background: transparent;
+}
+
+/* GOLDEN ICONS */
+
+.about-us-page .mv-icon {
+    color: #183D2B;
+    font-size: 55px;
+    margin-bottom: 18px;
+    text-shadow: 0 1px 3px #FFFFFF;
+}
+
+/* MISSION AND VISION HEADINGS */
+
+.about-us-page .mv-item h3 {
+    font-family: Georgia, serif;
+    color: #183D2B;
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 12px;
+    text-shadow: 0 1px 4px #FFFFFF;
+}
+
+/* SMALL GOLDEN LINE */
+
+.about-us-page .mv-gold-line {
+    width: 75px;
+    height: 2px;
+    background: #C5A45D;
+    margin: 15px auto 22px;
+}
+
+
+/* DESCRIPTION */
+
+.about-us-page .mv-item p {
+    color: #30251A;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.9;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+    text-shadow: none;
+    -webkit-text-stroke: 0;
+}
+
+/* BOTTOM MOTTO */
+.about-us-page .mv-bottom-text {
+    color: #123326;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 35px auto 0;
+    text-shadow: none;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .about-us-page .about-mission-vision {
+        padding: 65px 6% 70px;
+    }
+
+    .about-us-page .mission-vision-grid {
+        grid-template-columns: 1fr;
+        margin: 25px auto;
+    }
+
+    .about-us-page .mv-item {
+        padding: 30px 15px;
+    }
+
+    .about-us-page .mv-icon {
+        font-size: 45px;
+    }
+
+    .about-us-page .mv-item h3 {
+        font-size: 25px;
+    }
+
+    .about-us-page .mv-item p {
+        font-size: 15px;
+    }
+
+    .about-us-page .mv-bottom-text {
+        font-size: 16px;
+    }
+
+}
+
+/* END OUR MISSION AND VISION */
+
+/* MISSION & VISION SCROLL ANIMATION */
+
+.about-us-page .mission-vision-grid.mv-scroll-ready
+.mv-item {
+    opacity: 0;
+    transition: opacity 2.5s ease,
+                transform 2.5s ease;
+}
+
+/* OUR MISSION - FROM LEFT */
+
+.about-us-page .mission-vision-grid.mv-scroll-ready
+.mv-item:first-child {
+    transform: translateX(-450px);
+}
+
+/* OUR VISION - FROM RIGHT */
+
+.about-us-page .mission-vision-grid.mv-scroll-ready
+.mv-item:last-child {
+    transform: translateX(450px);
+}
+
+/* SHOW BOTH ITEMS */
+
+.about-us-page .mission-vision-grid.mv-scroll-ready.mv-visible
+.mv-item {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .about-us-page .mission-vision-grid.mv-scroll-ready
+    .mv-item {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* END MISSION & VISION SCROLL ANIMATION */
+
+/* =====================================
+   OUR CORE VALUES
+   ===================================== */
+
+.about-us-page .about-core-values {
+    position: relative;
+    overflow: hidden;
+    padding: 65px 4% 90px;
+    text-align: center;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 250, 240, 0.30),
+            rgba(255, 250, 240, 0.30)
+        ),
+        url("images/core-values-background.png");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* SECTION LABEL */
+
+.about-us-page .cv-section-label {
+    color: #755015;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin: 0 0 8px;
+}
+
+
+/* MAIN HEADING */
+
+.about-us-page .about-core-values h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 3vw, 38px);
+    font-weight: 800;
+    color: #315C43;
+    margin: 0 0 10px;
+}
+
+
+/* INTRODUCTION */
+
+.about-us-page .about-core-values
+.about-company-divider {
+    margin: -8px auto 5px;
+    position: relative;
+    top: -10px;
+}
+
+.about-us-page .cv-section-intro {
+    color: #183D2B;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.6;
+    margin: 0px auto 25px;
+    position: relative;
+    top: -17px;
+}
+
+/* SIX CARDS GRID */
+
+.about-us-page .core-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 25px auto;
+    align-items: stretch;
+}
+
+
+/* COMMON CARD DESIGN */
+
+.about-us-page .cv-card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-height: 370px;
+    padding: 35px 24px;
+    border-radius: 12px;
+    border: 1px solid rgba(229, 205, 150, 0.45);
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* TRUST - DARK GREEN */
+
+.about-us-page .cv-trust {
+    background: linear-gradient(
+        135deg, #123326, #24563E
+    );
+}
+
+
+/* QUALITY - DARK BLUE */
+
+.about-us-page .cv-quality {
+    background: linear-gradient(
+        135deg, #103653, #195B80
+    );
+}
+
+
+/* RESPONSIBILITY - DARK BROWN */
+
+.about-us-page .cv-responsibility {
+    background: linear-gradient(
+        135deg, #432B17, #704B29
+    );
+}
+
+
+/* INNOVATION - DARK PURPLE */
+
+.about-us-page .cv-innovation {
+    background: linear-gradient(
+        135deg, #382B49, #66517C
+    );
+}
+
+
+/* CUSTOMER FOCUS - DARK TEAL */
+
+.about-us-page .cv-customer {
+    background: linear-gradient(
+        135deg, #163F43, #327078
+    );
+}
+
+
+/* SUSTAINABLE GROWTH - BURGUNDY */
+
+.about-us-page .cv-growth {
+    background: linear-gradient(
+        135deg, #50272D, #82434B
+    );
+}
+
+
+/* CARD HOVER EFFECT */
+
+.about-us-page .cv-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* GOLDEN ICONS */
+
+.about-us-page .cv-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    font-size: 36px;
+    color: #E5CD96;
+    background: transparent;
+    border: none;
+    margin: 0 auto 18px;
+}
+
+
+/* CARD HEADINGS */
+
+.about-us-page .cv-card h3 {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    color: #F5EBD7;
+    line-height: 1.4;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    margin: 0;
+}
+
+
+/* GOLDEN DIVIDER LINE */
+
+.about-us-page .cv-card-line {
+    width: 100%;
+    height: 1px;
+    background: rgba(229, 205, 150, 0.50);
+    margin: 12px 0 18px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.about-us-page .cv-card p {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.8;
+    text-align: left;
+    margin: 0;
+}
+
+
+/* BOTTOM WORDING */
+
+.about-us-page .cv-bottom-text {
+    color: #123326;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.6;
+    margin: 35px auto 0;
+    position: relative;
+    left: 15px;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (min-width: 801px) and (max-width: 1050px) {
+
+    .about-us-page .core-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    .about-us-page .about-core-values {
+        padding: 45px 5% 50px;
+        background-position: center;
+    }
+
+    .about-us-page .core-values-grid {
+        grid-template-columns: 1fr;
+        width: 85%;
+        max-width: 380px;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 25px;
+    }
+
+    .about-us-page .cv-card {
+        width: 100%;
+        height: auto;
+        min-height: 220px;
+        aspect-ratio: auto;
+        box-sizing: border-box;
+        padding: 22px 18px;
+    }
+
+    .about-us-page .cv-icon {
+        font-size: 30px;
+    }
+
+    .about-us-page .cv-card h3 {
+        font-size: 20px;
+        min-height: auto;
+    }
+
+    .about-us-page .cv-card p {
+        font-size: 15px;
+    }
+
+    .about-us-page .cv-section-intro,
+    .about-us-page .cv-bottom-text {
+        font-size: 16px;
+    }
+
+}
+
+/* =====================================
+   END OUR CORE VALUES
+   ===================================== */
+
+
+   /* =====================================
+   CORE VALUES SCROLL ANIMATION
+   ===================================== */
+
+.about-us-page .cv-card.cv-animate-left {
+    animation: cvSlideFromLeft 2.5s ease-out;
+}
+
+.about-us-page .cv-card.cv-animate-right {
+    animation: cvSlideFromRight 2.5s ease-out;
+}
+
+.about-us-page .cv-card.cv-animate-top {
+    animation: cvSlideFromTop 2.5s ease-out;
+}
+
+.about-us-page .cv-card.cv-animate-bottom {
+    animation: cvSlideFromBottom 2.5s ease-out;
+}
+
+
+/* LEFT SIDE ANIMATION */
+
+@keyframes cvSlideFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* RIGHT SIDE ANIMATION */
+
+@keyframes cvSlideFromRight {
+    from {
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* TOP SIDE ANIMATION */
+
+@keyframes cvSlideFromTop {
+    from {
+        opacity: 0;
+        transform: translateY(-350px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* BOTTOM SIDE ANIMATION */
+
+@keyframes cvSlideFromBottom {
+    from {
+        opacity: 0;
+        transform: translateY(350px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-us-page .cv-card.cv-animate-left,
+    .about-us-page .cv-card.cv-animate-right,
+    .about-us-page .cv-card.cv-animate-top,
+    .about-us-page .cv-card.cv-animate-bottom {
+        animation: none;
+    }
+
+}
+
+/* END CORE VALUES SCROLL ANIMATION */
+
+/* =====================================
+   OUR FUTURE GOALS
+   ===================================== */
+
+.about-us-page .about-future-goals {
+
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    min-height: 650px;
+    padding: 65px 6% 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.30),
+            rgba(255, 255, 255, 0.30)
+        ),
+        url("images/future-goals-background.png");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+
+/* MAIN CONTENT */
+
+.about-us-page .future-goals-content {
+
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+
+}
+
+
+/* SECTION LABEL */
+
+.about-us-page .fg-section-label {
+
+    color: #755015;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+
+    margin: 0 0 8px;
+
+}
+
+
+/* MAIN HEADING */
+
+.about-us-page .about-future-goals h2 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 3vw, 38px);
+    font-weight: 800;
+    color: #315C43;
+
+    margin: 0 0 10px;
+
+}
+
+
+/* GOLDEN DIVIDERS */
+
+.about-us-page .about-future-goals
+.about-company-divider {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: 100%;
+    max-width: 400px;
+
+    color: #9A701C;
+    font-size: 20px;
+    font-weight: 800;
+
+    position: relative;
+    margin: 5px auto 10px;
+
+    text-shadow: 0 1px 2px
+        rgba(255, 255, 255, 0.60);
+
+}
+
+
+/* GOLDEN LINE COLOR AND THICKNESS */
+
+.about-us-page .about-future-goals
+.about-company-divider::before,
+
+.about-us-page .about-future-goals
+.about-company-divider::after {
+
+    content: "";
+    display: block;
+
+    flex: 1;
+    height: 2px;
+
+    background: #B58A35;
+    opacity: 1;
+
+    box-shadow: 0 1px 2px
+        rgba(255, 255, 255, 0.65);
+
+}
+
+
+/* UPPER GOLDEN LINE */
+
+.about-us-page .future-goals-content
+.about-company-divider:first-of-type {
+
+    margin: -5px auto 0;
+    top: -12px;
+
+}
+
+
+/* LOWER GOLDEN LINE */
+
+.about-us-page .future-goals-content
+.about-company-divider:last-of-type {
+
+    margin: 5px auto 10px;
+    top: -5px;
+
+}
+
+
+/* SUBHEADING */
+
+.about-us-page .about-future-goals h3 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 2.5vw, 30px);
+    font-weight: 800;
+    color: #123326;
+
+    margin: 0 0 18px;
+
+    position: relative;
+    top: -8px;
+
+}
+
+
+/* MAIN DESCRIPTION */
+
+.about-us-page .fg-description {
+
+    max-width: 760px;
+
+    color: #35200F;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.9;
+
+    margin: 0 auto 22px;
+
+}
+
+
+/* BOTTOM TAGLINE */
+
+.about-us-page .fg-bottom-text {
+
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 900;
+    font-style: italic;
+    color: #123326;
+
+    line-height: 1.6;
+    margin: 15px auto 0;
+
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+   ===================================== */
+
+@media (min-width: 801px) and
+       (max-width: 1050px) {
+
+    .about-us-page .about-future-goals {
+
+        min-height: 600px;
+        padding: 55px 8% 65px;
+
+    }
+
+    .about-us-page .fg-description {
+
+        font-size: 17px;
+
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+   ===================================== */
+
+@media (max-width: 800px) {
+
+    .about-us-page .about-future-goals {
+
+        min-height: auto;
+        padding: 40px 6% 45px;
+
+        background-image:
+            linear-gradient(
+                rgba(255,255,255,0.35),
+                rgba(255,255,255,0.35)
+            ),
+            url("images/future-goals-background.png");
+
+        background-size: 100% 100%, 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+        background-color: #E3EFF2;
+
+        display: block;
+
+    }
+
+    .about-us-page .about-future-goals::after {
+
+        content: none;
+        display: none;
+
+    }
+
+    .about-us-page .fg-section-label {
+
+        font-size: 11px;
+        letter-spacing: 2px;
+
+    }
+
+    .about-us-page .about-future-goals h2 {
+
+        font-size: 28px;
+
+    }
+
+    .about-us-page .about-future-goals h3 {
+
+        font-size: 22px;
+
+    }
+
+   .about-us-page .fg-description {
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    text-shadow: 0 0 5px rgba(255,255,255,0.95);
+
+}
+
+.about-us-page .fg-bottom-text {
+
+    font-size: 19px;
+
+    text-shadow: 0 0 5px rgba(255,255,255,0.95);
+
+}
+
+}
+
+/* =====================================
+   END OUR FUTURE GOALS
+   ===================================== */
+
+  /* MOBILE GOLDEN DIVIDER CORRECTION */
+
+@media (max-width: 800px) {
+
+    .about-us-page .about-business-activities .about-company-divider::before,
+    .about-us-page .about-business-activities .about-company-divider::after,
+
+    .about-us-page .about-mission-vision .about-company-divider::before,
+    .about-us-page .about-mission-vision .about-company-divider::after,
+
+    .about-us-page .about-core-values .about-company-divider::before,
+    .about-us-page .about-core-values .about-company-divider::after {
+        height: 2px;
+        background: #B58A35;
+        opacity: 1;
+    }
+
+}
+
+/* DESKTOP GOLDEN DIVIDER CORRECTION */
+@media (min-width: 801px) {
+
+    .about-us-page .about-page-content h2 + .about-company-divider::before,
+    .about-us-page .about-page-content h2 + .about-company-divider::after,
+
+    .about-us-page .about-business-activities h2 + .about-company-divider::before,
+    .about-us-page .about-business-activities h2 + .about-company-divider::after,
+
+    .about-us-page .about-mission-vision h2 + .about-company-divider::before,
+    .about-us-page .about-mission-vision h2 + .about-company-divider::after,
+
+    .about-us-page .about-core-values h2 + .about-company-divider::before,
+    .about-us-page .about-core-values h2 + .about-company-divider::after {
+        height: 2px;
+        background: #B58A35;
+        opacity: 1;
+    }
+
+}
+
+/* =====================================
+   OUR VENTURES PAGE BANNER
+   ===================================== */
+
+.our-ventures-page .ventures-page-banner {
+
+    background-image: url("images/ventures-background.png");
+    background-size: cover;
+    background-position: center 85%;
+    background-repeat: no-repeat;
+
+    min-height: 420px;
+    padding: 35px 15px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    overflow: hidden;
+    gap: 0;
+
+}
+
+
+/* OUR VENTURES ICON */
+
+.our-ventures-page .ventures-banner-icon {
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+    background: #315C43;
+    border: 2px solid #C5A45D;
+
+    color: #E5CD96;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    filter: none;
+
+}
+
+.our-ventures-page .ventures-banner-icon svg {
+
+    width: 40px;
+    height: 40px;
+
+}
+
+
+/* OUR VENTURES HEADING */
+
+.our-ventures-page .ventures-page-banner h1 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 2.5vw, 34px);
+
+    color: #315C43;
+
+    margin: 5px 0 10px;
+
+    font-weight: bold;
+    line-height: 1.6;
+
+    text-shadow: 0 0 6px #ffffff,
+                 0 0 10px #ffffff;
+
+}
+
+
+/* HOME - OUR VENTURES BREADCRUMB */
+
+.our-ventures-page .ventures-page-breadcrumb {
+
+    background: #F5EBD7;
+
+    border: 1.5px solid #C5A45D;
+    border-radius: 40px;
+
+    padding: 9px 22px;
+
+    color: #315C43;
+    font-size: 13px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+    box-shadow: none;
+
+    max-width: 100%;
+    box-sizing: border-box;
+
+}
+
+
+/* BREADCRUMB HOME LINK */
+
+.our-ventures-page .ventures-page-breadcrumb a {
+
+    color: #315C43;
+    text-decoration: none;
+
+}
+
+.our-ventures-page .ventures-page-breadcrumb a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* BREADCRUMB SMALL LINE */
+
+.our-ventures-page .ventures-breadcrumb-hyphen {
+
+    display: inline-block;
+
+    width: 10px;
+    height: 2px;
+
+    background: #315C43;
+
+    vertical-align: middle;
+    margin: 0 3px;
+
+}
+
+
+/* OUR VENTURES BANNER POSITION */
+
+.our-ventures-page .ventures-banner-icon,
+.our-ventures-page .ventures-page-banner h1,
+.our-ventures-page .ventures-page-breadcrumb {
+
+    transform: translateY(-30px);
+
+}
+
+
+/* =====================================
+   OUR VENTURES BANNER ANIMATION
+   ===================================== */
+
+.our-ventures-page .ventures-page-banner.is-visible .ventures-banner-icon,
+.our-ventures-page .ventures-page-banner.is-visible h1,
+.our-ventures-page .ventures-page-banner.is-visible .ventures-page-breadcrumb {
+
+    animation: venturesSlideFromLeft 2.5s ease-out 0.6s both;
+
+}
+
+
+@keyframes venturesSlideFromLeft {
+
+    from {
+
+        opacity: 0;
+        transform: translate(-100vw, -30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translate(0, -30px);
+
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .our-ventures-page .ventures-banner-icon,
+    .our-ventures-page .ventures-page-banner h1,
+    .our-ventures-page .ventures-page-breadcrumb {
+
+        animation: none !important;
+        opacity: 1;
+        transform: translateY(-30px);
+
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE BANNER
+   ===================================== */
+
+@media (max-width: 800px) {
+
+    .our-ventures-page .ventures-page-banner {
+
+        min-height: 250px;
+
+        padding: 25px 15px;
+
+        background-size: 100% 100%;
+        background-position: center;
+        background-attachment: scroll;
+
+    }
+
+    .our-ventures-page .ventures-banner-icon {
+
+        width: 48px;
+        height: 48px;
+
+    }
+
+    .our-ventures-page .ventures-banner-icon svg {
+
+        width: 30px;
+        height: 30px;
+
+    }
+
+    .our-ventures-page .ventures-page-banner h1 {
+
+        font-size: 25px;
+
+    }
+
+    .our-ventures-page .ventures-page-breadcrumb {
+
+        font-size: 11px;
+        padding: 9px 16px;
+
+    }
+
+}
+
+/* END MOBILE RESPONSIVE BANNER */
+
+/* END OUR VENTURES PAGE BANNER */
+
+/* =====================================
+   OUR VENTURES - TVDE MOBILITY SERVICES
+===================================== */
+
+.our-ventures-page .ventures-tvde-section {
+    position: relative;
+    background-image: url("images/tvde-services-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 135px 35px 155px;
+    overflow: hidden;
+    box-sizing: border-box;
+    scroll-margin-top: 120px;
+}
+
+.our-ventures-page .ventures-tvde-container {
+    position: relative;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+
+/* SECTION HEADING */
+
+.our-ventures-page .ventures-tvde-heading {
+    text-align: center;
+    max-width: 1050px;
+    margin: 0 auto 45px;
+}
+
+.our-ventures-page .ventures-tvde-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #755015;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.our-ventures-page .ventures-gold-line {
+    width: 65px;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #B88A30,
+        #E5CD96
+    );
+}
+
+.our-ventures-page .ventures-tvde-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 2.5vw, 34px);
+    font-weight: 700;
+    color: #234B35;
+    margin: 15px 0 10px;
+    line-height: 1.4;
+    text-shadow: none;
+}
+
+.our-ventures-page .ventures-heading-divider {
+    width: 130px;
+    height: 4px;
+    margin: 12px auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #C5A45D,
+        #E5CD96,
+        #B88A30,
+        transparent
+    );
+}
+
+.our-ventures-page .ventures-tvde-heading h3 {
+    color: #234B35;
+    font-size: clamp(18px, 2vw, 25px);
+    font-weight: 700;
+    font-style: normal;
+    margin: 15px 0;
+    text-shadow: none;
+}
+
+.our-ventures-page .ventures-tvde-heading p {
+    color: #234B35;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.8;
+    margin: 0 auto;
+    max-width: 1050px;
+    text-shadow: none;
+}
+
+/* UBER AND BOLT CARD GRID */
+
+.our-ventures-page .ventures-platform-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+
+/* COMMON CARD DESIGN */
+
+.our-ventures-page .ventures-platform-card {
+    position: relative;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    background-size: 100% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #DCEAF0;
+    border-radius: 28px;
+    border: 1px solid #C5A45D;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(30, 65, 45, 0.18);
+    box-sizing: border-box;
+    transition: box-shadow 0.4s ease;
+}
+
+.our-ventures-page .ventures-platform-card:hover {
+    box-shadow: 0 12px 30px rgba(30, 65, 45, 0.3);
+}
+
+
+/* INDIVIDUAL CARD BACKGROUNDS */
+
+.our-ventures-page .ventures-uber-card {
+    background-image: url("images/uber-fleet.png");
+}
+
+.our-ventures-page .ventures-bolt-card {
+    background-image: url("images/bolt-fleet.png");
+}
+
+
+/* CARD WORDING - LEFT SIDE */
+
+.our-ventures-page .ventures-platform-content {
+    position: relative;
+    width: 48%;
+    padding: 45px 12px 45px 25px;
+    box-sizing: border-box;
+    color: #315C43;
+}
+
+
+/* UBER AND BOLT BRAND LABELS */
+
+.our-ventures-page .ventures-platform-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.our-ventures-page .ventures-uber-logo {
+    display: inline-block;
+    background: #000000;
+    color: #ffffff;
+    padding: 7px 15px;
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: 700;
+    font-family: Arial, sans-serif;
+}
+
+.our-ventures-page .ventures-bolt-logo {
+    display: inline-block;
+    background: #00C96B;
+    color: #ffffff;
+    padding: 7px 15px;
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: 800;
+    font-family: Arial, sans-serif;
+}
+
+.our-ventures-page .ventures-brand-divider {
+    width: 2px;
+    height: 32px;
+    background: #C5A45D;
+}
+
+.our-ventures-page .ventures-platform-brand svg {
+    width: 34px;
+    height: 34px;
+    color: #315C43;
+    flex-shrink: 0;
+}
+
+
+/* CARD HEADINGS */
+
+.our-ventures-page .ventures-platform-content h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 2.4vw, 34px);
+    color: #315C43;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+.our-ventures-page .ventures-card-divider {
+    width: 85px;
+    height: 3px;
+    border-radius: 50%;
+    background: linear-gradient(
+        90deg,
+        #B88A30,
+        #E5CD96,
+        transparent
+    );
+    margin: 12px 0;
+}
+
+.our-ventures-page .ventures-platform-content h4 {
+    font-size: 16px;
+    color: #315C43;
+    font-weight: 800;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+.our-ventures-page .ventures-platform-content p {
+    font-size: 14px;
+    color: #254C36;
+    font-weight: 600;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .our-ventures-page .ventures-platform-grid {
+        grid-template-columns: 1fr;
+        max-width: 800px;
+        margin: 0 auto;
+        gap: 25px;
+    }
+
+    .our-ventures-page .ventures-platform-card {
+        min-height: 380px;
+    }
+
+    .our-ventures-page .ventures-platform-content {
+        padding-left: 35px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    .our-ventures-page .ventures-tvde-section {
+        padding: 150px 15px 65px;
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+    }
+
+    .our-ventures-page .ventures-tvde-heading {
+        margin-bottom: 30px;
+    }
+
+    .our-ventures-page .ventures-tvde-label {
+        font-size: 12px;
+        letter-spacing: 1px;
+        gap: 10px;
+    }
+
+    .our-ventures-page .ventures-gold-line {
+        width: 30px;
+    }
+
+    .our-ventures-page .ventures-tvde-heading h2 {
+        font-size: 27px;
+    }
+
+    .our-ventures-page .ventures-tvde-heading h3 {
+        font-size: 18px;
+    }
+
+    .our-ventures-page .ventures-tvde-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .our-ventures-page .ventures-platform-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .our-ventures-page .ventures-platform-card {
+        min-height: 0;
+        padding-top: 50%;
+        background-size: 100% auto;
+        background-position: center top;
+        border-radius: 20px;
+        align-items: stretch;
+    }
+
+    .our-ventures-page .ventures-platform-content {
+        width: 100%;
+        padding: 22px 18px 25px;
+        background: linear-gradient(
+            135deg,
+            #DCEAF0,
+            #E3EEDB
+        );
+        text-align: center;
+    }
+
+    .our-ventures-page .ventures-platform-brand {
+        justify-content: center;
+    }
+
+    .our-ventures-page .ventures-platform-content h3 {
+        font-size: 27px;
+    }
+
+    .our-ventures-page .ventures-card-divider {
+        margin: 12px auto;
+    }
+
+    .our-ventures-page .ventures-platform-content h4 {
+        font-size: 16px;
+    }
+
+    .our-ventures-page .ventures-platform-content p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =====================================
+   TVDE MOBILITY SERVICES END
+===================================== */
+/* =====================================
+   TVDE SERVICES SCROLL ANIMATION
+===================================== */
+
+.our-ventures-page .ventures-tvde-section {
+    overflow: hidden;
+}
+
+
+/* UBER CARD ANIMATION */
+
+.our-ventures-page .ventures-uber-card.is-visible {
+    animation: venturesUberLeft 2.5s ease-out both;
+}
+
+
+/* BOLT CARD ANIMATION */
+
+.our-ventures-page .ventures-bolt-card.is-visible {
+    animation: venturesBoltRight 2.5s ease-out both;
+}
+
+
+/* UBER FROM LEFT SIDE */
+
+@keyframes venturesUberLeft {
+
+    from {
+        opacity: 1;
+        transform: translateX(-100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* BOLT FROM RIGHT SIDE */
+
+@keyframes venturesBoltRight {
+
+    from {
+        opacity: 1;
+        transform: translateX(100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .our-ventures-page .ventures-platform-card {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+}
+
+/* TVDE SERVICES SCROLL ANIMATION END */
+
+/* =====================================
+   NEW TVDE PLATFORM CARD DESIGN
+===================================== */
+
+.our-ventures-page .ventures-platform-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 40px;
+    align-items: stretch;
+    background: transparent;
+}
+
+
+/* COMMON CARD DESIGN */
+
+.our-ventures-page .ventures-platform-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 380px;
+    padding:  30px;
+    border-radius: 12px;
+    border: none;
+    box-sizing: border-box;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.22);
+    backdrop-filter: none;
+}
+
+
+/* UBER DARK BLUE GRADIENT */
+
+.our-ventures-page .ventures-uber-card {
+    background: linear-gradient(
+        145deg,
+        #10263C,
+        #245B80
+    );
+}
+
+
+/* BOLT PURPLE GRADIENT */
+
+.our-ventures-page .ventures-bolt-card {
+    background: linear-gradient(
+        145deg,
+        #29213F,
+        #514579
+    );
+}
+
+
+/* CARD CONTENT */
+
+.our-ventures-page .ventures-platform-content {
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    text-align: left;
+}
+
+
+/* BRAND BOX AND LOCATION ICON */
+
+.our-ventures-page .ventures-platform-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.our-ventures-page .ventures-uber-logo {
+    background: #080808;
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 800;
+    padding: 8px 20px;
+    border-radius: 7px;
+    border: 1px solid rgba(255,255,255,0.25);
+}
+
+.our-ventures-page .ventures-bolt-logo {
+    background: #159B60;
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 800;
+    padding: 8px 20px;
+    border-radius: 7px;
+    border: 1px solid rgba(255,255,255,0.25);
+}
+
+.our-ventures-page .ventures-brand-divider {
+    display: none;
+}
+
+.our-ventures-page .ventures-platform-brand svg {
+    width: 32px;
+    height: 32px;
+    color: #E5CD96;
+}
+
+
+/* UBER FLEET AND BOLT FLEET HEADING */
+
+.our-ventures-page .ventures-platform-content h3 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: #F5EBD7;
+    margin: 10px 0;
+    line-height: 1.3;
+}
+
+
+/* CARD DIVIDER LINE */
+
+.our-ventures-page .ventures-card-divider {
+    width: 100%;
+    height: 1px;
+    background: rgba(255,255,255,0.30);
+    border-radius: 0;
+    margin: 15px 0;
+}
+
+
+/* CARD SUBHEADING */
+
+.our-ventures-page .ventures-platform-content h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #F5EBD7;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+
+/* CARD DESCRIPTION */
+
+.our-ventures-page .ventures-platform-content p {
+    font-size: 16px;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    .our-ventures-page .ventures-platform-grid {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+        margin: 0 auto;
+        gap: 22px;
+    }
+
+    .our-ventures-page .ventures-platform-card {
+        min-height: 250px;
+        padding: 24px 22px;
+        border-radius: 12px;
+    }
+
+    .our-ventures-page .ventures-platform-content {
+        width: 100%;
+        padding: 0;
+        text-align: left;
+        background: transparent;
+    }
+
+    .our-ventures-page .ventures-platform-content h3 {
+        font-size: 26px;
+    }
+
+    .our-ventures-page .ventures-platform-content h4 {
+        font-size: 17px;
+    }
+
+    .our-ventures-page .ventures-platform-content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .our-ventures-page .ventures-platform-brand svg {
+        width: 28px;
+        height: 28px;
+    }
+
+}
+
+/* NEW TVDE CARD DESIGN END */
+
+/* OUR VENTURES MOBILE BANNER CORRECTION */
+
+@media (max-width: 800px) {
+
+    .our-ventures-page .ventures-banner-icon,
+    .our-ventures-page .ventures-page-banner h1,
+    .our-ventures-page .ventures-page-breadcrumb {
+        position: relative;
+        left: -20px;
+        top: 0;
+    }
+
+}
+
+/* ========================================
+   OUR VENTURES - OUR FLEET SECTION
+======================================== */
+
+.ventures-fleet-section {
+    position: relative;
+    background: #FBF7F8;
+    padding: 140px 25px 155px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* TOP LAVENDER WAVE */
+
+.ventures-fleet-top-wave {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 125px;
+    pointer-events: none;
+}
+
+.ventures-fleet-top-wave svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* BOTTOM ROSE BEIGE WAVE */
+
+.ventures-fleet-bottom-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 130px;
+    pointer-events: none;
+}
+
+.ventures-fleet-bottom-wave svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* FLEET CONTAINER */
+
+.ventures-fleet-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.ventures-fleet-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+/* OUR VEHICLES LABEL */
+
+.ventures-fleet-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #78617F;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ventures-fleet-label span {
+    width: 35px;
+    height: 2px;
+    background: #B89A77;
+}
+
+/* OUR FLEET TITLE */
+
+.ventures-fleet-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 700;
+    color: #51405D;
+    margin: 12px 0;
+}
+
+/* GOLD DIVIDER */
+
+.ventures-fleet-divider {
+    width: 65px;
+    height: 3px;
+    background: #BA9690;
+    border-radius: 5px;
+    margin: 15px auto 20px;
+}
+
+/* SUBHEADING */
+
+.ventures-fleet-heading h3 {
+    color: #51405D;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 15px;
+}
+
+/* DESCRIPTION */
+
+.ventures-fleet-heading p {
+    color: #51405D;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.8;
+    margin: 0 auto;
+    max-width: 850px;
+}
+
+/* VEHICLE CARDS GRID */
+
+.ventures-fleet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    align-items: stretch;
+}
+
+/* COMMON VEHICLE CARD */
+
+.ventures-fleet-card {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+    min-height: 360px;
+    padding: 30px 25px;
+    border-radius: 22px;
+    border: 1.5px solid #C5A978;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 10px 28px rgba(81, 64, 93, 0.12);
+}
+
+/* BYD - LAVENDER CARD */
+
+.ventures-byd-card {
+    background: linear-gradient(
+        145deg,
+        #E2D9E9 0%,
+        #F7F1F8 50%,
+        #EDE3F1 100%
+    );
+}
+
+/* PEUGEOT - ROSE BEIGE CARD */
+
+.ventures-peugeot-card {
+    background: linear-gradient(
+        145deg,
+        #EAD7D2 0%,
+        #FAF3F0 50%,
+        #E8D2CC 100%
+    );
+}
+
+/* DECORATIVE CARD CURVES */
+
+.ventures-fleet-card::before {
+    content: "";
+    position: absolute;
+    top: -110px;
+    right: -85px;
+    width: 260px;
+    height: 220px;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.ventures-byd-card::before {
+    background: #C5B4D3;
+    opacity: 0.45;
+}
+
+.ventures-peugeot-card::before {
+    background: #D5B8B1;
+    opacity: 0.45;
+}
+
+/* CAR IMAGE AREA */
+
+.ventures-fleet-car-image {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 245px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CAR IMAGES */
+
+.ventures-fleet-car-image img {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(
+        0 14px 8px rgba(0, 0, 0, 0.18)
+    );
+}
+
+/* VEHICLE NAME */
+
+.ventures-fleet-card h3 {
+    position: relative;
+    z-index: 1;
+    font-family: Georgia, serif;
+    color: #51405D;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 15px 0 12px;
+}
+
+/* CARD GOLD DIVIDER */
+
+.ventures-fleet-card-divider {
+    width: 65px;
+    height: 2px;
+    background: #B89A77;
+    margin: 0 auto 15px;
+}
+
+/* VEHICLE FEATURE */
+
+.ventures-fleet-feature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #66506D;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.ventures-fleet-feature svg {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    color: #92704F;
+}
+
+/* ========================================
+   VEHICLE SCROLL ANIMATION
+======================================== */
+
+.ventures-fleet-card {
+    will-change: transform, opacity;
+}
+
+/* BYD - BOTTOM TO TOP */
+
+.ventures-fleet-card.fleet-ready.ventures-byd-card {
+    opacity: 0;
+    transform: translateY(100vh);
+}
+
+/* PEUGEOT - TOP TO BOTTOM */
+
+.ventures-fleet-card.fleet-ready.ventures-peugeot-card {
+    opacity: 0;
+    transform: translateY(-100vh);
+}
+
+/* ACTIVE SCROLL ANIMATION */
+
+.ventures-fleet-card.fleet-ready.fleet-animate {
+    opacity: 1;
+    transform: translateY(0);
+    transition:
+        transform 2.5s ease,
+        opacity 2.5s ease;
+}
+
+/* RESET ANIMATION */
+
+.ventures-fleet-card.fleet-ready:not(.fleet-animate) {
+    transition: none;
+}
+
+/* ========================================
+   TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .ventures-fleet-grid {
+        gap: 25px;
+    }
+
+    .ventures-fleet-card {
+        padding: 25px 20px;
+        min-height: 320px;
+    }
+
+    .ventures-fleet-car-image {
+        height: 210px;
+    }
+
+}
+
+/* ========================================
+   MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+
+    .ventures-fleet-section {
+        padding: 90px 18px 100px;
+    }
+
+    .ventures-fleet-top-wave {
+        height: 70px;
+    }
+
+    .ventures-fleet-bottom-wave {
+        height: 80px;
+    }
+
+    .ventures-fleet-heading {
+        margin-bottom: 30px;
+    }
+
+    .ventures-fleet-label {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        gap: 8px;
+    }
+
+    .ventures-fleet-label span {
+        width: 25px;
+    }
+
+    .ventures-fleet-heading h2 {
+        font-size: 30px;
+    }
+
+    .ventures-fleet-heading h3 {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .ventures-fleet-heading p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .ventures-fleet-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .ventures-fleet-card {
+        min-height: 290px;
+        padding: 20px 15px 25px;
+        border-radius: 18px;
+    }
+
+    .ventures-fleet-car-image {
+        height: 195px;
+    }
+
+    .ventures-fleet-card h3 {
+        font-size: 24px;
+    }
+
+    .ventures-fleet-feature {
+        font-size: 14px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ventures-byd-card,
+    .ventures-peugeot-card {
+        animation: none;
+        transform: none;
+        opacity: 1;
+    }
+
+}
+
+/* OUR FLEET SECTION CSS END */
+
+
+
+/* =====================================
+   OUR VENTURES - OUR COMMITMENT
+   ===================================== */
+
+.ventures-commitment-section {
+    position: relative;
+    background-image: url("images/commitment-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 85px 25px 100px;
+    text-align: center;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.commitment-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.commitment-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #94703A;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.commitment-label span {
+    width: 55px;
+    height: 1.5px;
+    background: #B99A58;
+}
+
+.commitment-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 700;
+    color: #284D39;
+    margin: 5px 0 7px;
+    line-height: 1.2;
+    text-shadow: none;
+}
+
+.commitment-heading-line {
+    width: 110px;
+    height: 2px;
+    background: #B99A58;
+    margin: 6px auto 8px;
+}
+
+.commitment-heading h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    font-weight: 700;
+    color: #173F65;
+    margin: 0;
+    line-height: 1.3;
+    text-shadow: none;
+}
+
+/* THREE COMMITMENT CARDS */
+
+.commitment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+    align-items: stretch;
+}
+
+.commitment-item {
+    position: relative;
+    padding: 28px 20px;
+    background: var(--card-background);
+    border: 1.5px solid var(--card-border);
+    border-radius: 22px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* SAFETY FIRST - SAGE GREEN */
+
+.commitment-item:nth-child(1) {
+    --value-color: #204C36;
+    --icon-color: #DCE9DF;
+
+    --card-background: linear-gradient(
+        145deg,
+        #E8F2E9,
+        #BDD5C3
+    );
+
+    --card-border: #91B39B;
+}
+
+/* PASSENGER COMFORT - SKY BLUE */
+
+.commitment-item:nth-child(2) {
+    --value-color: #173F65;
+    --icon-color: #DCEAF5;
+
+    --card-background: linear-gradient(
+        145deg,
+        #EAF4FC,
+        #BDD7EB
+    );
+
+    --card-border: #91B5D2;
+}
+
+/* RELIABLE SERVICE - LAVENDER */
+
+.commitment-item:nth-child(3) {
+    --value-color: #513363;
+    --icon-color: #E8E0F0;
+
+    --card-background: linear-gradient(
+        145deg,
+        #F2ECF8,
+        #D3C2E4
+    );
+
+    --card-border: #B39ACB;
+}
+
+/* ROUND COLOURED ICONS */
+
+.commitment-icon {
+    width: 78px;
+    height: 78px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: var(--value-color);
+    border: 2px solid var(--icon-color);
+    color: var(--icon-color);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.commitment-icon svg {
+    width: 39px;
+    height: 39px;
+}
+
+/* VALUE HEADINGS */
+
+.commitment-item h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 2.2vw, 30px);
+    font-weight: 700;
+    color: var(--value-color);
+
+    min-height: 72px;
+    margin: 0 0 10px;
+    line-height: 1.2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-shadow: none;
+}
+
+/* COLOURED HORIZONTAL LINES */
+
+.commitment-small-line {
+    width: 55px;
+    height: 3px;
+    background: var(--value-color);
+    margin: 0 auto 12px;
+    flex-shrink: 0;
+}
+
+/* VALUE DESCRIPTIONS */
+
+.commitment-item p {
+    color: var(--value-color);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.6;
+
+    max-width: 230px;
+    min-height: 62px;
+    margin: 0 auto;
+
+    text-shadow: none;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+.ventures-commitment-section {
+    padding: 55px 20px 65px;
+
+    background-image:
+        url("images/commitment-background.png");
+
+    background-size: 100% 100%;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-blend-mode: normal;
+    background-color: #DCEAF0;
+}
+   
+    .commitment-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+        gap: 10px;
+    }
+
+    .commitment-label span {
+        width: 35px;
+    }
+
+    .commitment-heading h2 {
+        font-size: 30px;
+    }
+
+    .commitment-heading h3 {
+        font-size: 18px;
+    }
+
+    .commitment-grid {
+        grid-template-columns: 1fr;
+        margin-top: 25px;
+        gap: 20px;
+    }
+
+    .commitment-item {
+        width: 90%;
+        margin: 0 auto;
+        padding: 18px 12px;
+        min-height: 190px;
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .commitment-icon {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 10px;
+    }
+
+    .commitment-icon svg {
+        width: 27px;
+        height: 27px;
+    }
+
+    .commitment-item h3 {
+        font-size: 22px;
+        min-height: 30px;
+        margin-bottom: 8px;
+    }
+
+    .commitment-item p {
+        font-size: 15px;
+        min-height: 0;
+        max-width: 240px;
+        line-height: 1.5;
+    }
+}
+
+/* END OUR COMMITMENT SECTION */
+
+/* OUR COMMITMENT SCROLL ANIMATION */
+
+.commitment-item {
+    will-change: transform, opacity;
+}
+
+/* SAFETY FIRST - FROM LEFT */
+
+.commitment-item.commitment-ready:nth-child(1) {
+    opacity: 0;
+    transform: translateX(-100vw);
+}
+
+/* PASSENGER COMFORT - FROM TOP */
+
+.commitment-item.commitment-ready:nth-child(2) {
+    opacity: 0;
+    transform: translateY(-100vh);
+}
+
+/* RELIABLE SERVICE - FROM RIGHT */
+
+.commitment-item.commitment-ready:nth-child(3) {
+    opacity: 0;
+    transform: translateX(100vw);
+}
+
+/* ACTIVE ANIMATION */
+
+.commitment-item.commitment-ready.commitment-animate {
+    opacity: 1;
+    transform: translate(0, 0);
+    transition: transform 2.5s ease,
+                opacity 2.5s ease;
+}
+
+/* RESET WITHOUT FLICKERING */
+
+.commitment-item.commitment-ready:not(.commitment-animate) {
+    transition: none;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .commitment-item.commitment-ready {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+/* TOP BAR EMAIL AND PHONE SIZE IMPROVEMENT */
+
+.top-bar a[href^="mailto:"],
+.top-bar a[href^="tel:"] {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.top-bar a[href^="mailto:"] i,
+.top-bar a[href^="tel:"] i {
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+/* TOP BAR MOBILE ALIGNMENT */
+
+@media (max-width: 800px) {
+
+    .top-bar a[href^="mailto:"],
+    .top-bar a[href^="tel:"] {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0;
+    }
+
+    .top-bar a[href^="mailto:"] i,
+    .top-bar a[href^="tel:"] i {
+        font-size: 14px;
+        margin-right: 3px;
+    }
+
+    .top-contact-group {
+        gap: 8px;
+        justify-content: flex-end;
+        
+    }
+
+}

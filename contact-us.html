@@ -1,0 +1,2376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Silêncio Fértil, Lda.</title>
+
+    <!-- SEO META TAGS -->
+
+<meta name="description"
+      content="Contact Silêncio Fértil, Lda. in Portugal for TVDE and mobility services, administrative assistance and general business enquiries.">
+
+<meta name="robots" content="index, follow">
+
+<!-- OPEN GRAPH SEO -->
+
+<meta property="og:type" content="website">
+
+<meta property="og:site_name"
+      content="Silêncio Fértil, Lda.">
+
+<meta property="og:title"
+      content="Contact Us | Silêncio Fértil, Lda.">
+
+<meta property="og:description"
+      content="Get in touch with Silêncio Fértil, Lda. for professional services and business enquiries in Portugal.">
+
+<meta property="og:locale" content="en_GB">
+
+<meta property="og:locale:alternate" content="pt_PT">
+
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon-logo.png">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* =====================================
+   CONTACT US PAGE BANNER
+===================================== */
+
+.contact-us-page .contact-page-banner {
+
+    position: relative;
+    width: 100%;
+    min-height: 420px;
+    padding: 35px 15px;
+
+    background-image: url("images/contact-background.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* BANNER CONTENT POSITION */
+
+.contact-banner-content {
+
+    position: relative;
+    width: 48%;
+    margin-left: 23%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    top: -45px;
+}
+
+
+/* BANNER ICON */
+
+.contact-banner-icon {
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+    background: #315C43;
+    border: 2px solid #C5A45D;
+    color: #E5CD96;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+}
+
+
+/* BANNER HEADING */
+
+.contact-page-banner h1 {
+
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 2.5vw, 36px);
+    font-weight: 800;
+
+    color: #173D2C;
+
+    margin: 8px 0 15px;
+    line-height: 1.4;
+
+    text-shadow: 0 1px 5px rgba(255,255,255,0.9);
+}
+
+
+/* BREADCRUMB */
+
+.contact-page-breadcrumb {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    background: #F5EBD7;
+
+    border: 1.5px solid #C5A45D;
+    border-radius: 40px;
+
+    padding: 9px 22px;
+
+    color: #315C43;
+    font-size: 13px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.contact-page-breadcrumb a {
+
+    color: #315C43;
+    text-decoration: none;
+}
+
+.contact-page-breadcrumb a:hover {
+
+    text-decoration: underline;
+}
+
+.contact-breadcrumb-hyphen {
+
+    display: inline-block;
+    width: 8px;
+    height: 2px;
+
+    background: #315C43;
+    margin: 0 8px;
+}
+
+
+/* =====================================
+   MOBILE BANNER RESPONSIVE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .contact-us-page .contact-page-banner {
+
+        min-height: 250px;
+        padding: 25px 10px;
+
+        background-size: 100% 100%;
+        background-position: center;
+    }
+
+    .contact-banner-content {
+
+        width: 49%;
+        margin-left: 20%;
+        top: -25px;
+    }
+
+    .contact-banner-icon {
+
+        width: 48px;
+        height: 48px;
+        font-size: 23px;
+    }
+
+    .contact-page-banner h1 {
+
+        font-size: 21px;
+        line-height: 1.3;
+        margin: 8px 0 12px;
+    }
+
+    .contact-page-breadcrumb {
+
+        font-size: 10px;
+        padding: 8px 12px;
+    }
+
+    .contact-breadcrumb-hyphen {
+
+        width: 6px;
+        height: 2px;
+        margin: 0 5px;
+    }
+
+    html[lang="pt"] .contact-page-banner h1 {
+
+        font-size: 18px;
+    }
+
+    html[lang="pt"] .contact-page-breadcrumb {
+
+        font-size: 9px;
+    }
+}
+
+
+/* =====================================
+   CONTACT BANNER RIGHT SIDE ANIMATION
+===================================== */
+
+.contact-page-banner.contact-banner-visible
+.contact-banner-content {
+
+    animation: contactBannerSlideRight
+               2.5s ease-out both;
+}
+
+@keyframes contactBannerSlideRight {
+
+    from {
+
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-banner-content {
+
+        animation: none !important;
+    }
+}
+
+
+/* =====================================
+   CONTACT INFORMATION SECTION
+   ROYAL SAGE & CHAMPAGNE SILK
+===================================== */
+
+.sf-contact-info {
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 65px 6% 60px;
+
+    background: linear-gradient(
+        125deg,
+        #D4DDCB 0%,
+        #E8E8D9 25%,
+        #F4EDDD 50%,
+        #E8E8D9 75%,
+        #D4DDCB 100%
+    );
+
+}
+
+
+/* =====================================
+   LEFT DOUBLE SILKY WAVE
+===================================== */
+
+.sf-contact-info::before {
+
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 32%;
+    height: 100%;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 650' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0%25' y1='0%25' x2='100%25' y2='60%25'%3E%3Cstop offset='0%25' stop-color='%235C7961'/%3E%3Cstop offset='30%25' stop-color='%2399AF94'/%3E%3Cstop offset='55%25' stop-color='%23E2E9D7'/%3E%3Cstop offset='80%25' stop-color='%2391A88B'/%3E%3Cstop offset='100%25' stop-color='%23677F65'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23768F73'/%3E%3Cstop offset='50%25' stop-color='%23C7D3BB'/%3E%3Cstop offset='100%25' stop-color='%23758D70'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 H265 C390 170 -25 330 280 650 H0 Z' fill='url(%23a)'/%3E%3Cpath d='M0 0 H195 C320 170 -95 330 210 650 H0 Z' fill='url(%23b)'/%3E%3Cpath d='M195 0 C320 170 -95 330 210 650' fill='none' stroke='%23E8DDC1' stroke-width='2' opacity='.8'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: left center;
+
+    z-index: -1;
+    pointer-events: none;
+
+}
+
+
+/* =====================================
+   RIGHT DOUBLE SILKY WAVE
+===================================== */
+
+.sf-contact-info::after {
+
+    content: "";
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 32%;
+    height: 100%;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 650' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='100%25' y1='0%25' x2='0%25' y2='70%25'%3E%3Cstop offset='0%25' stop-color='%235C7961'/%3E%3Cstop offset='30%25' stop-color='%2399AF94'/%3E%3Cstop offset='55%25' stop-color='%23E2E9D7'/%3E%3Cstop offset='80%25' stop-color='%2391A88B'/%3E%3Cstop offset='100%25' stop-color='%23677F65'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='100%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23768F73'/%3E%3Cstop offset='50%25' stop-color='%23C7D3BB'/%3E%3Cstop offset='100%25' stop-color='%23758D70'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M400 0 H135 C10 170 425 330 120 650 H400 Z' fill='url(%23a)'/%3E%3Cpath d='M400 0 H205 C80 170 495 330 190 650 H400 Z' fill='url(%23b)'/%3E%3Cpath d='M205 0 C80 170 495 330 190 650' fill='none' stroke='%23E8DDC1' stroke-width='2' opacity='.8'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: right center;
+
+    z-index: -1;
+    pointer-events: none;
+
+}
+
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.sf-contact-info-heading {
+
+    position: relative;
+    text-align: center;
+    margin-bottom: 40px;
+
+}
+
+.sf-contact-info-heading span {
+
+    color: #60785E;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+
+}
+
+.sf-contact-info-heading h2 {
+
+    color: #315C43;
+    font-size: 34px;
+    font-weight: 800;
+    margin: 15px 0;
+
+}
+
+.sf-contact-heading-line {
+
+    width: 75px;
+    height: 3px;
+    margin: 15px auto 0;
+
+    background: #B49A65;
+    border-radius: 5px;
+
+}
+
+
+/* =====================================
+   THREE CONTACT CARDS
+===================================== */
+
+.sf-contact-card-grid {
+
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+
+    max-width: 950px;
+    margin: 0 auto;
+
+}
+
+.sf-contact-card {
+
+    position: relative;
+    overflow: hidden;
+
+    min-height: 350px;
+padding: 185px 15px 30px;
+border-radius: 50% 50% 18px 18px / 140px 140px 18px 18px;
+
+    text-align: center;
+    box-sizing: border-box;
+
+    box-shadow: 0 10px 25px rgba(49,92,67,0.15);
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        box-shadow 0.4s ease;
+
+}
+
+
+/* INDIVIDUAL CARD COLOURS */
+
+.sf-office-card {
+
+    --card-dark: #477951;
+    --card-light: #91B496;
+
+    background: #E6EFE1;
+
+}
+
+.sf-phone-card {
+
+    --card-dark: #367E99;
+    --card-light: #82BCD0;
+
+    background: #E1EFF6;
+
+}
+
+.sf-email-card {
+
+    --card-dark: #79688F;
+    --card-light: #B4A7C9;
+
+    background: #EEE8F4;
+
+}
+
+
+/* CURVED TOP STRIP */
+
+.sf-contact-card-top {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 150px;
+
+    background: linear-gradient(
+        110deg,
+        var(--card-dark),
+        var(--card-light)
+    );
+
+    border-radius: 0 0 50% 50% / 0 0 30% 30%;
+
+}
+
+
+/* CIRCULAR ICON */
+
+.sf-contact-card-icon {
+
+    position: absolute;
+
+    top: 115px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--card-dark);
+    color: #FFFFFF;
+
+    border: 3px solid #FFFFFF;
+    border-radius: 50%;
+
+    font-size: 27px;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+
+    transition: 0.4s ease;
+
+}
+
+
+/* CARD WORDING */
+
+.sf-contact-card h3 {
+
+    color: #344C43;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin: 15px 0 12px;
+
+}
+
+.sf-contact-card p {
+
+    color: #344C43;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.8;
+
+    margin: 0;
+
+    overflow-wrap: anywhere;
+
+}
+
+.sf-contact-card a {
+
+    color: inherit;
+    text-decoration: none;
+
+}
+
+.sf-contact-card-line {
+
+    width: 55px;
+    height: 3px;
+
+    background: var(--card-dark);
+
+    margin: 22px auto 0;
+    border-radius: 5px;
+
+}
+
+
+/* =====================================
+   HOVER COLOUR CHANGE
+===================================== */
+
+@media (hover: hover) {
+
+    .sf-contact-card:hover {
+
+        transform: translateY(-10px);
+        background: var(--card-dark);
+
+        box-shadow: 0 18px 30px rgba(0,0,0,0.20);
+
+    }
+
+    .sf-contact-card:hover h3,
+    .sf-contact-card:hover p {
+
+        color: #FFFFFF;
+
+    }
+
+    .sf-contact-card:hover .sf-contact-card-icon {
+
+        background: #FFFFFF;
+        color: var(--card-dark);
+
+    }
+
+    .sf-contact-card:hover .sf-contact-card-line {
+
+        background: #FFFFFF;
+
+    }
+
+}
+
+
+/* MOBILE TOUCH EFFECT */
+
+.sf-contact-card:active,
+.sf-contact-card:focus-within {
+
+    background: var(--card-dark);
+    transform: translateY(-5px);
+
+}
+
+.sf-contact-card:active h3,
+.sf-contact-card:active p,
+.sf-contact-card:focus-within h3,
+.sf-contact-card:focus-within p {
+
+    color: #FFFFFF;
+
+}
+
+
+/* =====================================
+   COMPANY REGISTRATION BOX
+===================================== */
+
+.sf-contact-registration {
+
+    position: relative;
+
+    width: fit-content;
+    max-width: 100%;
+
+    margin: 35px auto 0;
+    padding: 15px 30px;
+
+    background: linear-gradient(
+        120deg,
+        #315C43,
+        #477951
+    );
+
+    color: #FFFFFF;
+
+    border-radius: 20px;
+    text-align: center;
+    box-sizing: border-box;
+
+}
+
+.sf-contact-registration p {
+
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 1.7;
+    margin: 0;
+
+}
+
+
+/* =====================================
+   CONTACT INFORMATION MOBILE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .sf-contact-info {
+
+        padding: 40px 18px;
+
+    }
+
+    .sf-contact-info-heading h2 {
+
+        font-size: 25px;
+        line-height: 1.4;
+
+    }
+
+    .sf-contact-info-heading span {
+
+        font-size: 11px;
+
+    }
+
+    .sf-contact-info-heading {
+
+        margin-bottom: 30px;
+
+    }
+
+    .sf-contact-card-grid {
+
+        grid-template-columns: 1fr;
+        gap: 25px;
+
+        max-width: 260px;
+
+    }
+
+    .sf-contact-card {
+    min-height: 310px;
+    padding: 165px 12px 25px;
+    border-radius: 50% 50% 18px 18px / 130px 130px 18px 18px;
+}
+
+    .sf-contact-card-top {
+
+        height: 135px;
+
+    }
+
+    .sf-contact-card-icon {
+
+        top: 105px;
+
+        width: 58px;
+        height: 58px;
+
+        font-size: 24px;
+
+    }
+
+
+    /* MOBILE LEFT SILKY WAVE */
+
+    .sf-contact-info::before {
+
+        width: 38%;
+        height: 100%;
+
+        top: 0;
+        left: 0;
+
+    }
+
+
+    /* MOBILE RIGHT SILKY WAVE */
+
+    .sf-contact-info::after {
+
+        width: 38%;
+        height: 100%;
+
+        top: 0;
+        right: 0;
+
+    }
+
+    .sf-contact-registration {
+
+        padding: 15px 18px;
+
+    }
+
+    .sf-contact-registration p {
+
+        font-size: 12px;
+
+    }
+
+}
+
+/* CONTACT CARDS SCROLL ANIMATION */
+
+.sf-contact-info.contact-info-visible .sf-office-card {
+    animation: sfOfficeSlide 1.8s ease-out;
+}
+
+.sf-contact-info.contact-info-visible .sf-phone-card {
+    animation: sfPhoneSlide 1.8s ease-out;
+}
+
+.sf-contact-info.contact-info-visible .sf-email-card {
+    animation: sfEmailSlide 1.8s ease-out;
+}
+
+@keyframes sfOfficeSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes sfPhoneSlide {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes sfEmailSlide {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* CONTACT ICON POP ANIMATION */
+
+.sf-contact-info.contact-info-visible
+.sf-contact-card-icon {
+    animation: sfContactIconPop 1.2s ease-out 0.6s backwards;
+}
+
+@keyframes sfContactIconPop {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) scale(0);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sf-contact-info .sf-contact-card,
+    .sf-contact-info .sf-contact-card-icon {
+        animation: none !important;
+    }
+}
+
+/* ===================================
+   MAP AND ENQUIRY SECTION
+   SMOKY LAVENDER & SILVER SILK PETALS
+=================================== */
+
+.sf-enquiry-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 75px 12%;
+    background: linear-gradient(
+        135deg,
+        #E2DEEC 0%,
+        #F5F3F6 48%,
+        #DCE0EB 100%
+    );
+}
+
+/* LEFT SIDE SILK PETALS */
+
+.sf-enquiry-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 12%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0%25' y1='0%25' x2='100%25' y2='70%25'%3E%3Cstop offset='0%25' stop-color='%23807394'/%3E%3Cstop offset='45%25' stop-color='%23E5E0EE'/%3E%3Cstop offset='70%25' stop-color='%23B5A9C9'/%3E%3Cstop offset='100%25' stop-color='%239385AB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 Q210 140 0 290 Q95 140 0 0Z' fill='url(%23silk)'/%3E%3Cpath d='M0 180 Q260 390 0 600 Q115 390 0 180Z' fill='url(%23silk)'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+/* RIGHT SIDE SILK PETALS */
+
+.sf-enquiry-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 12%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0%25' y1='0%25' x2='100%25' y2='70%25'%3E%3Cstop offset='0%25' stop-color='%23807394'/%3E%3Cstop offset='45%25' stop-color='%23E5E0EE'/%3E%3Cstop offset='70%25' stop-color='%23B5A9C9'/%3E%3Cstop offset='100%25' stop-color='%239385AB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0 Q210 140 0 290 Q95 140 0 0Z' fill='url(%23silk)'/%3E%3Cpath d='M0 180 Q260 390 0 600 Q115 390 0 180Z' fill='url(%23silk)'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    transform: scaleX(-1);
+}
+
+/* MAIN TWO COLUMN LAYOUT */
+
+.sf-enquiry-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 50px;
+    align-items: start;
+}
+
+.sf-location-box,
+.sf-enquiry-box {
+    min-width: 0;
+}
+
+/* SECTION HEADINGS */
+
+.sf-enquiry-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sf-enquiry-heading span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #807394;
+    margin-bottom: 10px;
+}
+
+.sf-enquiry-heading h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #315C43;
+    margin: 0;
+}
+
+.sf-enquiry-line {
+    width: 75px;
+    height: 4px;
+    background: #B49A65;
+    border-radius: 5px;
+    margin: 15px auto 0;
+}
+
+/* GOOGLE MAP */
+
+.sf-location-map {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border: 4px solid #FFFFFF;
+    border-radius: 15px;
+    box-sizing: border-box;
+    box-shadow: 0 6px 20px rgba(80, 65, 105, 0.15);
+}
+
+.sf-location-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* REGISTERED OFFICE ADDRESS */
+
+.sf-location-address {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.sf-location-address h3 {
+    color: #315C43;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.sf-location-address p {
+    color: #344C43;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ENQUIRY FORM */
+
+.sf-enquiry-fields {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+}
+
+.sf-enquiry-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.sf-enquiry-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #344C43;
+    margin-bottom: 8px;
+}
+
+.sf-enquiry-field input,
+.sf-enquiry-field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #C5BCD3;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.9);
+    font-family: inherit;
+    font-size: 15px;
+    color: #344C43;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.sf-enquiry-field input {
+    height: 46px;
+}
+
+.sf-enquiry-field textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.sf-enquiry-field input:focus,
+.sf-enquiry-field textarea:focus {
+    border-color: #9385AB;
+    box-shadow: 0 0 0 3px rgba(147, 133, 171, 0.15);
+}
+
+/* PRIVACY POLICY */
+
+.sf-enquiry-privacy {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 13px;
+    color: #344C43;
+    margin-bottom: 22px;
+}
+
+.sf-enquiry-privacy input {
+    accent-color: #315C43;
+    width: 15px;
+    height: 15px;
+}
+
+.sf-enquiry-privacy a {
+    color: #315C43;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* SUBMIT BUTTON */
+
+.sf-enquiry-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border: 1px solid #B49A65;
+    border-radius: 30px;
+    background: #315C43;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.sf-enquiry-button:hover {
+    background: #807394;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(80, 65, 105, 0.2);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .sf-enquiry-section {
+        padding: 45px 10%;
+    }
+
+    .sf-enquiry-section::before,
+    .sf-enquiry-section::after {
+        width: 10%;
+    }
+
+    .sf-enquiry-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .sf-enquiry-heading {
+        margin-bottom: 22px;
+    }
+
+    .sf-enquiry-heading span {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .sf-enquiry-heading h2 {
+        font-size: 25px;
+    }
+
+    .sf-enquiry-line {
+        width: 60px;
+        height: 3px;
+    }
+
+    .sf-location-map {
+        height: 280px;
+        border-width: 3px;
+    }
+
+    .sf-location-address h3 {
+        font-size: 17px;
+    }
+
+    .sf-location-address p {
+        font-size: 13px;
+    }
+
+    .sf-enquiry-fields {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .sf-enquiry-field label {
+        font-size: 13px;
+    }
+
+    .sf-enquiry-button {
+        width: 100%;
+        font-size: 14px;
+    }
+}
+
+/* MOBILE GOOGLE MAP FIX */
+
+@media (max-width: 800px) {
+
+    .sf-location-map {
+        position: relative;
+        width: 100%;
+        height: 300px !important;
+        padding: 0 !important;
+        overflow: hidden;
+        border-radius: 12px;
+        box-sizing: border-box;
+    }
+
+    .sf-location-map iframe {
+        position: relative !important;
+        width: 100% !important;
+        height: 100% !important;
+        min-width: 100% !important;
+        min-height: 100% !important;
+        max-width: none !important;
+        max-height: none !important;
+        display: block !important;
+        pointer-events: auto !important;
+        transform: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+    }
+
+    .sf-location-box {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+/* MOBILE MAP RENDERING FIX */
+
+@media (max-width: 800px) {
+
+    .sf-location-map {
+        transform: none !important;
+        will-change: auto !important;
+    }
+
+    .sf-location-map iframe {
+        transform: none !important;
+        scale: 1 !important;
+        zoom: 1 !important;
+        will-change: auto !important;
+    }
+
+    .sf-location-box,
+    .sf-enquiry-container,
+    .sf-enquiry-section {
+        transform: none !important;
+        will-change: auto !important;
+    }
+}
+
+/* =====================================
+   CONTACT ENQUIRY SUCCESS MESSAGE
+===================================== */
+
+.sf-enquiry-success {
+    margin-top: 25px;
+    padding: 30px 20px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #E4EDDF,
+        #F8F3E7,
+        #E4EDDF
+    );
+
+    border: 1px solid #C5A66A;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px
+        rgba(49, 92, 67, 0.12);
+
+    animation: sfSuccessFade 0.8s ease;
+}
+
+.sf-enquiry-success[hidden],
+.sf-enquiry-error[hidden] {
+    display: none !important;
+}
+
+.sf-success-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #315C43;
+    color: #FFFFFF;
+
+    border: 3px solid #C5A66A;
+    border-radius: 50%;
+
+    font-size: 30px;
+}
+
+.sf-enquiry-success h3 {
+    color: #315C43;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.sf-success-line {
+    width: 65px;
+    height: 3px;
+    background: #C5A66A;
+    margin: 12px auto 18px;
+    border-radius: 5px;
+}
+
+.sf-enquiry-success p {
+    color: #344C43;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.sf-enquiry-success strong {
+    display: block;
+    margin-top: 18px;
+    color: #315C43;
+    font-size: 16px;
+}
+
+.sf-enquiry-error {
+    color: #A12626;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.sf-enquiry-button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+@keyframes sfSuccessFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .sf-enquiry-success {
+        padding: 22px 15px;
+        margin-top: 20px;
+    }
+
+    .sf-enquiry-success h3 {
+        font-size: 24px;
+    }
+
+    .sf-enquiry-success p {
+        font-size: 13px;
+    }
+
+    .sf-success-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 25px;
+    }
+}
+
+/* THANK YOU MESSAGE - NEW STYLE */
+
+.sf-enquiry-success {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 25px 10px;
+    margin-top: 20px;
+}
+
+.sf-success-icon {
+    background: linear-gradient(
+        135deg,
+        #9C8BB5,
+        #655477
+    );
+
+    border: 5px solid #E1D9EC;
+
+    box-shadow: 0 0 0 5px
+        rgba(156, 139, 181, 0.15);
+}
+
+.sf-enquiry-success h3 {
+    color: #655477;
+    font-size: 30px;
+}
+
+.sf-success-line {
+    width: 100px;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #BBA36A,
+        transparent
+    );
+}
+
+.sf-enquiry-success p {
+    color: #51445F;
+    font-weight: 500;
+}
+
+.sf-enquiry-success strong {
+    color: #655477;
+    font-weight: 700;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .sf-enquiry-success {
+        padding: 20px 8px;
+    }
+
+    .sf-enquiry-success h3 {
+        font-size: 25px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body class="contact-us-page">
+
+
+    <!-- COMMON TOP BAR AND NAVIGATION -->
+
+    <div id="sf-shared-header"></div>
+
+
+    <!-- CONTACT US MAIN CONTENT -->
+
+    <main class="contact-page-main">
+
+
+        <!-- CONTACT US BANNER -->
+
+        <section class="contact-page-banner">
+
+            <div class="contact-banner-content">
+
+
+                <!-- BANNER ICON -->
+
+                <div class="contact-banner-icon">
+
+                    <i class="fa-solid fa-headset"
+                       aria-hidden="true"></i>
+
+                </div>
+
+
+                <!-- BANNER HEADING -->
+
+                <h1 data-en="Contact Us"
+                    data-pt="Contactos">
+
+                    Contact Us
+
+                </h1>
+
+
+                <!-- BREADCRUMB -->
+
+                <div class="contact-page-breadcrumb">
+
+                    <a href="index.html"
+                       data-en="HOME"
+                       data-pt="INÍCIO">
+
+                        HOME
+
+                    </a>
+
+                    <span class="contact-breadcrumb-hyphen"></span>
+
+                    <span data-en="CONTACT US"
+                          data-pt="CONTACTOS">
+
+                        CONTACT US
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- END CONTACT US BANNER -->
+
+
+        <!-- =====================================
+             CONTACT INFORMATION SECTION
+        ====================================== -->
+
+        <section class="sf-contact-info" id="connect-with-us">
+
+            <div class="sf-contact-info-heading">
+
+                <span data-en="LET'S CONNECT"
+                      data-pt="VAMOS CONECTAR">
+
+                    LET'S CONNECT
+
+                </span>
+
+                <h2 data-en="Connect With Silêncio Fértil, Lda."
+                    data-pt="Entre em Contacto com Silêncio Fértil, Lda.">
+
+                    Connect With Silêncio Fértil, Lda.
+
+                </h2>
+
+                <div class="sf-contact-heading-line"></div>
+
+            </div>
+
+
+            <!-- THREE CONTACT CARDS -->
+
+            <div class="sf-contact-card-grid">
+
+
+                <!-- REGISTERED OFFICE -->
+
+                <div class="sf-contact-card sf-office-card">
+
+                    <div class="sf-contact-card-top"></div>
+
+                    <div class="sf-contact-card-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+                    <h3 data-en="REGISTERED OFFICE"
+                        data-pt="SEDE SOCIAL">
+
+                        REGISTERED OFFICE
+
+                    </h3>
+
+                    <p>
+
+                        Rua Amílcar Cabral, Nº 7, R/C B
+                        <br>
+                        2900-220 Setúbal, Portugal
+
+                    </p>
+
+                    <div class="sf-contact-card-line"></div>
+
+                </div>
+
+
+                <!-- CALL US -->
+
+                <div class="sf-contact-card sf-phone-card">
+
+                    <div class="sf-contact-card-top"></div>
+
+                    <div class="sf-contact-card-icon">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </div>
+
+                    <h3 data-en="CALL US"
+                        data-pt="LIGUE-NOS">
+
+                        CALL US
+
+                    </h3>
+
+                    <p>
+
+                        <a href="tel:+351928211485">
+
+                            +351 928 211 485
+
+                        </a>
+
+                    </p>
+
+                    <div class="sf-contact-card-line"></div>
+
+                </div>
+
+
+                <!-- EMAIL US -->
+
+                <div class="sf-contact-card sf-email-card">
+
+                    <div class="sf-contact-card-top"></div>
+
+                    <div class="sf-contact-card-icon">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                    </div>
+
+                    <h3 data-en="EMAIL US"
+                        data-pt="ENVIE-NOS UM EMAIL">
+
+                        EMAIL US
+
+                    </h3>
+
+                    <p>
+
+                        <a href="mailto:fertilsilencio6429@gmail.com">
+
+                            fertilsilencio6429@gmail.com
+
+                        </a>
+
+                    </p>
+
+                    <div class="sf-contact-card-line"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMPANY REGISTRATION INFORMATION -->
+
+            <div class="sf-contact-registration">
+
+                <p>NIPC: 518 869 822</p>
+
+                <p data-en="TVDE Operator Licence No.: 227906/2025"
+                   data-pt="Licença de Operador TVDE N.º: 227906/2025">
+
+                    TVDE Operator Licence No.: 227906/2025
+
+                </p>
+
+                <p data-en="Licensed by IMT – Portugal"
+                   data-pt="Licenciado pelo IMT – Portugal">
+
+                    Licensed by IMT – Portugal
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- END CONTACT INFORMATION SECTION -->
+
+        <!-- MAP AND ENQUIRY SECTION -->
+
+<section class="sf-enquiry-section">
+
+    <div class="sf-enquiry-container">
+
+        <!-- LEFT SIDE LOCATION -->
+
+        <div class="sf-location-box">
+
+            <div class="sf-enquiry-heading">
+
+                <span data-en="FIND US"
+                      data-pt="ENCONTRE-NOS">
+                    FIND US
+                </span>
+
+                <h2 data-en="Our Location"
+                    data-pt="A Nossa Localização">
+                    Our Location
+                </h2>
+
+                <div class="sf-enquiry-line"></div>
+
+            </div>
+
+            <div class="sf-location-map">
+
+    <iframe
+        title="Silêncio Fértil, Lda. Location"
+        src="https://maps.google.com/maps?q=Rua%20Am%C3%ADlcar%20Cabral%207%2C%202900-220%20Set%C3%BAbal%2C%20Portugal&z=16&output=embed"
+        width="100%"
+        height="350"
+        style="border:0; width:100%; height:100%;"
+        loading="eager"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+            <div class="sf-location-address">
+
+                <h3 data-en="Registered Office"
+                    data-pt="Sede Social">
+                    Registered Office
+                </h3>
+
+                <p>
+                    Rua Amílcar Cabral, Nº 7, R/C B<br>
+                    2900-220 Setúbal, Portugal
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE ENQUIRY FORM -->
+
+        <div class="sf-enquiry-box">
+
+            <div class="sf-enquiry-heading">
+
+                <span data-en="QUICK ENQUIRY"
+                      data-pt="PEDIDO DE INFORMAÇÕES">
+                    QUICK ENQUIRY
+                </span>
+
+                <h2 data-en="Send Us a Message"
+                    data-pt="Envie-nos uma Mensagem">
+                    Send Us a Message
+                </h2>
+
+                <div class="sf-enquiry-line"></div>
+
+            </div>
+
+            <form class="sf-enquiry-form"
+      action="https://formspree.io/f/mnpvvrnk"
+      method="POST">
+
+                <div class="sf-enquiry-fields">
+
+                    <div class="sf-enquiry-field">
+
+                        <label for="sf-name"
+                               data-en="Full Name"
+                               data-pt="Nome Completo">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                               id="sf-name"
+                               name="name"
+                               required>
+
+                    </div>
+
+                    <div class="sf-enquiry-field">
+
+                        <label for="sf-phone"
+                               data-en="Mobile Number"
+                               data-pt="Número de Telemóvel">
+                            Mobile Number
+                        </label>
+
+                        <input type="tel"
+                               id="sf-phone"
+                               name="phone"
+                               required>
+
+                    </div>
+
+                    <div class="sf-enquiry-field">
+
+                        <label for="sf-email"
+                               data-en="Email Address"
+                               data-pt="Endereço de Email">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                               id="sf-email"
+                               name="email"
+                               required>
+
+                    </div>
+
+                    <div class="sf-enquiry-field">
+
+                        <label for="sf-subject"
+                               data-en="Subject"
+                               data-pt="Assunto">
+                            Subject
+                        </label>
+
+                        <input type="text"
+                               id="sf-subject"
+                               name="subject"
+                               required>
+
+                    </div>
+
+                </div>
+
+                <div class="sf-enquiry-field">
+
+                    <label for="sf-message"
+                           data-en="Your Message"
+                           data-pt="A Sua Mensagem">
+                        Your Message
+                    </label>
+
+                    <textarea id="sf-message"
+                              name="message"
+                              rows="5"
+                              required></textarea>
+
+                </div>
+
+                <div class="sf-enquiry-privacy">
+
+                <input type="checkbox"
+                   id="sf-privacy"
+                  name="privacy_accepted"
+                    value="Yes"
+                   required>
+                    
+                    <label for="sf-privacy"
+                           data-en="I have read the"
+                           data-pt="Li a">
+                        I have read the
+                    </label>
+
+                    <a href="privacy-policy.html"
+                       data-en="Privacy Policy"
+                       data-pt="Política de Privacidade">
+                        Privacy Policy
+                    </a>
+
+                </div>
+
+                <button type="submit"
+                        class="sf-enquiry-button">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    <span data-en="Submit Enquiry"
+                          data-pt="Enviar Pedido">
+                        Submit Enquiry
+                    </span>
+
+                </button>
+
+            </form>
+
+            <!-- ENQUIRY SUCCESS MESSAGE -->
+
+<div id="sf-enquiry-success"
+     class="sf-enquiry-success"
+     role="status"
+     hidden>
+
+    <div class="sf-success-icon">
+        <i class="fa-solid fa-check"></i>
+    </div>
+
+    <h3 data-en="Thank You!"
+        data-pt="Obrigado!">
+        Thank You!
+    </h3>
+
+    <div class="sf-success-line"></div>
+
+    <p data-en="Your message has been submitted successfully."
+       data-pt="A sua mensagem foi enviada com sucesso.">
+        Your message has been submitted successfully.
+    </p>
+
+    <p data-en="Our team will get back to you as soon as possible."
+       data-pt="A nossa equipa entrará em contacto consigo assim que possível.">
+        Our team will get back to you as soon as possible.
+    </p>
+
+    <strong>Silêncio Fértil, Lda.</strong>
+
+</div>
+
+<p id="sf-enquiry-error"
+   class="sf-enquiry-error"
+   role="alert"
+   data-en="Unable to send your message. Please try again."
+   data-pt="Não foi possível enviar a sua mensagem. Tente novamente."
+   hidden>
+    Unable to send your message. Please try again.
+</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+           </main>
+
+
+    <!-- COMMON FOOTER AND COPYRIGHT -->
+
+    <div id="sf-shared-footer"></div>
+
+
+<!-- =====================================
+     COMMON WEBSITE LAYOUT SCRIPT
+===================================== -->
+
+<script>
+
+async function loadCompanyLayout() {
+
+    try {
+
+        const response = await fetch("index.html");
+
+        if (!response.ok) {
+
+            throw new Error("Unable to load index.html");
+        }
+
+        const source = await response.text();
+
+        const parser = new DOMParser();
+
+        const homePage = parser.parseFromString(
+            source,
+            "text/html"
+        );
+
+        const topBar =
+            homePage.querySelector(".top-bar");
+
+        const header =
+            homePage.querySelector(".header");
+
+        const footer =
+            homePage.querySelector(".site-footer");
+
+        const headerContainer =
+            document.getElementById("sf-shared-header");
+
+        const footerContainer =
+            document.getElementById("sf-shared-footer");
+
+        if (!topBar || !header || !footer) {
+
+            throw new Error("Original layout not found");
+        }
+
+        headerContainer.appendChild(topBar);
+        headerContainer.appendChild(header);
+
+
+        /* MOBILE MENU OVERLAY */
+
+        const mobileOverlay =
+            homePage.getElementById("mobileMenuOverlay");
+
+        if (
+            mobileOverlay &&
+            !document.getElementById("mobileMenuOverlay")
+        ) {
+
+            headerContainer.appendChild(mobileOverlay);
+        }
+
+
+        /* LOAD ORIGINAL FOOTER */
+
+        footerContainer.appendChild(footer);
+
+
+        /* LOAD COOKIE CONSENT BANNER */
+
+        const cookieBanner =
+            homePage.getElementById("cookieConsent");
+
+        if (cookieBanner) {
+
+            document.body.appendChild(cookieBanner);
+        }
+
+
+        /* CONNECT ORIGINAL NAVIGATION LINKS */
+
+        document.querySelectorAll(
+            "#sf-shared-header a, #sf-shared-footer a"
+        ).forEach(function(link) {
+
+            const href = link.getAttribute("href");
+
+            if (!href) return;
+
+            if (
+                href === "#cookie-settings" ||
+                href === "#"
+            ) {
+
+                return;
+            }
+
+
+            /* OUR SERVICES PAGE */
+
+            if (
+                href === "#services" ||
+                href === "index.html#services"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-services.html"
+                );
+
+                return;
+            }
+
+
+            /* OUR PROJECTS PAGE */
+
+            if (
+                href === "#projects" ||
+                href === "index.html#projects"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-projects.html"
+                );
+
+                return;
+            }
+
+
+            /* OUR TEAM PAGE */
+
+            if (
+                href === "#team" ||
+                href === "index.html#team"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-team.html"
+                );
+
+                return;
+            }
+
+
+            /* CONTACT US PAGE */
+
+            if (
+                href === "#contact" ||
+                href === "index.html#contact" ||
+                href === "#contact-us" ||
+                href === "index.html#contact-us"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "contact-us.html"
+                );
+
+                return;
+            }
+
+
+            /* JOIN OUR DRIVING TEAM */
+
+            if (
+                href === "#join-team" ||
+                href === "index.html#join-team"
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-team.html#join-team"
+                );
+
+                return;
+            }
+
+
+            /* OTHER HOME PAGE LINKS */
+
+            if (href.startsWith("#")) {
+
+                link.setAttribute(
+                    "href",
+                    "index.html" + href
+                );
+            }
+
+        });
+
+
+        /* ACTIVE NAVIGATION PAGE */
+
+        const currentPage =
+            window.location.pathname
+                .split("/")
+                .pop() || "index.html";
+
+        document.querySelectorAll(
+            "#mainNavigation a"
+        ).forEach(function(link) {
+
+            link.classList.remove("active");
+            link.removeAttribute("aria-current");
+
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+
+                link.classList.add("active");
+
+                link.setAttribute(
+                    "aria-current",
+                    "page"
+                );
+            }
+
+        });
+
+
+        /* RESTORE LANGUAGE AND MOBILE MENU */
+
+        homePage.querySelectorAll("script")
+            .forEach(function(originalScript) {
+
+                const code = originalScript.textContent;
+
+                const languageScript =
+                    code.includes("websiteLanguage") &&
+                    code.includes("changeLanguage");
+
+                const mobileMenuScript =
+                    code.includes("mobileMenuToggle") &&
+                    code.includes("mobileMenuClose");
+
+                if (languageScript || mobileMenuScript) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = code;
+
+                    document.body.appendChild(newScript);
+                }
+
+            });
+
+
+        /* RESTORE COOKIE CONSENT SCRIPT */
+
+        homePage.querySelectorAll("script")
+            .forEach(function(oldScript) {
+
+                const scriptText =
+                    oldScript.textContent || "";
+
+                const isCookieScript =
+                    scriptText.includes(
+                        "COOKIE CONSENT FUNCTIONALITY"
+                    ) &&
+                    scriptText.includes(
+                        "sfCookieConsent"
+                    );
+
+                if (isCookieScript) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = scriptText
+
+                        .replace(
+                            /document\.addEventListener\s*\(\s*["']DOMContentLoaded["']\s*,\s*function\s*\(\s*\)\s*\{/,
+                            "(function () {"
+                        )
+
+                        .replace(
+                            /\}\s*\)\s*;\s*$/,
+                            "})();"
+                        );
+
+                    document.body.appendChild(newScript);
+                }
+
+            });
+
+
+        /* UPDATE PAGE TITLE AND LANGUAGE */
+
+        function updateContactTitle() {
+
+            const language =
+                localStorage.getItem("websiteLanguage")
+                || "en";
+
+            document.documentElement.lang = language;
+
+            document.title =
+                language === "pt"
+                ? "Contactos - Silêncio Fértil, Lda."
+                : "Contact Us - Silêncio Fértil, Lda.";
+        }
+
+        updateContactTitle();
+
+        document.querySelectorAll("[data-language]")
+            .forEach(function(button) {
+
+                button.addEventListener(
+                    "click",
+                    function() {
+
+                        setTimeout(updateContactTitle, 0);
+                    }
+                );
+
+            });
+
+    } catch (error) {
+
+        console.error(error);
+
+        document.getElementById(
+            "sf-shared-header"
+        ).textContent =
+
+            "Unable to load company layout. Please open this page using Live Server.";
+    }
+}
+
+loadCompanyLayout();
+
+</script>
+
+
+<!-- =====================================
+     CONTACT BANNER SCROLL ANIMATION
+===================================== -->
+
+<script>
+
+const contactBanner = document.querySelector(
+    ".contact-page-banner"
+);
+
+if (contactBanner) {
+
+    const contactBannerObserver =
+        new IntersectionObserver((entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add(
+                        "contact-banner-visible"
+                    );
+
+                } else {
+
+                    entry.target.classList.remove(
+                        "contact-banner-visible"
+                    );
+                }
+
+            });
+
+        }, {
+            threshold: 0.2
+        });
+
+    contactBannerObserver.observe(contactBanner);
+}
+
+</script>
+
+<script>
+
+const sfContactSection = document.querySelector(
+    ".sf-contact-info"
+);
+
+if (sfContactSection) {
+
+    const sfContactObserver = new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add(
+                        "contact-info-visible"
+                    );
+
+                } else {
+
+                    entry.target.classList.remove(
+                        "contact-info-visible"
+                    );
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.15
+        }
+    );
+
+    sfContactObserver.observe(sfContactSection);
+}
+
+</script>
+
+<script>
+
+/* CONTACT FORM SUBMISSION */
+
+const sfEnquiryForm =
+    document.querySelector(".sf-enquiry-form");
+
+const sfEnquirySuccess =
+    document.getElementById("sf-enquiry-success");
+
+const sfEnquiryError =
+    document.getElementById("sf-enquiry-error");
+
+const sfEnquiryButton =
+    sfEnquiryForm.querySelector(
+        ".sf-enquiry-button"
+    );
+
+sfEnquiryForm.addEventListener(
+    "submit",
+    async function(event) {
+
+        event.preventDefault();
+
+        sfEnquirySuccess.hidden = true;
+        sfEnquiryError.hidden = true;
+
+        sfEnquiryButton.disabled = true;
+
+        try {
+
+            const response = await fetch(
+                sfEnquiryForm.action,
+                {
+                    method: "POST",
+
+                    body: new FormData(
+                        sfEnquiryForm
+                    ),
+
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                }
+            );
+
+            if (response.ok) {
+
+                sfEnquiryForm.reset();
+
+                sfEnquirySuccess.hidden = false;
+
+                sfEnquirySuccess.scrollIntoView({
+                    behavior: "smooth",
+                    block: "nearest"
+                });
+
+            } else {
+
+                sfEnquiryError.hidden = false;
+            }
+
+        } catch (error) {
+
+            sfEnquiryError.hidden = false;
+
+        } finally {
+
+            sfEnquiryButton.disabled = false;
+        }
+
+    }
+);
+
+</script>
+
+</body>
+</html>

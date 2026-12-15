@@ -1,0 +1,4555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Our Services | Silêncio Fértil, Lda.</title>
+
+    <!-- SEO META DESCRIPTION -->
+
+<meta name="description"
+      content="Silêncio Fértil, Lda. provides administrative assistance in Portugal, including residence permit renewal, long-term residence permits, green receipts, employment documentation, salary slips and Social Security support.">
+
+<!-- OPEN GRAPH SEO -->
+
+<meta property="og:type" content="website">
+
+<meta property="og:site_name"
+      content="Silêncio Fértil, Lda.">
+
+<meta property="og:title"
+      content="Our Services | Silêncio Fértil, Lda.">
+
+<meta property="og:description"
+      content="Discover our professional and personalised administrative assistance services in Portugal, designed to support your documentation and administrative needs.">
+
+<meta property="og:locale" content="en_GB">
+
+<meta property="og:locale:alternate" content="pt_PT">
+
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon-logo.png">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* =====================================
+   OUR SERVICES PAGE BANNER
+===================================== */
+
+.our-services-page .services-page-banner {
+    min-height: 420px;
+    padding: 35px 15px;
+    background-image: url("images/administrative-services-banner.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* BANNER ICON */
+
+.services-banner-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #315C43;
+    border: 2px solid #C5A45D;
+    color: #E5CD96;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.services-banner-icon svg {
+    width: 40px;
+    height: 40px;
+}
+
+/* BANNER HEADING */
+
+.services-page-banner h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 2.5vw, 34px);
+    color: #315C43;
+    margin: 5px 0 10px;
+    font-weight: bold;
+    line-height: 1.6;
+    text-shadow: 0 0 6px #ffffff,
+                 0 0 10px #ffffff;
+}
+
+/* BREADCRUMB */
+
+.services-page-breadcrumb {
+    background: #F5EBD7;
+    border: 1.5px solid #C5A45D;
+    border-radius: 40px;
+    padding: 9px 22px;
+    color: #315C43;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    max-width: 100%;
+}
+
+.services-page-breadcrumb a {
+    color: #315C43;
+    text-decoration: none;
+}
+
+.services-page-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.services-breadcrumb-hyphen {
+    display: inline-block;
+    width: 10px;
+    height: 2px;
+    background: #315C43;
+    vertical-align: middle;
+    margin: 0 3px;
+}
+
+/* BANNER POSITION */
+
+.services-banner-icon,
+.services-page-banner h1,
+.services-page-breadcrumb {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+/* REPEAT BANNER ANIMATION */
+
+.services-page-banner.as-visible
+.services-banner-icon,
+
+.services-page-banner.as-visible h1,
+
+.services-page-banner.as-visible
+.services-page-breadcrumb {
+    animation: servicesSlideRight 1.5s ease-out both;
+}
+
+@keyframes servicesSlideRight {
+    from {
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =====================================
+   ADMINISTRATIVE SERVICES BACKGROUND
+===================================== */
+
+.our-services-page .administrative-services-section {
+    padding: 60px 24px 75px;
+
+    background: #e5f0ef
+        url("images/administrative-services-background.png")
+        center top / cover no-repeat !important;
+
+    overflow: hidden;
+}
+
+.as-container {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   ADMINISTRATIVE SERVICES HEADING
+===================================== */
+
+.as-heading {
+    text-align: center;
+    color: #315C43;
+    margin-bottom: 32px;
+}
+
+.as-label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.as-heading h2 {
+    font-size: clamp(28px, 4vw, 38px);
+    margin: 12px 0;
+    color: #315C43;
+}
+
+.as-heading p {
+    max-width: 760px;
+    margin: 12px auto;
+    line-height: 1.7;
+    color: #243B55;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* ADMINISTRATIVE SERVICES - NO ANIMATION */
+
+.as-heading,
+.as-heading * {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+/* =====================================
+   SEARCH AND CATEGORY FILTER
+===================================== */
+
+.as-filter {
+    display: grid;
+    grid-template-columns: 1.5fr 1.2fr auto auto;
+    gap: 14px;
+    align-items: end;
+    background: #315C43;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.as-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.as-field label {
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.as-filter input,
+.as-filter select,
+.as-filter button {
+    box-sizing: border-box;
+    height: 44px;
+    border-radius: 6px;
+    border: 1px solid #d5e0dc;
+    padding: 0 12px;
+    font: inherit;
+    min-width: 0;
+}
+
+.as-filter input,
+.as-filter select {
+    width: 100%;
+    background: #ffffff;
+    color: #315C43;
+}
+
+.as-filter button {
+    background: #527D43;
+    color: #ffffff;
+    cursor: pointer;
+    border: 0;
+    padding: 0 20px;
+}
+
+.as-filter button:hover {
+    background: #416735;
+}
+
+.as-filter button[type="reset"] {
+    background: #244A38;
+}
+
+.as-filter button[type="reset"]:hover {
+    background: #183728;
+}
+
+.as-count {
+    color: #315C43;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 22px 0;
+}
+
+/* =====================================
+   NINE ADMINISTRATIVE SERVICE CARDS
+===================================== */
+
+.as-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.as-card {
+    border-radius: 12px;
+    color: #ffffff;
+    box-shadow: 0 5px 16px #163a3225;
+    overflow: hidden;
+    scroll-margin-top: 150px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.as-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+
+.as-card[hidden],
+.as-empty[hidden] {
+    display: none !important;
+}
+
+.as-card-base {
+    box-sizing: border-box;
+    min-height: 320px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =====================================
+   SERVICE CARD REPEAT ANIMATION
+===================================== */
+
+/* LEFT SIDE CARDS */
+
+.as-grid .as-colour-1.as-visible,
+.as-grid .as-colour-4.as-visible,
+.as-grid .as-colour-7.as-visible {
+    animation: asCardLeft 2.5s ease both;
+}
+
+/* RIGHT SIDE CARDS */
+
+.as-grid .as-colour-3.as-visible,
+.as-grid .as-colour-6.as-visible,
+.as-grid .as-colour-9.as-visible {
+    animation: asCardRight 2.5s ease both;
+}
+
+/* TOP SIDE CARDS */
+
+.as-grid .as-colour-2.as-visible,
+.as-grid .as-colour-8.as-visible {
+    animation: asCardTop 2.5s ease both;
+}
+
+/* BOTTOM SIDE CARD */
+
+.as-grid .as-colour-5.as-visible {
+    animation: asCardBottom 2.5s ease both;
+}
+
+@keyframes asCardLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes asCardRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes asCardTop {
+    from {
+        opacity: 0;
+        transform: translateY(-80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes asCardBottom {
+    from {
+        opacity: 0;
+        transform: translateY(80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SERVICE CARD ICONS */
+
+.as-icon {
+    text-align: center;
+    color: #F5E9CE;
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+/* SERVICE CARD HEADINGS */
+
+.as-card h3 {
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 1.35;
+    margin: 0 0 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ffffff55;
+}
+
+.as-card p,
+.as-card li {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.as-card p {
+    margin: 0 0 12px;
+}
+
+.as-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.as-card li {
+    margin: 5px 0;
+}
+
+.as-card li::before {
+    content: "✓ ";
+    color: #F5E9CE;
+}
+
+/* =====================================
+   SERVICE CARD COLOURS
+===================================== */
+
+.as-colour-1 {
+    background: #176B5C;
+}
+
+.as-colour-2 {
+    background: #416D46;
+}
+
+.as-colour-3 {
+    background: #08749B;
+}
+
+.as-colour-4 {
+    background: #886126;
+}
+
+.as-colour-5 {
+    background: #786044;
+}
+
+.as-colour-6 {
+    background: #98503E;
+}
+
+.as-colour-7 {
+    background: #505F91;
+}
+
+.as-colour-8 {
+    background: #08717A;
+}
+
+.as-colour-9 {
+    background: #395D78;
+}
+
+/* =====================================
+   READ MORE BUTTON
+===================================== */
+
+.as-read {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding: 14px 0 0;
+    border: 0;
+    border-top: 1px solid #ffffff55;
+    background: transparent;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+}
+
+.as-read i {
+    transition: transform 0.3s ease;
+}
+
+.as-read:hover i {
+    transform: translateX(5px);
+}
+
+/* =====================================
+   INDIVIDUAL SERVICE DETAILS
+===================================== */
+
+.as-details {
+    display: none !important;
+}
+
+.as-detail-view[hidden],
+.as-filter[hidden],
+.as-count[hidden],
+.as-grid[hidden] {
+    display: none !important;
+}
+
+.as-detail-view {
+    scroll-margin-top: 30px;
+}
+
+/* BACK TO ALL SERVICES BUTTON */
+
+.as-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #315C43;
+    color: #ffffff;
+    border: 0;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.as-back:hover {
+    background: #244A38;
+}
+
+/* SERVICE DETAILS LAYOUT */
+
+.as-detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.as-detail-layout .as-card:hover {
+    transform: none;
+}
+
+.as-detail-layout .as-read {
+    display: none;
+}
+
+/* DETAILED INFORMATION PANEL */
+
+.as-detail-panel {
+    background: #F3EBDD;
+    color: #243B55;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.10);
+}
+
+.as-detail-panel h2 {
+    color: #315C43;
+    font-size: 27px;
+    margin: 0 0 25px;
+    padding-bottom: 18px;
+    border-bottom: 2px solid #C9B38C;
+}
+
+.as-detail-panel h3 {
+    color: #315C43;
+    font-size: 20px;
+    margin: 22px 0 12px;
+}
+
+.as-detail-panel p,
+.as-detail-panel li {
+    color: #243B55;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.as-detail-panel ul {
+    padding-left: 22px;
+    margin-bottom: 20px;
+}
+
+.as-detail-panel hr {
+    border: 0;
+    border-top: 1px solid #D6C9B4;
+    margin: 24px 0;
+}
+
+/* GET ASSISTANCE BUTTON */
+
+.as-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #315C43;
+    color: #ffffff;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    margin-top: 25px;
+}
+
+.as-contact:hover {
+    background: #244A38;
+    color: #ffffff;
+}
+
+/* =====================================
+   SERVICE DETAILS REPEAT ANIMATION
+===================================== */
+
+/* SELECTED CARD - TOP TO BOTTOM */
+
+#as-selected-card.as-visible {
+    animation: asSelectedCardDown 2.5s ease both;
+}
+
+@keyframes asSelectedCardDown {
+    from {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* DETAILS PANEL - RIGHT TO LEFT */
+
+.as-detail-panel.as-visible {
+    animation: asDetailFade 2.5s ease both;
+}
+
+@keyframes asDetailFade {
+    from {
+        opacity: 0;
+        transform: translateX(150px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* NO SEARCH RESULTS */
+
+.as-empty {
+    text-align: center;
+    color: #315C43;
+    padding: 25px;
+    font-weight: 600;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .as-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .as-filter {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .as-detail-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+}
+
+/* =====================================
+   MOBILE BANNER RESPONSIVE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .our-services-page .services-page-banner {
+        min-height: 250px;
+        padding: 25px 15px;
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .services-banner-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .services-banner-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .services-page-banner h1 {
+        font-size: 25px;
+    }
+
+    .services-page-breadcrumb {
+        font-size: 11px;
+        padding: 9px 16px;
+    }
+
+    .services-banner-icon,
+    .services-page-banner h1,
+    .services-page-breadcrumb {
+        top: -15px;
+        left: 0;
+    }
+}
+
+/* =====================================
+   MOBILE ADMINISTRATIVE SERVICES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .our-services-page
+    .administrative-services-section {
+
+        padding: 40px 18px;
+
+        background-size: 100% 100% !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .as-heading {
+        margin-bottom: 28px;
+    }
+
+    .as-heading p {
+        font-size: 16px;
+    }
+
+    .as-grid {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 28px;
+    }
+
+    .as-grid .as-card {
+        width: 85%;
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .as-card-base {
+        min-height: 340px;
+        padding: 22px;
+    }
+
+    .as-field {
+        grid-column: 1 / -1;
+    }
+
+    .as-filter {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .as-detail-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    #as-selected-card {
+        width: 85%;
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .as-detail-panel {
+        padding: 22px;
+    }
+
+    .as-detail-panel h2 {
+        font-size: 23px;
+    }
+
+    /* MOBILE CARD REPEAT ANIMATION */
+
+    /* MOBILE CARD REPEAT ANIMATION */
+
+/* LEFT SIDE - CARD 1, 4, 7 */
+
+.as-grid .as-colour-1.as-visible,
+.as-grid .as-colour-4.as-visible,
+.as-grid .as-colour-7.as-visible {
+    animation: asCardLeft 2.5s ease both;
+}
+
+/* RIGHT SIDE - CARD 3, 6, 9 */
+
+.as-grid .as-colour-3.as-visible,
+.as-grid .as-colour-6.as-visible,
+.as-grid .as-colour-9.as-visible {
+    animation: asCardRight 2.5s ease both;
+}
+
+/* TOP SIDE - CARD 2, 8 */
+
+.as-grid .as-colour-2.as-visible,
+.as-grid .as-colour-8.as-visible {
+    animation: asCardTop 2.5s ease both;
+}
+
+/* BOTTOM SIDE - CARD 5 */
+
+.as-grid .as-colour-5.as-visible {
+    animation: asCardBottom 2.5s ease both;
+}
+
+}
+
+/* =====================================
+   REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .our-services-page .services-banner-icon,
+    .our-services-page .services-page-banner h1,
+    .our-services-page .services-page-breadcrumb,
+    .our-services-page .as-heading,
+    .our-services-page .as-card,
+    .our-services-page #as-selected-card,
+    .our-services-page .as-detail-panel {
+
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* SMOOTH SCROLL ANIMATION - NO FLICKERING */
+
+.our-services-page .as-grid .as-card.as-ready,
+.our-services-page #as-selected-card.as-ready,
+.our-services-page .as-detail-panel.as-ready {
+    opacity: 0;
+    transition: none;
+    will-change: opacity, transform;
+    backface-visibility: hidden;
+}
+
+.our-services-page .as-grid .as-card.as-ready.as-visible,
+.our-services-page #as-selected-card.as-ready.as-visible,
+.our-services-page .as-detail-panel.as-ready.as-visible {
+    opacity: 1;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .our-services-page .as-ready {
+        opacity: 1 !important;
+        animation: none !important;
+        transform: none !important;
+    }
+}
+
+/* =====================================
+   HOW WE ASSIST YOU SECTION
+===================================== */
+
+.our-services-page .assist-section {
+
+    position: relative;
+
+    padding: 70px 25px 90px;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.15),
+            rgba(255, 255, 255, 0.15)
+        ),
+        url("images/assist-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+
+}
+
+.assist-container {
+
+    max-width: 1280px;
+    margin: 0 auto;
+
+}
+
+/* SECTION HEADING */
+
+.assist-heading {
+
+    text-align: center;
+    margin-bottom: 50px;
+
+    animation: none;
+
+}
+
+.assist-label {
+
+    display: block;
+
+    color: #886126;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+
+}
+
+.assist-heading h2 {
+
+    font-size: 42px;
+    font-weight: 700;
+
+    color: #315C43;
+
+    margin: 0 0 15px;
+
+}
+
+.assist-heading p {
+
+    max-width: 950px;
+
+    margin: 18px auto 0;
+
+    font-size: 19px;
+    font-weight: 700;
+
+    color: #173D2C;
+
+    background: transparent;
+
+    text-shadow: 0 0 2px rgba(255, 255, 255, 0.4);
+
+    line-height: 1.8;
+
+}
+
+/* GOLDEN HEADING DIVIDER */
+
+.assist-divider {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #B99A58;
+
+}
+
+.assist-divider span {
+
+    width: 75px;
+    height: 2px;
+
+    background: #B99A58;
+
+}
+
+.assist-divider i {
+
+    font-size: 10px;
+
+}
+
+/* FOUR CARDS GRID */
+
+.assist-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+
+    align-items: stretch;
+
+}
+
+/* COMMON CARD DESIGN */
+
+.assist-card {
+
+    position: relative;
+
+    padding: 28px 20px;
+
+    border-radius: 12px;
+
+    border: 1px solid #C5B28D;
+
+    text-align: center;
+
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+
+    transition: box-shadow 0.3s ease;
+
+}
+
+.assist-card:hover {
+
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.23);
+
+}
+
+/* CARD BACKGROUND COLOURS */
+
+.assist-card-1 {
+
+    background: #F0E0C2;
+
+    --assist-accent: #315C43;
+
+}
+
+.assist-card-2 {
+
+    background: #CDE5EF;
+
+    --assist-accent: #3D7185;
+
+}
+
+.assist-card-3 {
+
+    background: #D5E4CA;
+
+    --assist-accent: #52734B;
+
+}
+
+.assist-card-4 {
+
+    background: #E9D4BE;
+
+    --assist-accent: #927348;
+
+}
+
+/* STEP NUMBER */
+
+.assist-step {
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: var(--assist-accent);
+
+    margin-bottom: 18px;
+
+}
+
+/* CIRCLE ICON */
+
+.assist-icon {
+
+    width: 82px;
+    height: 82px;
+
+    border-radius: 50%;
+
+    background: var(--assist-accent);
+
+    color: #FFFFFF;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 3px solid #D5BD83;
+
+    box-sizing: border-box;
+
+    margin-bottom: 22px;
+
+}
+
+.assist-icon i {
+
+    font-size: 32px;
+
+}
+
+/* CARD HEADING */
+
+.assist-card h3 {
+
+    font-size: 20px;
+    font-weight: 700;
+
+    color: #315C43;
+
+    line-height: 1.4;
+
+    min-height: 60px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 0;
+
+}
+
+/* GOLDEN CARD LINE */
+
+.assist-card-line {
+
+    width: 65px;
+    height: 2px;
+
+    background: #B99A58;
+
+    margin: 15px auto 18px;
+
+}
+
+/* CARD EXPLANATION */
+
+.assist-card p {
+
+    color: #344C53;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin: 0;
+
+    overflow-wrap: break-word;
+
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .assist-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 25px;
+
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .our-services-page .assist-section {
+
+        padding: 55px 15px 60px;
+
+        background-size: 100% 100%;
+
+        background-position: center;
+
+    }
+
+    .assist-heading {
+
+        margin-bottom: 35px;
+
+    }
+
+    .assist-label {
+
+        font-size: 11px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .assist-heading h2 {
+
+        font-size: 30px;
+
+    }
+
+    .assist-heading p {
+
+        font-size: 15px;
+
+        line-height: 1.7;
+
+    }
+
+    .assist-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+        justify-items: center;
+
+    }
+
+    .assist-card {
+
+        width: 85%;
+
+        max-width: 310px;
+
+        padding: 28px 22px;
+
+    }
+
+    .assist-card h3 {
+
+        font-size: 20px;
+
+        min-height: auto;
+
+    }
+
+    .assist-icon {
+
+        width: 75px;
+        height: 75px;
+
+    }
+
+    .assist-card p {
+
+        font-size: 15px;
+
+    }
+
+}
+
+/* =====================================
+   HOW WE ASSIST YOU - REPEAT ANIMATION
+===================================== */
+
+/* STEP 01 - LEFT SIDE */
+
+.assist-card-1 {
+    --assist-x: -120px;
+    --assist-y: 0px;
+}
+
+/* STEP 02 - BOTTOM SIDE */
+
+.assist-card-2 {
+    --assist-x: 0px;
+    --assist-y: 120px;
+}
+
+/* STEP 03 - TOP SIDE */
+
+.assist-card-3 {
+    --assist-x: 0px;
+    --assist-y: -120px;
+}
+
+/* STEP 04 - RIGHT SIDE */
+
+.assist-card-4 {
+    --assist-x: 120px;
+    --assist-y: 0px;
+}
+
+/* INITIAL CARD STATE */
+
+.assist-card.assist-ready {
+    opacity: 0;
+}
+
+/* ACTIVE ANIMATION */
+
+.assist-card.assist-ready.assist-visible {
+
+    animation: assistCardReveal 2.5s ease both;
+
+}
+
+/* SMOOTH CARD MOVEMENT */
+
+@keyframes assistCardReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translate(
+            var(--assist-x),
+            var(--assist-y)
+        );
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translate(0, 0);
+
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .assist-card.assist-ready {
+
+        opacity: 1 !important;
+
+        animation: none !important;
+
+        transform: none !important;
+
+    }
+
+}
+
+/* WHY CHOOSE US - CURVED BACKGROUND */
+
+.why-choose-section {
+
+    position: relative;
+
+    isolation: isolate;
+
+    padding: 65px 5% 75px;
+
+    background: linear-gradient(
+        135deg,
+        #F5EFE3 0%,
+        #F2F6F1 50%,
+        #D8EDF5 100%
+    );
+
+    overflow: hidden;
+
+}
+
+/* TOP LEFT CURVE */
+
+.why-choose-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -270px;
+    left: -230px;
+
+    width: 650px;
+    height: 480px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #8DB5A1,
+        #C5DDD4
+    );
+
+    border: 2px solid #B99A58;
+
+    box-shadow:
+        0 18px 0 #D4E5DC,
+        0 20px 0 #C4A66B;
+
+    transform: rotate(-25deg);
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+/* BOTTOM RIGHT CURVE */
+
+.why-choose-section::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -290px;
+    right: -200px;
+
+    width: 850px;
+    height: 480px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #B5DCEB,
+        #92BDA8
+    );
+
+    border: 2px solid #B99A58;
+
+    box-shadow:
+        0 -18px 0 #D5E8ED,
+        0 -20px 0 #C4A66B;
+
+    transform: rotate(-15deg);
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+/* MOBILE BACKGROUND CURVES */
+
+@media (max-width: 600px) {
+
+    .why-choose-section::before {
+
+        width: 350px;
+        height: 250px;
+
+        top: -160px;
+        left: -160px;
+
+    }
+
+    .why-choose-section::after {
+
+        width: 450px;
+        height: 280px;
+
+        bottom: -190px;
+        right: -160px;
+
+    }
+
+}
+
+/* SECTION HEADING */
+
+.why-choose-heading {
+
+    text-align: center;
+    margin-bottom: 45px;
+
+}
+
+.why-choose-heading > span {
+
+    color: #927348;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+}
+
+.why-choose-heading h2 {
+
+    color: #315C43;
+
+    font-size: 38px;
+    font-weight: 700;
+
+    margin: 14px 0;
+
+}
+
+/* GOLD DIVIDER */
+
+.why-choose-divider {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #B99A58;
+
+    margin: 18px auto;
+
+}
+
+.why-choose-divider span {
+
+    width: 65px;
+    height: 1px;
+
+    background: #B99A58;
+
+}
+
+.why-choose-divider i {
+
+    font-size: 9px;
+
+}
+
+.why-choose-heading p {
+
+    max-width: 850px;
+
+    margin: 18px auto 0;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    color: #30383D;
+
+    line-height: 1.8;
+
+}
+
+/* TWO COLUMN LAYOUT */
+
+.why-choose-container {
+
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 50px;
+
+}
+
+/* LEFT SIDE OFFICE IMAGE */
+
+.why-choose-image img {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 28px
+        rgba(0, 0, 0, 0.15);
+
+}
+
+/* RIGHT SIDE FEATURES */
+
+.why-choose-features {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+    min-width: 0;
+
+}
+
+.why-feature {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 10px 0 18px;
+
+    border-bottom: 1px solid
+        rgba(185, 154, 88, 0.35);
+
+}
+
+.why-feature:last-child {
+
+    border-bottom: none;
+
+}
+
+/* FEATURE ICONS */
+
+.why-feature-icon {
+
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #315C43;
+
+    color: #E8CF91;
+
+    border: 1px solid #B99A58;
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+}
+
+/* FEATURE WORDING */
+
+.why-feature-content {
+
+    min-width: 0;
+
+}
+
+.why-feature-content h3 {
+
+    color: #315C43;
+
+    font-size: 19px;
+    font-weight: 700;
+
+    margin: 0 0 6px;
+
+    overflow-wrap: break-word;
+
+}
+
+.why-feature-content p {
+
+    color: #30383D;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    margin: 0;
+
+    overflow-wrap: break-word;
+
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .why-choose-container {
+
+        gap: 30px;
+
+    }
+
+    .why-feature-content h3 {
+
+        font-size: 17px;
+
+    }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .why-choose-section {
+
+        padding: 45px 6% 50px;
+
+    }
+
+    .why-choose-heading {
+
+        margin-bottom: 30px;
+
+    }
+
+    .why-choose-heading > span {
+
+        font-size: 11px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .why-choose-heading h2 {
+
+        font-size: 27px;
+
+    }
+
+    .why-choose-heading p {
+
+        font-size: 15px;
+
+        line-height: 1.7;
+
+    }
+
+    .why-choose-container {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 30px;
+
+    }
+
+    .why-choose-image img {
+
+        width: 100%;
+
+        height: auto;
+
+        border-radius: 10px;
+
+    }
+
+    .why-feature {
+
+        gap: 14px;
+
+        padding: 8px 0 16px;
+
+    }
+
+    .why-feature-icon {
+
+        width: 45px;
+        height: 45px;
+
+        font-size: 19px;
+
+    }
+
+    .why-feature-content h3 {
+
+        font-size: 17px;
+
+    }
+
+    .why-feature-content p {
+
+        font-size: 14px;
+
+    }
+
+}
+
+/* =====================================
+   WHY CHOOSE US - REPEAT ANIMATION
+===================================== */
+
+.why-choose-image.why-visible {
+
+    animation: whyImageLeft 2.5s ease both;
+
+}
+
+.why-choose-features.why-visible {
+
+    animation: whyContentRight 2.5s ease both;
+
+}
+
+@keyframes whyImageLeft {
+
+    from {
+
+        opacity: 0;
+        transform: translateX(-150px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateX(0);
+
+    }
+
+}
+
+@keyframes whyContentRight {
+
+    from {
+
+        opacity: 0;
+        transform: translateX(150px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateX(0);
+
+    }
+
+}
+
+/* MOBILE ANIMATION */
+
+@media (max-width: 600px) {
+
+    .why-choose-image.why-visible {
+
+        animation-duration: 2s;
+
+    }
+
+    .why-choose-features.why-visible {
+
+        animation-duration: 2s;
+
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .why-choose-image,
+    .why-choose-features {
+
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+
+    }
+
+}
+
+/* =====================================
+   CONTACT US FOR ASSISTANCE
+   DOUBLE LAYER CORPORATE WAVE DESIGN
+===================================== */
+
+.assistance-contact-section {
+
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    padding: 125px 6% 135px;
+
+    background: linear-gradient(
+        135deg,
+        #D1B994 0%,
+        #F0E3CC 50%,
+        #CDB590 100%
+    );
+
+    text-align: center;
+
+}
+
+/* =====================================
+   TOP DOUBLE LAYER WAVE
+===================================== */
+
+.assistance-contact-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 110px;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 150' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H1440 V45 C1050 155 700 -65 0 105 Z' fill='%23ADCBD8'/%3E%3Cpath d='M0 0 H1440 V20 C1000 110 650 -75 0 70 Z' fill='%237199AD'/%3E%3Cpath d='M0 78 C650 -67 1000 118 1440 28' fill='none' stroke='%23C39B52' stroke-width='4'/%3E%3Cpath d='M0 114 C700 -56 1050 164 1440 54' fill='none' stroke='%23A17C3F' stroke-width='2'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+
+    background-repeat: no-repeat;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+/* =====================================
+   BOTTOM DOUBLE LAYER WAVE
+===================================== */
+
+.assistance-contact-section::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 115px;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 150' preserveAspectRatio='none'%3E%3Cpath d='M0 90 C480 -40 950 180 1440 25 V150 H0 Z' fill='%23ADCBD8'/%3E%3Cpath d='M0 125 C500 15 970 195 1440 65 V150 H0 Z' fill='%237199AD'/%3E%3Cpath d='M0 82 C480 -48 950 172 1440 17' fill='none' stroke='%23A17C3F' stroke-width='2'/%3E%3Cpath d='M0 117 C500 7 970 187 1440 57' fill='none' stroke='%23C39B52' stroke-width='4'/%3E%3C/svg%3E");
+
+    background-size: 100% 100%;
+
+    background-repeat: no-repeat;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+/* =====================================
+   CONTACT CONTENT
+===================================== */
+
+.assistance-contact-content {
+
+    position: relative;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    z-index: 1;
+
+}
+
+/* SMALL TOP HEADING */
+
+.assistance-contact-label {
+
+    display: block;
+
+    color: #79582E;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+
+}
+
+/* MAIN HEADING */
+
+.assistance-contact-content h2 {
+
+    color: #315C43;
+
+    font-size: 38px;
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    margin: 0;
+
+}
+
+/* GOLDEN DIVIDER */
+
+.assistance-contact-divider {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #A17C3F;
+
+    margin: 20px auto;
+
+}
+
+.assistance-contact-divider span {
+
+    width: 65px;
+    height: 1px;
+
+    background: #A17C3F;
+
+}
+
+.assistance-contact-divider i {
+
+    font-size: 9px;
+
+}
+
+/* DESCRIPTION */
+
+.assistance-contact-content p {
+
+    max-width: 750px;
+
+    margin: 0 auto 30px;
+
+    color: #30383D;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    line-height: 1.8;
+
+}
+
+/* =====================================
+   GET ASSISTANCE BUTTON
+===================================== */
+
+.assistance-contact-button {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 15px 28px;
+
+    background: linear-gradient(
+        135deg,
+        #79582E,
+        #9C7843
+    );
+
+    color: #FFFFFF;
+
+    border: 1px solid #B99A58;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    letter-spacing: 1px;
+
+    box-shadow: 0 5px 15px
+        rgba(90, 65, 30, 0.20);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+
+}
+
+.assistance-contact-button:hover {
+
+    background: #674723;
+
+    color: #FFFFFF;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px
+        rgba(90, 65, 30, 0.30);
+
+}
+
+.assistance-contact-button:focus-visible {
+
+    outline: 3px solid #315C43;
+
+    outline-offset: 4px;
+
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .assistance-contact-section {
+
+        padding: 110px 6% 120px;
+
+    }
+
+    .assistance-contact-content h2 {
+
+        font-size: 32px;
+
+    }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .assistance-contact-section {
+
+        padding: 95px 7% 105px;
+
+    }
+
+    .assistance-contact-section::before {
+
+        height: 75px;
+
+    }
+
+    .assistance-contact-section::after {
+
+        height: 80px;
+
+    }
+
+    .assistance-contact-label {
+
+        font-size: 11px;
+
+        letter-spacing: 1.5px;
+
+        margin-bottom: 12px;
+
+    }
+
+    .assistance-contact-content h2 {
+
+        font-size: 27px;
+
+        line-height: 1.4;
+
+    }
+
+    .assistance-contact-divider {
+
+        margin: 18px auto;
+
+    }
+
+    .assistance-contact-divider span {
+
+        width: 45px;
+
+    }
+
+    .assistance-contact-content p {
+
+        font-size: 15px;
+
+        font-weight: 600;
+
+        line-height: 1.8;
+
+        margin-bottom: 25px;
+
+        overflow-wrap: break-word;
+
+    }
+
+    .assistance-contact-button {
+
+        font-size: 12px;
+
+        padding: 14px 20px;
+
+        gap: 10px;
+
+        letter-spacing: 0.5px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body class="our-services-page">
+
+    <!-- COMMON TOP BAR AND HEADER -->
+
+    <div id="sf-shared-header"></div>
+
+    <!-- OUR SERVICES MAIN CONTENT -->
+
+    <main class="services-page-main">
+
+        <!-- OUR SERVICES BANNER -->
+
+        <section class="services-page-banner">
+
+            <div class="services-banner-icon">
+
+                <svg viewBox="0 0 100 90"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="3"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M25 8H60L77 25V82H25Z"/>
+                    <path d="M60 8V25H77"/>
+                    <path d="M36 36H65"/>
+                    <path d="M36 46H65"/>
+                    <path d="M36 56H57"/>
+
+                    <circle cx="72"
+                            cy="70"
+                            r="15"
+                            fill="#315C43"/>
+
+                    <path d="M65 70L70 75L79 65"/>
+
+                </svg>
+
+            </div>
+
+            <h1 data-en="Our Services"
+                data-pt="Os Nossos Serviços">
+
+                Our Services
+
+            </h1>
+
+            <div class="services-page-breadcrumb">
+
+                <a href="index.html"
+                   data-en="HOME"
+                   data-pt="INÍCIO">
+
+                    HOME
+
+                </a>
+
+                <span class="services-breadcrumb-hyphen"></span>
+
+                <span data-en="OUR SERVICES"
+                      data-pt="OS NOSSOS SERVIÇOS">
+
+                    OUR SERVICES
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- END OUR SERVICES BANNER -->
+
+        <!-- =====================================
+             ADMINISTRATIVE SERVICES SECTION
+        ====================================== -->
+
+        <section class="administrative-services-section"
+                 id="services">
+
+            <div class="as-container">
+
+                <!-- SECTION HEADING -->
+
+                <div class="as-heading">
+
+                    <div class="as-label"
+                         data-en="WHAT WE DO"
+                         data-pt="O QUE FAZEMOS">
+
+                        WHAT WE DO
+
+                    </div>
+
+                    <h2 data-en="Administrative Services"
+                        data-pt="Serviços Administrativos">
+
+                        Administrative Services
+
+                    </h2>
+
+                    <p data-en="Reliable administrative assistance for individuals, families and businesses in Portugal."
+                       data-pt="Apoio administrativo de confiança para indivíduos, famílias e empresas em Portugal.">
+
+                        Reliable administrative assistance
+                        for individuals, families and
+                        businesses in Portugal.
+
+                    </p>
+
+                </div>
+
+                <!-- SEARCH AND CATEGORY FILTER -->
+
+                <form class="as-filter"
+                      id="as-filter">
+
+                    <div class="as-field">
+
+                        <label for="as-search"
+                               data-en="SEARCH SERVICES"
+                               data-pt="PESQUISAR SERVIÇOS">
+
+                            SEARCH SERVICES
+
+                        </label>
+
+                        <input type="search"
+                               id="as-search"
+                               placeholder="Search services...">
+
+                    </div>
+
+                    <div class="as-field">
+
+                        <label for="as-category"
+                               data-en="CATEGORY"
+                               data-pt="CATEGORIA">
+
+                            CATEGORY
+
+                        </label>
+
+                        <select id="as-category">
+
+                            <option value="all"
+                                    data-en="All Categories"
+                                    data-pt="Todas as Categorias">
+
+                                All Categories
+
+                            </option>
+
+                            <option value="residency"
+                                    data-en="Residency Services"
+                                    data-pt="Serviços de Residência">
+
+                                Residency Services
+
+                            </option>
+
+                            <option value="receipt"
+                                    data-en="Green Receipt Services"
+                                    data-pt="Serviços de Recibos Verdes">
+
+                                Green Receipt Services
+
+                            </option>
+
+                            <option value="employment"
+                                    data-en="Employment Documentation"
+                                    data-pt="Documentação Laboral">
+
+                                Employment Documentation
+
+                            </option>
+
+                            <option value="financas"
+                                    data-en="Finanças"
+                                    data-pt="Finanças">
+
+                                Finanças
+
+                            </option>
+
+                            <option value="social"
+                                    data-en="Social Security"
+                                    data-pt="Segurança Social">
+
+                                Social Security
+
+                            </option>
+
+                            <option value="health"
+                                    data-en="Health &amp; Passport Services"
+                                    data-pt="Serviços de Saúde e Passaporte">
+
+                                Health &amp; Passport Services
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- SEARCH BUTTON -->
+
+                    <button type="submit">
+
+                        <i class="fa-solid fa-search"
+                           aria-hidden="true"></i>
+
+                        <span data-en="Search"
+                              data-pt="Pesquisar">
+
+                            Search
+
+                        </span>
+
+                    </button>
+
+                    <!-- CLEAR BUTTON -->
+
+                    <button type="reset"
+                            data-en="Clear"
+                            data-pt="Limpar">
+
+                        Clear
+
+                    </button>
+
+                </form>
+
+                <!-- SERVICE RESULT COUNT -->
+
+                <div class="as-count"
+                     id="as-count"
+                     aria-live="polite">
+
+                    9 Services Found
+
+                </div>
+
+                <!-- INDIVIDUAL SERVICE DETAILS -->
+
+                <div class="as-detail-view"
+                     id="as-detail-view"
+                     hidden>
+
+                    <button type="button"
+                            class="as-back"
+                            id="as-back">
+
+                        <i class="fa-solid fa-arrow-left"
+                           aria-hidden="true"></i>
+
+                        <span data-en="Back to All Services"
+                              data-pt="Voltar a Todos os Serviços">
+
+                            Back to All Services
+
+                        </span>
+
+                    </button>
+
+                    <div class="as-detail-layout">
+
+                        <div id="as-selected-card"></div>
+
+                        <div class="as-detail-panel"
+                             id="as-detail-panel">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- NINE SERVICES GRID -->
+
+                <div class="as-grid"
+                     id="as-grid">
+
+                </div>
+
+                <!-- NO RESULTS MESSAGE -->
+
+                <p class="as-empty"
+                   id="as-empty"
+                   hidden
+                   data-en="No matching services found."
+                   data-pt="Nenhum serviço encontrado.">
+
+                    No matching services found.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- END ADMINISTRATIVE SERVICES -->
+
+       <!-- HOW WE ASSIST YOU -->
+
+       <section class="assist-section" id="how-we-assist">
+
+    <div class="assist-container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="assist-heading">
+
+            <span class="assist-label"
+                  data-en="OUR WORKING PROCESS"
+                  data-pt="O NOSSO PROCESSO DE TRABALHO">
+                OUR WORKING PROCESS
+            </span>
+
+            <h2 data-en="How We Assist You"
+                data-pt="Como Ajudamos">
+                How We Assist You
+            </h2>
+
+            <div class="assist-divider">
+                <span></span>
+                <i class="fa-solid fa-diamond"></i>
+                <span></span>
+            </div>
+
+            <p data-en="A clear, organised and professional approach to supporting your administrative needs."
+               data-pt="Uma abordagem clara, organizada e profissional para apoiar as suas necessidades administrativas.">
+                A clear, organised and professional
+                approach to supporting your
+                administrative needs.
+            </p>
+
+        </div>
+
+        <!-- FOUR PROCESS CARDS -->
+
+        <div class="assist-grid">
+
+            <!-- STEP 01 -->
+
+            <article class="assist-card assist-card-1">
+
+                <span class="assist-step"
+                      data-en="STEP 01"
+                      data-pt="ETAPA 01">
+                    STEP 01
+                </span>
+
+                <div class="assist-icon">
+                    <i class="fa-solid fa-comments"></i>
+                </div>
+
+                <h3 data-en="Initial Consultation"
+                    data-pt="Consulta Inicial">
+                    Initial Consultation
+                </h3>
+
+                <div class="assist-card-line"></div>
+
+                <p data-en="We listen to your requirements and understand the administrative assistance you need."
+                   data-pt="Ouvimos as suas necessidades e procuramos compreender o apoio administrativo de que necessita.">
+                    We listen to your requirements
+                    and understand the administrative
+                    assistance you need.
+                </p>
+
+            </article>
+
+            <!-- STEP 02 -->
+
+            <article class="assist-card assist-card-2">
+
+                <span class="assist-step"
+                      data-en="STEP 02"
+                      data-pt="ETAPA 02">
+                    STEP 02
+                </span>
+
+                <div class="assist-icon">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                </div>
+
+                <h3 data-en="Requirements &amp; Guidance"
+                    data-pt="Requisitos e Orientação">
+                    Requirements &amp; Guidance
+                </h3>
+
+                <div class="assist-card-line"></div>
+
+                <p data-en="We explain the necessary documents, relevant procedures and the next steps."
+                   data-pt="Explicamos os documentos necessários, os procedimentos relevantes e os próximos passos.">
+                    We explain the necessary documents,
+                    relevant procedures and the
+                    next steps.
+                </p>
+
+            </article>
+
+            <!-- STEP 03 -->
+
+            <article class="assist-card assist-card-3">
+
+                <span class="assist-step"
+                      data-en="STEP 03"
+                      data-pt="ETAPA 03">
+                    STEP 03
+                </span>
+
+                <div class="assist-icon">
+                    <i class="fa-solid fa-folder-open"></i>
+                </div>
+
+                <h3 data-en="Document Preparation"
+                    data-pt="Preparação de Documentos">
+                    Document Preparation
+                </h3>
+
+                <div class="assist-card-line"></div>
+
+                <p data-en="We assist with organising documents, completing forms and preparing administrative requests."
+                   data-pt="Apoiamos na organização de documentos, no preenchimento de formulários e na preparação de pedidos administrativos.">
+                    We assist with organising documents,
+                    completing forms and preparing
+                    administrative requests.
+                </p>
+
+            </article>
+
+            <!-- STEP 04 -->
+
+            <article class="assist-card assist-card-4">
+
+                <span class="assist-step"
+                      data-en="STEP 04"
+                      data-pt="ETAPA 04">
+                    STEP 04
+                </span>
+
+                <div class="assist-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <h3 data-en="Support &amp; Follow-Up"
+                    data-pt="Apoio e Acompanhamento">
+                    Support &amp; Follow-Up
+                </h3>
+
+                <div class="assist-card-line"></div>
+
+                <p data-en="We provide continued administrative support and guidance throughout the relevant process."
+                   data-pt="Prestamos apoio administrativo contínuo e orientação ao longo do respetivo processo.">
+                    We provide continued administrative
+                    support and guidance throughout
+                    the relevant process.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- =====================================
+                WHY CHOOSE OUR SERVICES
+         ===================================== -->
+
+<section class="why-choose-section">
+
+    <div class="why-choose-heading">
+
+        <span
+            data-en="WHY CHOOSE US"
+            data-pt="PORQUÊ ESCOLHER-NOS">
+            WHY CHOOSE US
+        </span>
+
+        <h2
+            data-en="Why Choose Our Services"
+            data-pt="Porquê Escolher os Nossos Serviços">
+            Why Choose Our Services
+        </h2>
+
+        <div class="why-choose-divider">
+            <span></span>
+            <i class="fas fa-diamond"></i>
+            <span></span>
+        </div>
+
+        <p
+            data-en="Committed to providing reliable, professional and personalised administrative support."
+            data-pt="Comprometidos em prestar um apoio administrativo fiável, profissional e personalizado.">
+            Committed to providing reliable, professional
+            and personalised administrative support.
+        </p>
+
+    </div>
+
+    <div class="why-choose-container">
+
+        <!-- LEFT SIDE OFFICE IMAGE -->
+
+        <div class="why-choose-image">
+
+            <img
+                src="images/why-choose-office.png"
+                alt="Silêncio Fértil - Administrative Assistance"
+                loading="lazy">
+
+        </div>
+
+        <!-- RIGHT SIDE FEATURES -->
+
+        <div class="why-choose-features">
+
+            <!-- FEATURE 01 -->
+
+            <div class="why-feature">
+
+                <div class="why-feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+
+                <div class="why-feature-content">
+
+                    <h3
+                        data-en="Trust &amp; Reliability"
+                        data-pt="Confiança e Fiabilidade">
+                        Trust &amp; Reliability
+                    </h3>
+
+                    <p
+                        data-en="Responsible and dependable administrative assistance."
+                        data-pt="Apoio administrativo responsável e de confiança.">
+                        Responsible and dependable
+                        administrative assistance.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FEATURE 02 -->
+
+            <div class="why-feature">
+
+                <div class="why-feature-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+
+                <div class="why-feature-content">
+
+                    <h3
+                        data-en="Professional Approach"
+                        data-pt="Abordagem Profissional">
+                        Professional Approach
+                    </h3>
+
+                    <p
+                        data-en="Organised support with attention to detail."
+                        data-pt="Apoio organizado com atenção aos detalhes.">
+                        Organised support with attention
+                        to detail.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FEATURE 03 -->
+
+            <div class="why-feature">
+
+                <div class="why-feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <div class="why-feature-content">
+
+                    <h3
+                        data-en="Personalised Assistance"
+                        data-pt="Apoio Personalizado">
+                        Personalised Assistance
+                    </h3>
+
+                    <p
+                        data-en="Support tailored to your individual needs."
+                        data-pt="Apoio adaptado às suas necessidades individuais.">
+                        Support tailored to your
+                        individual needs.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FEATURE 04 -->
+
+            <div class="why-feature">
+
+                <div class="why-feature-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+
+                <div class="why-feature-content">
+
+                    <h3
+                        data-en="Privacy &amp; Confidentiality"
+                        data-pt="Privacidade e Confidencialidade">
+                        Privacy &amp; Confidentiality
+                    </h3>
+
+                    <p
+                        data-en="Careful handling of your personal information."
+                        data-pt="Tratamento cuidadoso das suas informações pessoais.">
+                        Careful handling of your
+                        personal information.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FEATURE 05 -->
+
+            <div class="why-feature">
+
+                <div class="why-feature-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+
+                <div class="why-feature-content">
+
+                    <h3
+                        data-en="Clear Communication"
+                        data-pt="Comunicação Clara">
+                        Clear Communication
+                    </h3>
+
+                    <p
+                        data-en="Clear guidance throughout the administrative process."
+                        data-pt="Orientação clara ao longo do processo administrativo.">
+                        Clear guidance throughout
+                        the administrative process.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FEATURE 06 -->
+
+            <div class="why-feature">
+
+                <div class="why-feature-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+
+                <div class="why-feature-content">
+
+                    <h3
+                        data-en="Time-Saving Support"
+                        data-pt="Apoio que Poupa Tempo">
+                        Time-Saving Support
+                    </h3>
+
+                    <p
+                        data-en="Helping simplify administrative procedures."
+                        data-pt="Ajudamos a simplificar os procedimentos administrativos.">
+                        Helping simplify
+                        administrative procedures.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- =====================================
+               CONTACT US FOR ASSISTANCE
+          ===================================== -->
+
+<section class="assistance-contact-section">
+
+    <div class="assistance-contact-content">
+
+        <span class="assistance-contact-label"
+            data-en="WE ARE HERE TO HELP"
+            data-pt="ESTAMOS AQUI PARA AJUDAR">
+
+            WE ARE HERE TO HELP
+
+        </span>
+
+        <h2
+            data-en="Contact Us for Assistance"
+            data-pt="Contacte-nos para Obter Apoio">
+
+            Contact Us for Assistance
+
+        </h2>
+
+        <div class="assistance-contact-divider">
+
+            <span></span>
+
+            <i class="fas fa-diamond"></i>
+
+            <span></span>
+
+        </div>
+
+        <p
+            data-en="Need help with administrative procedures? Our team is here to provide professional guidance and personalised support."
+            data-pt="Precisa de ajuda com procedimentos administrativos? A nossa equipa está aqui para oferecer orientação profissional e apoio personalizado.">
+
+            Need help with administrative procedures?
+            Our team is here to provide professional
+            guidance and personalised support.
+
+        </p>
+
+       <a href="contact-us.html#connect-with-us"
+            class="assistance-contact-button">
+
+            <i class="fas fa-phone-alt"></i>
+
+            <span
+                data-en="GET ASSISTANCE"
+                data-pt="OBTER APOIO">
+
+                GET ASSISTANCE
+
+            </span>
+
+            <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- COMMON FOOTER AND COPYRIGHT -->
+
+    <div id="sf-shared-footer"></div>
+
+<!-- =====================================
+     ADMINISTRATIVE SERVICES SCRIPT
+===================================== -->
+
+<script>
+
+(() => {
+
+const services = [
+
+/* SERVICE 01 */
+
+{
+    id: "residence-renewal",
+    category: "residency",
+    icon: "fa-id-card",
+
+    en: {
+        title: "Residence Permit Renewal",
+
+        intro: "Support with renewal procedures and documents.",
+
+        points: [
+            "Document review",
+            "Renewal application assistance"
+        ],
+
+        details: "We help organise supporting documents and prepare renewal requests and appointments where applicable. Requirements and decisions depend on the competent authorities."
+    },
+
+    pt: {
+        title: "Renovação da Autorização de Residência",
+
+        intro: "Apoio nos procedimentos de renovação e documentação.",
+
+        points: [
+            "Revisão de documentos",
+            "Apoio no pedido de renovação"
+        ],
+
+        details: "Apoiamos na organização de documentos e preparação de pedidos de renovação e agendamentos, quando aplicável. Os requisitos e decisões dependem das autoridades competentes."
+    }
+},
+
+/* SERVICE 02 */
+
+{
+    id: "long-term-residence",
+    category: "residency",
+    icon: "fa-address-card",
+
+    en: {
+        title: "Long-Term Residence Permit",
+
+        intro: "Administrative support for long-term residence applications.",
+
+        points: [
+            "Application guidance",
+            "Document organisation"
+        ],
+
+        details: "We help you understand the administrative requirements and prepare supporting documents. Eligibility and approval are determined by the competent authorities."
+    },
+
+    pt: {
+        title: "Autorização de Residência de Longa Duração",
+
+        intro: "Apoio administrativo nos pedidos de residência de longa duração.",
+
+        points: [
+            "Orientação sobre o pedido",
+            "Organização de documentos"
+        ],
+
+        details: "Ajudamos a compreender os requisitos administrativos e a preparar documentos. A elegibilidade e aprovação são determinadas pelas autoridades competentes."
+    }
+},
+
+/* SERVICE 03 */
+
+{
+    id: "green-receipt",
+    category: "receipt",
+    icon: "fa-receipt",
+
+    en: {
+        title: "Green Receipt Services",
+
+        intro: "Support for independent workers and professionals.",
+
+        points: [
+            "Receipt issuing guidance",
+            "Record organisation"
+        ],
+
+        details: "We assist with using online services for Recibos Verdes and organising records. Specialist tax advice should be obtained from a qualified professional."
+    },
+
+    pt: {
+        title: "Serviços de Recibos Verdes",
+
+        intro: "Apoio a trabalhadores independentes e profissionais.",
+
+        points: [
+            "Orientação na emissão de recibos",
+            "Organização de registos"
+        ],
+
+        details: "Apoiamos na utilização dos serviços online de recibos verdes e na organização de registos. O aconselhamento fiscal especializado deve ser prestado por um profissional qualificado."
+    }
+},
+
+/* SERVICE 04 */
+
+{
+    id: "family-employment",
+    category: "employment",
+    icon: "fa-briefcase",
+
+    en: {
+        title: "Family Employment Contracts",
+
+        intro: "Documentation support for lawful employment relationships.",
+
+        points: [
+            "Employment records",
+            "Administrative support"
+        ],
+
+        details: "We help organise information for genuine employment relationships involving family members. All arrangements must comply with Portuguese law; specialist legal advice may be needed."
+    },
+
+    pt: {
+        title: "Contratos de Trabalho para Familiares",
+
+        intro: "Apoio documental para relações laborais legais.",
+
+        points: [
+            "Registos laborais",
+            "Apoio administrativo"
+        ],
+
+        details: "Apoiamos na organização de informações relativas a relações laborais reais entre familiares. Devem cumprir a legislação portuguesa; poderá ser necessário aconselhamento jurídico especializado."
+    }
+},
+
+/* SERVICE 05 */
+
+{
+    id: "salary-slip",
+    category: "employment",
+    icon: "fa-file-invoice-dollar",
+
+    en: {
+        title: "Salary Slip Assistance",
+
+        intro: "Support with salary slips and employment records.",
+
+        points: [
+            "Document organisation",
+            "Salary slip guidance"
+        ],
+
+        details: "We help organise and understand salary documentation reflecting actual employment and remuneration. Payroll calculations should be handled by qualified professionals."
+    },
+
+    pt: {
+        title: "Apoio com Recibos de Vencimento",
+
+        intro: "Apoio com recibos de vencimento e registos laborais.",
+
+        points: [
+            "Organização de documentos",
+            "Orientação sobre recibos"
+        ],
+
+        details: "Apoiamos na organização e compreensão de documentos que reflitam trabalho e remuneração reais. Os cálculos salariais devem ser tratados por profissionais qualificados."
+    }
+},
+
+/* SERVICE 06 */
+
+{
+    id: "financas",
+    category: "financas",
+    icon: "fa-landmark",
+
+    en: {
+        title: "Finanças Services",
+
+        intro: "Administrative support with Finanças procedures.",
+
+        points: [
+            "Official notices",
+            "Payment instalment assistance"
+        ],
+
+        details: "We assist with online procedures, document organisation and requests for available payment arrangements. Specialist tax advice is outside the scope of administrative support."
+    },
+
+    pt: {
+        title: "Serviços de Finanças",
+
+        intro: "Apoio administrativo nos procedimentos das Finanças.",
+
+        points: [
+            "Notificações oficiais",
+            "Apoio com pagamentos em prestações"
+        ],
+
+        details: "Apoiamos nos procedimentos online, organização de documentos e pedidos de planos de pagamento disponíveis. O aconselhamento fiscal especializado não faz parte do apoio administrativo."
+    }
+},
+
+/* SERVICE 07 */
+
+{
+    id: "social-security",
+    category: "social",
+    icon: "fa-shield-halved",
+
+    en: {
+        title: "Social Security Services",
+
+        intro: "Support with Social Security documentation and procedures.",
+
+        points: [
+            "Online procedures",
+            "Contribution and payment assistance"
+        ],
+
+        details: "We assist with organising records, understanding notifications and preparing administrative requests concerning contributions and available payment arrangements."
+    },
+
+    pt: {
+        title: "Serviços de Segurança Social",
+
+        intro: "Apoio com documentação e procedimentos da Segurança Social.",
+
+        points: [
+            "Procedimentos online",
+            "Apoio com contribuições e pagamentos"
+        ],
+
+        details: "Apoiamos na organização de registos, compreensão de notificações e preparação de pedidos administrativos relativos a contribuições e planos de pagamento disponíveis."
+    }
+},
+
+/* SERVICE 08 */
+
+{
+    id: "health-card",
+    category: "health",
+    icon: "fa-notes-medical",
+
+    en: {
+        title: "Health Card / SNS Number",
+
+        intro: "Support with healthcare registration and SNS numbers.",
+
+        points: [
+            "Registration guidance",
+            "Document preparation"
+        ],
+
+        details: "We help organise documents and understand the procedures for obtaining an SNS user number, subject to applicable requirements."
+    },
+
+    pt: {
+        title: "Cartão de Saúde / Número de Utente",
+
+        intro: "Apoio na inscrição nos serviços de saúde e número de utente.",
+
+        points: [
+            "Orientação na inscrição",
+            "Preparação de documentos"
+        ],
+
+        details: "Ajudamos a organizar documentos e compreender os procedimentos para obter um número de utente, de acordo com os requisitos aplicáveis."
+    }
+},
+
+/* SERVICE 09 */
+
+{
+    id: "passport-assistance",
+    category: "health",
+    icon: "fa-passport",
+
+    en: {
+        title: "Passport Application Assistance",
+
+        intro: "Support with passport forms and documentation.",
+
+        points: [
+            "Application form assistance",
+            "Document preparation"
+        ],
+
+        details: "We help prepare administrative forms and supporting documents. Requirements and decisions depend on the relevant issuing authority or consular service."
+    },
+
+    pt: {
+        title: "Apoio no Pedido de Passaporte",
+
+        intro: "Apoio com formulários e documentação de passaporte.",
+
+        points: [
+            "Apoio no preenchimento de formulários",
+            "Preparação de documentos"
+        ],
+
+        details: "Apoiamos na preparação de formulários e documentos. Os requisitos e decisões dependem da autoridade emissora ou do serviço consular competente."
+    }
+}
+
+];
+
+/* =====================================
+   GET PAGE ELEMENTS
+===================================== */
+
+const grid =
+    document.getElementById("as-grid");
+
+const form =
+    document.getElementById("as-filter");
+
+const search =
+    document.getElementById("as-search");
+
+const category =
+    document.getElementById("as-category");
+
+const count =
+    document.getElementById("as-count");
+
+const empty =
+    document.getElementById("as-empty");
+
+const detailView =
+    document.getElementById("as-detail-view");
+
+const selectedCard =
+    document.getElementById("as-selected-card");
+
+const detailPanel =
+    document.getElementById("as-detail-panel");
+
+const backButton =
+    document.getElementById("as-back");
+
+if (!grid || !form) return;
+
+let activeCard = null;
+
+/* =====================================
+   CURRENT WEBSITE LANGUAGE
+===================================== */
+
+function lang() {
+
+    return document.documentElement.lang === "pt"
+        ? "pt"
+        : "en";
+}
+
+/* =====================================
+   CREATE NINE SERVICE CARDS
+===================================== */
+
+services.forEach((service, index) => {
+
+    const card = document.createElement("article");
+
+    card.className =
+        "as-card as-colour-" + (index + 1);
+
+    card.id = service.id;
+
+    card.dataset.category = service.category;
+
+    card.innerHTML = `
+
+        <div class="as-card-base">
+
+            <div class="as-icon">
+
+                <i class="fa-solid ${service.icon}"
+                   aria-hidden="true"></i>
+
+            </div>
+
+            <h3 data-en="${service.en.title}"
+                data-pt="${service.pt.title}">
+
+                ${service.en.title}
+
+            </h3>
+
+            <p data-en="${service.en.intro}"
+               data-pt="${service.pt.intro}">
+
+                ${service.en.intro}
+
+            </p>
+
+            <ul>
+
+                ${service.en.points.map((point, i) => `
+
+                    <li data-en="${point}"
+                        data-pt="${service.pt.points[i]}">
+
+                        ${point}
+
+                    </li>
+
+                `).join("")}
+
+            </ul>
+
+            <button type="button"
+                    class="as-read"
+                    aria-controls="as-detail-view">
+
+                <span data-en="Read More"
+                      data-pt="Ler Mais">
+
+                    Read More
+
+                </span>
+
+                <i class="fa-solid fa-arrow-right"
+                   aria-hidden="true"></i>
+
+            </button>
+
+        </div>
+
+    `;
+
+    grid.appendChild(card);
+
+});
+
+const cards = Array.from(
+    grid.querySelectorAll(".as-card")
+);
+
+/* =====================================
+   REPEAT SCROLL ANIMATION SYSTEM
+===================================== */
+
+let repeatObserver = null;
+
+if ("IntersectionObserver" in window) {
+
+    repeatObserver = new IntersectionObserver(
+
+        function(entries) {
+
+            entries.forEach(function(entry) {
+
+                const element = entry.target;
+
+                if (entry.isIntersecting) {
+
+                    if (!element.classList.contains("as-visible")) {
+
+                        element.classList.add("as-visible");
+
+                    }
+
+                } else {
+
+                    element.classList.remove("as-visible");
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: 0,
+            rootMargin: "160px 0px 160px 0px"
+        }
+
+    );
+
+    const animationElements = [
+
+        document.querySelector(".services-page-banner"),
+
+        ...cards,
+
+        selectedCard,
+
+        detailPanel
+
+    ];
+
+    animationElements.forEach(function(element) {
+
+        if (element) {
+
+            if (!element.classList.contains("services-page-banner")) {
+
+                element.classList.add("as-ready");
+
+            }
+
+            repeatObserver.observe(element);
+
+        }
+
+    });
+
+}
+
+/* =====================================
+   OPEN SELECTED SERVICE
+===================================== */
+
+function openService(card) {
+
+    const service = services.find(
+        item => item.id === card.id
+    );
+
+    if (!service) return;
+
+    activeCard = card;
+
+    /* HIDE ALL SERVICES AND SEARCH */
+
+    grid.hidden = true;
+    form.hidden = true;
+    count.hidden = true;
+    empty.hidden = true;
+
+    /* RESET DETAILS ANIMATION */
+
+    selectedCard.classList.remove("as-visible");
+    detailPanel.classList.remove("as-visible");
+
+    if (repeatObserver) {
+
+        repeatObserver.unobserve(selectedCard);
+        repeatObserver.unobserve(detailPanel);
+
+    }
+
+    /* COPY ORIGINAL SELECTED CARD */
+
+    const cardCopy = card.cloneNode(true);
+
+    cardCopy.removeAttribute("id");
+
+    cardCopy.classList.remove("as-visible");
+
+    cardCopy.hidden = false;
+
+    cardCopy.querySelector(".as-read")?.remove();
+
+    selectedCard.replaceChildren(cardCopy);
+
+    /* FULL SERVICE DETAILS */
+
+    detailPanel.innerHTML = `
+
+        <h2 data-en="${service.en.title}"
+            data-pt="${service.pt.title}">
+
+            ${service.en.title}
+
+        </h2>
+
+        <h3 data-en="About This Service"
+            data-pt="Sobre Este Serviço">
+
+            About This Service
+
+        </h3>
+
+        <p data-en="${service.en.details}"
+           data-pt="${service.pt.details}">
+
+            ${service.en.details}
+
+        </p>
+
+        <hr>
+
+        <h3 data-en="How We Assist You"
+            data-pt="Como Ajudamos">
+
+            How We Assist You
+
+        </h3>
+
+        <ul>
+
+            ${service.en.points.map((point, index) => `
+
+                <li data-en="${point}"
+                    data-pt="${service.pt.points[index]}">
+
+                    ${point}
+
+                </li>
+
+            `).join("")}
+
+        </ul>
+
+        <hr>
+
+        <a class="as-contact"
+          href="contact-us.html#connect-with-us">
+
+            <span data-en="Get Assistance"
+                  data-pt="Obter Apoio">
+
+                Get Assistance
+
+            </span>
+
+            <i class="fa-solid fa-arrow-right"
+               aria-hidden="true"></i>
+
+        </a>
+
+    `;
+
+    /* APPLY CURRENT LANGUAGE */
+
+    detailView.querySelectorAll(
+        "[data-en][data-pt]"
+    ).forEach(element => {
+
+        element.textContent =
+            element.dataset[lang()];
+
+    });
+
+    /* SHOW SERVICE DETAILS */
+
+    detailView.hidden = false;
+
+    if (repeatObserver) {
+
+        repeatObserver.observe(selectedCard);
+        repeatObserver.observe(detailPanel);
+
+    }
+
+    requestAnimationFrame(() => {
+
+        detailView.scrollIntoView({
+
+            behavior: "smooth",
+            block: "start"
+
+        });
+
+    });
+
+}
+
+/* =====================================
+   BACK TO ALL SERVICES
+===================================== */
+
+function closeService() {
+
+    history.replaceState(
+        null,
+        "",
+        window.location.pathname +
+        window.location.search
+    );
+
+    const previousCard = activeCard;
+
+    activeCard = null;
+
+    detailView.hidden = true;
+
+    selectedCard.innerHTML = "";
+    detailPanel.innerHTML = "";
+
+    selectedCard.classList.remove("as-visible");
+    detailPanel.classList.remove("as-visible");
+
+    grid.hidden = false;
+    form.hidden = false;
+    count.hidden = false;
+
+    filter();
+
+    /* RESTART SERVICE CARD OBSERVERS */
+
+    if (repeatObserver) {
+
+        cards.forEach(card => {
+
+            repeatObserver.unobserve(card);
+
+            card.classList.remove("as-visible");
+
+            repeatObserver.observe(card);
+
+        });
+
+    }
+
+    if (previousCard) {
+
+        requestAnimationFrame(() => {
+
+            previousCard.scrollIntoView({
+
+                behavior: "smooth",
+                block: "center"
+
+            });
+
+            previousCard.querySelector(".as-read")
+                ?.focus({ preventScroll: true });
+
+        });
+
+    }
+
+}
+
+/* READ MORE BUTTON CLICK */
+
+cards.forEach(card => {
+
+    const button =
+        card.querySelector(".as-read");
+
+    button.addEventListener("click", () => {
+
+        openService(card);
+
+    });
+
+});
+
+/* BACK BUTTON CLICK */
+
+backButton.addEventListener(
+    "click",
+    closeService
+);
+
+/* =====================================
+   SEARCH TEXT NORMALISATION
+===================================== */
+
+function norm(text) {
+
+    return text.toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
+
+}
+
+/* =====================================
+   SEARCH AND CATEGORY FILTER
+===================================== */
+
+function filter() {
+
+    let visible = 0;
+
+    const words =
+        norm(search.value).split(/\s+/);
+
+    cards.forEach(card => {
+
+        const service = services.find(
+            item => item.id === card.id
+        );
+
+        const text = norm(
+
+            Array.from(
+
+                card.querySelectorAll(
+                    "[data-en][data-pt]"
+                )
+
+            ).map(element =>
+
+                element.dataset.en + " " +
+                element.dataset.pt
+
+            ).join(" ") +
+
+            " " + service.en.details +
+            " " + service.pt.details
+
+        );
+
+        const matchesSearch =
+            words.every(word =>
+                text.includes(word)
+            );
+
+        const matchesCategory =
+            category.value === "all" ||
+            category.value === card.dataset.category;
+
+        const show =
+            matchesSearch && matchesCategory;
+
+        card.hidden = !show;
+
+        if (show) {
+
+            visible++;
+
+        } else {
+
+            card.classList.remove("as-visible");
+
+        }
+
+    });
+
+    if (lang() === "pt") {
+
+        count.textContent =
+            visible + (
+
+                visible === 1
+                ? " serviço encontrado"
+                : " serviços encontrados"
+
+            );
+
+    } else {
+
+        count.textContent =
+            visible + (
+
+                visible === 1
+                ? " Service Found"
+                : " Services Found"
+
+            );
+
+    }
+
+    empty.hidden =
+        visible !== 0 || !detailView.hidden;
+
+}
+
+/* SEARCH BUTTON */
+
+form.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    filter();
+
+});
+
+/* CATEGORY FILTER */
+
+category.addEventListener(
+    "change",
+    filter
+);
+
+/* CLEAR BUTTON */
+
+form.addEventListener("reset", event => {
+
+    event.preventDefault();
+
+    search.value = "";
+
+    category.value = "all";
+
+    filter();
+
+});
+
+/* =====================================
+   ENGLISH / PORTUGUESE TRANSLATION
+===================================== */
+
+function updateLanguage() {
+
+    document.querySelectorAll(
+
+        ".administrative-services-section [data-en][data-pt], " +
+        ".services-page-banner [data-en][data-pt], " +
+        ".assist-section [data-en][data-pt]"
+
+    ).forEach(element => {
+
+        element.textContent =
+            element.dataset[lang()];
+
+    });
+
+    search.placeholder =
+        lang() === "pt"
+        ? "Pesquisar serviços..."
+        : "Search services...";
+
+    filter();
+
+}
+
+const languageObserver =
+    new MutationObserver(updateLanguage);
+
+languageObserver.observe(
+
+    document.documentElement,
+
+    {
+        attributes: true,
+        attributeFilter: ["lang"]
+    }
+
+);
+
+updateLanguage();
+
+/* =====================================
+   OPEN SERVICE FROM DROPDOWN LINK
+===================================== */
+
+function openHash() {
+
+    const card = cards.find(item =>
+
+        "#" + item.id === location.hash
+
+    );
+
+    if (!card) return;
+
+    search.value = "";
+
+    category.value = "all";
+
+    filter();
+
+    openService(card);
+
+}
+
+window.addEventListener(
+    "hashchange",
+    openHash
+);
+
+if (location.hash) {
+
+    requestAnimationFrame(openHash);
+
+}
+
+/* =====================================
+   CONNECT SERVICES DROPDOWN LINKS
+===================================== */
+
+window.connectServiceDropdown = function() {
+
+    const ids =
+        cards.map(card => card.id);
+
+    document.querySelectorAll(
+
+        "#sf-shared-header .nav-dropdown"
+
+    ).forEach(dropdown => {
+
+        const title =
+            dropdown.querySelector(
+                ".dropdown-title"
+            );
+
+        if (!title) return;
+
+        const href =
+            title.getAttribute("href");
+
+        if (![
+
+            "#services",
+            "index.html#services",
+            "our-services.html"
+
+        ].includes(href)) return;
+
+        const links =
+            dropdown.querySelectorAll(
+                ".dropdown-menu a"
+            );
+
+        if (links.length === ids.length) {
+
+            links.forEach((link, index) => {
+
+                link.setAttribute(
+
+                    "href",
+
+                    "our-services.html#" +
+                    ids[index]
+
+                );
+
+            });
+
+        }
+
+    });
+
+};
+
+})();
+
+</script>
+
+<!-- =====================================
+     LOAD ORIGINAL HEADER AND FOOTER
+===================================== -->
+
+<script>
+
+async function loadCompanyLayout() {
+
+    try {
+
+        const response =
+            await fetch("index.html");
+
+        if (!response.ok) {
+
+            throw new Error(
+                "Unable to load index.html"
+            );
+
+        }
+
+        const source =
+            await response.text();
+
+        const parser =
+            new DOMParser();
+
+        const homePage =
+            parser.parseFromString(
+                source,
+                "text/html"
+            );
+
+        const topBar =
+            homePage.querySelector(".top-bar");
+
+        const header =
+            homePage.querySelector(".header");
+
+        const footer =
+            homePage.querySelector(".site-footer");
+
+        const headerContainer =
+            document.getElementById(
+                "sf-shared-header"
+            );
+
+        const footerContainer =
+            document.getElementById(
+                "sf-shared-footer"
+            );
+
+        if (!topBar || !header || !footer) {
+
+            throw new Error(
+                "Original layout not found"
+            );
+
+        }
+
+        headerContainer.appendChild(topBar);
+
+        headerContainer.appendChild(header);
+
+        /* MOBILE MENU OVERLAY */
+
+        const mobileOverlay =
+            homePage.getElementById(
+                "mobileMenuOverlay"
+            );
+
+        if (
+
+            mobileOverlay &&
+            !document.getElementById(
+                "mobileMenuOverlay"
+            )
+
+        ) {
+
+            headerContainer.appendChild(
+                mobileOverlay
+            );
+
+        }
+
+        footerContainer.appendChild(footer);
+
+        /* LOAD ORIGINAL COOKIE CONSENT BANNER */
+
+        const cookieBanner =
+            homePage.getElementById(
+                "cookieConsent"
+            );
+
+        if (cookieBanner) {
+
+            document.body.appendChild(
+                cookieBanner
+            );
+
+        }
+
+        /* CONNECT ORIGINAL NAVIGATION LINKS */
+
+        document.querySelectorAll(
+
+            "#sf-shared-header a, #sf-shared-footer a"
+
+        ).forEach(function(link) {
+
+            const href =
+                link.getAttribute("href");
+
+            if (!href) return;
+
+            /* KEEP COOKIE SETTINGS */
+
+            if (
+
+                href === "#cookie-settings" ||
+                href === "#"
+
+            ) {
+
+                return;
+
+            }
+
+            /* CONNECT OUR SERVICES PAGE */
+
+            if (
+
+                href === "#services" ||
+                href === "index.html#services"
+
+            ) {
+
+                link.setAttribute(
+
+                    "href",
+                    "our-services.html"
+
+                );
+
+                return;
+
+            }
+
+            /* CONNECT OTHER HOME PAGE LINKS */
+
+            if (href.startsWith("#")) {
+
+                link.setAttribute(
+
+                    "href",
+                    "index.html" + href
+
+                );
+
+            }
+
+        });
+
+        /* CONNECT INDIVIDUAL SERVICE LINKS */
+
+        if (window.connectServiceDropdown) {
+
+            window.connectServiceDropdown();
+
+        }
+
+        /* ACTIVE NAVIGATION PAGE */
+
+        const currentPage =
+
+            window.location.pathname
+                .split("/")
+                .pop()
+
+            || "index.html";
+
+        document.querySelectorAll(
+
+            "#mainNavigation a"
+
+        ).forEach(function(link) {
+
+            link.classList.remove("active");
+
+            link.removeAttribute("aria-current");
+
+            const href =
+                link.getAttribute("href");
+
+            if (href === currentPage) {
+
+                link.classList.add("active");
+
+                link.setAttribute(
+
+                    "aria-current",
+                    "page"
+
+                );
+
+            }
+
+        });
+
+        /* RESTORE LANGUAGE AND MOBILE MENU */
+
+        homePage.querySelectorAll("script")
+
+            .forEach(function(originalScript) {
+
+                const code =
+                    originalScript.textContent;
+
+                const languageScript =
+
+                    code.includes("websiteLanguage") &&
+                    code.includes("changeLanguage");
+
+                const mobileMenuScript =
+
+                    code.includes("mobileMenuToggle") &&
+                    code.includes("mobileMenuClose");
+
+                if (
+
+                    languageScript ||
+                    mobileMenuScript
+
+                ) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = code;
+
+                    document.body.appendChild(
+                        newScript
+                    );
+
+                }
+
+            });
+
+        /* RESTORE COOKIE CONSENT SCRIPT */
+
+        homePage.querySelectorAll("script")
+
+            .forEach(function(oldScript) {
+
+                const scriptText =
+                    oldScript.textContent || "";
+
+                const isCookieScript =
+
+                    scriptText.includes(
+                        "COOKIE CONSENT FUNCTIONALITY"
+                    ) &&
+
+                    scriptText.includes(
+                        "sfCookieConsent"
+                    );
+
+                if (isCookieScript) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = scriptText
+
+                        .replace(
+
+                            /document\.addEventListener\s*\(\s*["']DOMContentLoaded["']\s*,\s*function\s*\(\s*\)\s*\{/,
+
+                            "(function () {"
+
+                        )
+
+                        .replace(
+
+                            /\}\s*\)\s*;\s*$/,
+
+                            "})();"
+
+                        );
+
+                    document.body.appendChild(
+                        newScript
+                    );
+
+                }
+
+            });
+
+        /* UPDATE PAGE TITLE AND LANGUAGE */
+
+        function updateServicesTitle() {
+
+            const language =
+
+                localStorage.getItem(
+                    "websiteLanguage"
+                )
+
+                || "en";
+
+            document.documentElement.lang =
+                language;
+
+            document.title =
+
+                language === "pt"
+
+                ? "Os Nossos Serviços – Silêncio Fértil, Lda."
+
+                : "Our Services – Silêncio Fértil, Lda.";
+
+        }
+
+        updateServicesTitle();
+
+        document.querySelectorAll(
+
+            "[data-language]"
+
+        ).forEach(function(button) {
+
+            button.addEventListener(
+
+                "click",
+
+                function() {
+
+                    setTimeout(
+                        updateServicesTitle,
+                        0
+                    );
+
+                }
+
+            );
+
+        });
+
+    } catch (error) {
+
+        console.error(error);
+
+        document.getElementById(
+
+            "sf-shared-header"
+
+        ).textContent =
+
+            "Unable to load company layout. Please open this page using Live Server.";
+
+    }
+
+}
+
+loadCompanyLayout();
+
+</script>
+
+<script>
+
+/* =====================================
+   HOW WE ASSIST YOU - SCROLL ANIMATION
+===================================== */
+
+(function () {
+
+    const assistCards = document.querySelectorAll(
+        ".assist-grid .assist-card"
+    );
+
+    if (!("IntersectionObserver" in window)) {
+        return;
+    }
+
+    const assistObserver = new IntersectionObserver(
+
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                const card = entry.target;
+
+                if (entry.isIntersecting) {
+
+                    card.classList.add("assist-visible");
+
+                } else {
+
+                    card.classList.remove("assist-visible");
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: 0,
+            rootMargin: "0px 0px 0px 0px"
+        }
+
+    );
+
+    assistCards.forEach(function (card) {
+
+        card.classList.add("assist-ready");
+
+        assistObserver.observe(card);
+
+    });
+
+})();
+
+</script>
+
+<script>
+
+/* WHY CHOOSE US - SCROLL ANIMATION */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const whyContainer = document.querySelector(
+        ".why-choose-container"
+    );
+
+    const whyImage = document.querySelector(
+        ".why-choose-image"
+    );
+
+    const whyFeatures = document.querySelector(
+        ".why-choose-features"
+    );
+
+    if (
+        whyContainer &&
+        whyImage &&
+        whyFeatures &&
+        "IntersectionObserver" in window
+    ) {
+
+        const whyObserver = new IntersectionObserver(
+
+            function (entries) {
+
+                entries.forEach(function (entry) {
+
+                    if (entry.isIntersecting) {
+
+                        whyImage.classList.add("why-visible");
+                        whyFeatures.classList.add("why-visible");
+
+                    } else {
+
+                        whyImage.classList.remove("why-visible");
+                        whyFeatures.classList.remove("why-visible");
+
+                    }
+
+                });
+
+            },
+
+            {
+                threshold: 0.1
+            }
+
+        );
+
+        whyObserver.observe(whyContainer);
+
+    }
+
+});
+
+</script>
+
+</body>
+
+</html>
