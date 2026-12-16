@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://silencio-fertil-lda.github.io/sitemap.xmlg
