@@ -8630,3 +8630,12 @@ padding-bottom: 130px;
     }
 
 }
+
+/* Top Bar Email Icon */
+.top-contact-group .email-icon {
+    width: 15px;
+    height: 15px;
+    vertical-align: middle;
+    display: inline-block;
+    flex-shrink: 0;
+}
