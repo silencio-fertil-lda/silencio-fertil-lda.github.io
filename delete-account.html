@@ -1,0 +1,1948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Delete Account - Silêncio Fértil, Lda.</title>
+
+    <meta name="description"
+          content="Request deletion of your TVDE Exam App account and associated personal data.">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:site_name"
+          content="Silêncio Fértil, Lda.">
+
+    <meta property="og:title"
+          content="Delete Account | TVDE Exam App">
+
+    <meta property="og:description"
+          content="Request deletion of your TVDE Exam App account and associated data.">
+
+    <meta property="og:locale" content="en_GB">
+
+    <meta property="og:locale:alternate" content="pt_PT">
+
+    <link rel="icon"
+          type="image/png"
+          href="images/favicon-logo.png">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+<style>
+
+/* =====================================
+   DELETE ACCOUNT PAGE BANNER
+===================================== */
+
+.delete-account-page .delete-page-banner {
+
+    min-height: 420px;
+    padding: 35px 15px;
+
+    background-image:
+        url("images/delete-account-banner.png") !important;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+
+/* BANNER ICON */
+
+.delete-banner-icon {
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+
+    background: #315C43;
+    border: 2px solid #C5A45D;
+    color: #E5CD96;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.delete-banner-icon i {
+
+    font-size: 30px;
+}
+
+
+/* BANNER HEADING */
+
+.delete-page-banner h1 {
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(22px, 2.5vw, 34px);
+
+    color: #315C43;
+
+    margin: 5px 0 10px;
+
+    font-weight: bold;
+    line-height: 1.6;
+
+    text-shadow: none;
+}
+
+
+/* BREADCRUMB */
+
+.delete-page-breadcrumb {
+
+    background: #F5EBD7;
+
+    border: 1.5px solid #C5A45D;
+    border-radius: 40px;
+
+    padding: 9px 22px;
+
+    color: #315C43;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+    max-width: 100%;
+}
+
+.delete-page-breadcrumb a {
+
+    color: #315C43;
+    text-decoration: none;
+}
+
+.delete-page-breadcrumb a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* BREADCRUMB HYPHEN */
+
+.delete-breadcrumb-hyphen {
+
+    display: inline-block;
+
+    width: 8px;
+    height: 2px;
+
+    background: #315C43;
+
+    vertical-align: middle;
+    margin: 0 4px;
+}
+
+
+/* BANNER POSITION */
+
+.delete-banner-icon,
+.delete-page-banner h1,
+.delete-page-breadcrumb {
+
+    position: relative;
+
+    top: -20px;
+    left: 0;
+}
+
+
+/* =====================================
+   REPEAT BANNER ANIMATION
+===================================== */
+
+.delete-page-banner.delete-visible
+.delete-banner-icon,
+
+.delete-page-banner.delete-visible h1,
+
+.delete-page-banner.delete-visible
+.delete-page-breadcrumb {
+
+    animation: deleteSlideRight 1.5s ease-out both;
+}
+
+@keyframes deleteSlideRight {
+
+    from {
+
+        opacity: 0;
+        transform: translateX(100vw);
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =====================================
+   MOBILE BANNER RESPONSIVE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .delete-account-page .delete-page-banner {
+
+        min-height: 190px;
+
+        padding: 20px 10px;
+
+        box-sizing: border-box;
+
+        background-color: #FAF3E7;
+
+        background-size: 100% 100%;
+
+        background-position: center;
+
+        background-repeat: no-repeat;
+    }
+
+    .delete-banner-icon {
+
+        width: 42px;
+        height: 42px;
+    }
+
+    .delete-banner-icon i {
+
+        font-size: 20px;
+    }
+
+    .delete-page-banner h1 {
+
+        font-size: 20px;
+
+        color: #173D2C !important;
+
+        font-weight: 800;
+
+        text-shadow: none !important;
+
+        -webkit-text-stroke: 0 !important;
+
+        -webkit-text-fill-color:
+            #173D2C !important;
+
+        filter: none !important;
+    }
+
+    .delete-page-breadcrumb {
+
+        font-size: 9px;
+
+        padding: 7px 12px;
+    }
+
+    .delete-banner-icon,
+    .delete-page-banner h1,
+    .delete-page-breadcrumb {
+
+        position: relative;
+
+        top: 0;
+
+        left: 0 !important;
+
+        right: auto !important;
+    }
+
+}
+
+
+/* PORTUGUESE MOBILE BANNER */
+
+@media (max-width: 800px) {
+
+    html[lang="pt"] .delete-page-banner h1 {
+
+        font-size: 17px !important;
+    }
+
+    html[lang="pt"] .delete-page-breadcrumb {
+
+        font-size: 9px !important;
+
+        padding: 7px 10px;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .delete-account-page .delete-page-banner * {
+
+        animation: none !important;
+    }
+
+}
+
+/* =====================================
+   ACCOUNT DELETION SECTION
+===================================== */
+
+.delete-account-section {
+
+    position: relative;
+
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #F7EDDC 0%,
+        #FAF3E7 50%,
+        #F7EDDC 100%
+    ) !important;
+
+    padding: 65px 24px 80px;
+
+    color: #263D35;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    isolation: isolate;
+}
+
+
+/* =====================================
+   LEFT AND RIGHT SILKY CURVES
+===================================== */
+
+.delete-account-section::before,
+.delete-account-section::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    bottom: 0;
+
+    width: 22%;
+
+    height: 100%;
+
+    background-size: 100% 100%;
+
+    background-repeat: no-repeat;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* LEFT GOLDEN SILKY CURVE */
+
+.delete-account-section::before {
+
+    left: 0;
+
+    right: auto;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 1000' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0' y1='0' x2='1' y2='.3'%3E%3Cstop stop-color='%23D4B581'/%3E%3Cstop offset='.35' stop-color='%23F5E5C8'/%3E%3Cstop offset='.65' stop-color='%23FFF9ED'/%3E%3Cstop offset='1' stop-color='%23DCC39B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0C250 140 -90 350 95 550S35 850 220 1000H0Z' fill='url(%23silk)'/%3E%3Cpath d='M0 0C190 170 -110 350 55 570S0 850 170 1000' fill='none' stroke='%23C5A45D' stroke-width='2'/%3E%3Cpath d='M0 0C220 150 -100 350 75 560S20 850 195 1000' fill='none' stroke='%23FFF8EA' stroke-width='4'/%3E%3C/svg%3E");
+}
+
+
+/* RIGHT GOLDEN SILKY CURVE */
+
+.delete-account-section::after {
+
+    right: 0;
+
+    left: auto;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 1000' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk' x1='0' y1='0' x2='1' y2='.3'%3E%3Cstop stop-color='%23D4B581'/%3E%3Cstop offset='.35' stop-color='%23F5E5C8'/%3E%3Cstop offset='.65' stop-color='%23FFF9ED'/%3E%3Cstop offset='1' stop-color='%23DCC39B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M220 0C-30 140 310 350 125 550S185 850 0 1000H220Z' fill='url(%23silk)'/%3E%3Cpath d='M220 0C30 170 330 350 165 570S220 850 50 1000' fill='none' stroke='%23C5A45D' stroke-width='2'/%3E%3Cpath d='M220 0C0 150 320 350 145 560S200 850 25 1000' fill='none' stroke='%23FFF8EA' stroke-width='4'/%3E%3C/svg%3E");
+}
+
+
+/* MAIN CONTAINER */
+
+.delete-account-wrap {
+
+    position: relative;
+
+    z-index: 1;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.delete-account-intro {
+
+    text-align: center;
+
+    max-width: 760px;
+
+    margin: 0 auto 34px;
+}
+
+
+/* TVDE EXAM APP LOGO */
+
+.delete-account-logo {
+
+    width: 85px;
+
+    height: 85px;
+
+    border-radius: 50%;
+
+    object-fit: contain;
+}
+
+
+/* SECTION HEADING */
+
+.delete-account-intro h2 {
+
+    color: #315C43;
+
+    font-size: clamp(24px, 3vw, 36px);
+
+    margin: 14px 0 12px;
+}
+
+
+/* GOLDEN DIVIDER */
+
+.delete-account-line {
+
+    background: linear-gradient(
+        90deg,
+        #B59450,
+        #E5C778,
+        #B59450
+    );
+
+    width: 75px;
+
+    height: 4px;
+
+    border-radius: 5px;
+
+    margin: 0 auto 20px;
+}
+
+
+/* SECTION TEXT */
+
+.delete-account-section p,
+.delete-account-section li {
+
+    line-height: 1.75;
+
+    font-size: 16px;
+}
+
+
+/* =====================================
+   ACCOUNT DELETION CARDS
+===================================== */
+
+.delete-account-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 24px;
+
+    align-items: start;
+}
+
+
+/* LUXURY WHITE CARDS */
+
+.delete-account-card {
+
+    min-width: 0;
+
+    background: #FFFFFF;
+
+    padding: 28px;
+
+    border: 1.5px solid #D6C6A5;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 22px rgba(110, 88, 46, 0.10);
+
+    box-sizing: border-box;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+
+/* CARD HOVER EFFECT */
+
+.delete-account-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #C5A45D;
+
+    box-shadow:
+        0 12px 28px rgba(110, 88, 46, 0.16);
+}
+
+
+/* CARD HEADING */
+
+.delete-account-card h3 {
+
+    margin: 0 0 15px;
+
+    color: #315C43;
+
+    font-size: 22px;
+}
+
+
+/* CARD ICONS */
+
+.delete-account-card h3 i {
+
+    margin-right: 7px;
+
+    color: #9C7D40;
+}
+
+
+/* CARD LISTS */
+
+.delete-account-card ul,
+.delete-account-card ol {
+
+    padding-left: 22px;
+}
+
+.delete-account-card li {
+
+    margin-bottom: 7px;
+}
+
+.delete-account-card p {
+
+    margin: 0 0 16px;
+}
+
+
+/* =====================================
+   IMPORTANT INFORMATION
+===================================== */
+
+.delete-account-note {
+
+    background: #F7F0E2;
+
+    padding: 14px;
+
+    border-left: 3px solid #C5A45D;
+
+    border-radius: 6px;
+
+    margin-top: 20px;
+}
+
+.delete-account-note p:last-child {
+
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   DELETE ACCOUNT REQUEST FORM
+===================================== */
+
+.delete-request-form label {
+
+    display: block;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+
+/* REGISTERED EMAIL INPUT */
+
+.delete-request-form input[type="email"] {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 13px;
+
+    border: 1px solid #9FAE9E;
+
+    border-radius: 8px;
+
+    font: inherit;
+
+    margin-bottom: 18px;
+}
+
+
+/* CONFIRMATION CHECKBOX */
+
+.delete-request-form .delete-confirm {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    font-weight: 500;
+
+    margin: 0 0 20px;
+}
+
+.delete-confirm input {
+
+    accent-color: #315C43;
+
+    flex-shrink: 0;
+
+    margin-top: 3px;
+}
+
+
+/* =====================================
+   REQUEST BUTTON
+===================================== */
+
+.delete-request-form button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #C5A45D;
+
+    border-radius: 30px;
+
+    background: #315C43;
+
+    color: #FFFFFF;
+
+    font: inherit;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* BUTTON HOVER EFFECT */
+
+.delete-request-form button:hover:not(:disabled) {
+
+    background: #254832;
+
+    box-shadow:
+        0 5px 15px rgba(49, 92, 67, 0.20);
+}
+
+
+/* DISABLED BUTTON */
+
+.delete-request-form button:disabled {
+
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* SUPPORT EMAIL LINKS */
+
+.delete-account-section a {
+
+    color: #315C43;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ACCESSIBILITY */
+
+.delete-account-section :focus-visible {
+
+    outline: 3px solid #9C7D40;
+
+    outline-offset: 3px;
+}
+
+
+/* REQUEST STATUS */
+
+.delete-request-status {
+
+    margin-top: 12px !important;
+
+    font-size: 14px !important;
+}
+
+
+/* SUPPORT EMAIL */
+
+.delete-email-line {
+
+    font-size: 14px !important;
+
+    margin-top: 18px !important;
+}
+
+
+/* DELETE ACCOUNT INSIDE THE APP */
+
+.delete-in-app {
+
+    margin-top: 24px;
+}
+
+/* =====================================
+   ACCOUNT SECTION MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 800px) {
+
+    .delete-account-section {
+
+        padding: 35px 28px 40px;
+
+        background: #FAF3E7 !important;
+    }
+
+ /* MOBILE SIDE SILKY CURVES */
+
+.delete-account-section::before,
+.delete-account-section::after {
+
+    width: 24px;
+
+    height: 100%;
+
+    background-size: 100% 300px;
+
+    background-repeat: repeat-y;
+
+    background-position: top center;
+
+    opacity: 0.9;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 300' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='silk'%3E%3Cstop stop-color='%23D4B581'/%3E%3Cstop offset='.5' stop-color='%23F5E5C8'/%3E%3Cstop offset='1' stop-color='%23FFF9ED'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0H20C44 50 44 100 20 150S-4 250 20 300H0Z' fill='url(%23silk)'/%3E%3Cpath d='M20 0C44 50 44 100 20 150S-4 250 20 300' fill='none' stroke='%23C5A45D' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+.delete-account-section::after {
+
+    transform: scaleX(-1);
+}
+
+
+    /* MOBILE MAIN CONTAINER */
+
+    .delete-account-wrap {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0 auto;
+    }
+
+
+    /* MOBILE INTRODUCTION */
+
+    .delete-account-intro {
+
+        margin: 0 auto 28px;
+    }
+
+
+    /* MOBILE LOGO */
+
+    .delete-account-logo {
+
+        width: 70px;
+
+        height: 70px;
+    }
+
+
+    /* MOBILE INTRODUCTION HEADING */
+
+    .delete-account-intro h2 {
+
+        font-size: 23px;
+
+        line-height: 1.4;
+
+        margin: 12px 0;
+    }
+
+
+    /* MOBILE CARDS */
+
+    .delete-account-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 24px;
+    }
+
+    .delete-account-card {
+
+        width: 100%;
+
+        padding: 22px 18px;
+
+        border-radius: 15px;
+
+        box-sizing: border-box;
+    }
+
+    .delete-account-card h3 {
+
+        font-size: 19px;
+
+        line-height: 1.4;
+    }
+
+    .delete-account-section p,
+    .delete-account-section li {
+
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+
+    /* MOBILE EMAIL INPUT */
+
+    .delete-request-form input[type="email"] {
+
+        font-size: 16px;
+    }
+
+
+    /* MOBILE REQUEST BUTTON */
+
+    .delete-request-form button {
+
+        font-size: 14px;
+
+        padding: 13px 10px;
+    }
+
+
+    /* MOBILE IN-APP DELETION CARD */
+
+    .delete-in-app {
+
+        margin-top: 24px;
+    }
+
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .delete-account-card,
+    .delete-request-form button {
+
+        transition: none;
+    }
+
+    .delete-account-card:hover {
+
+        transform: none;
+    }
+
+}
+
+/* END ACCOUNT DELETION SECTION CSS */
+
+</style>
+
+</head>
+
+
+<body class="delete-account-page">
+
+
+<!-- COMMON TOP BAR AND HEADER -->
+
+<div id="sf-shared-header"></div>
+
+
+<main class="delete-page-main">
+
+
+    <!-- DELETE ACCOUNT BANNER -->
+
+    <section class="delete-page-banner">
+
+
+        <!-- BANNER ICON -->
+
+        <div class="delete-banner-icon"
+             aria-hidden="true">
+
+            <i class="fa-solid fa-user-xmark"></i>
+
+        </div>
+
+
+        <!-- BANNER HEADING -->
+
+        <h1 data-en="Delete Account"
+            data-pt="Eliminar Conta">
+
+            Delete Account
+
+        </h1>
+
+
+        <!-- BREADCRUMB -->
+
+        <div class="delete-page-breadcrumb">
+
+            <a href="index.html"
+               data-en="HOME"
+               data-pt="INÍCIO">
+
+                HOME
+
+            </a>
+
+            <span class="delete-breadcrumb-hyphen"
+                  aria-hidden="true"></span>
+
+            <span data-en="DELETE ACCOUNT"
+                  data-pt="ELIMINAR CONTA">
+
+                DELETE ACCOUNT
+
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- END DELETE ACCOUNT BANNER -->
+
+
+    <!-- ACCOUNT DELETION CONTENT -->
+
+    <section class="delete-account-section">
+
+        <div class="delete-account-wrap">
+
+
+            <!-- INTRODUCTION -->
+
+            <div class="delete-account-intro">
+
+                <img class="delete-account-logo"
+                     src="images/tvde_logo.png"
+                     alt="TVDE Exam App">
+
+                <h2 data-en="TVDE Exam App – Account Deletion"
+                    data-pt="TVDE Exam App – Eliminação de Conta">
+
+                    TVDE Exam App – Account Deletion
+
+                </h2>
+
+                <div class="delete-account-line"></div>
+
+                <p data-en="Request deletion of your TVDE Exam App account and associated personal data from Silêncio Fértil, Lda. You do not need to reinstall the app to submit a request."
+                   data-pt="Solicite à Silêncio Fértil, Lda. a eliminação da sua conta na TVDE Exam App e dos dados pessoais associados. Não precisa de reinstalar a aplicação para enviar um pedido.">
+
+                    Request deletion of your TVDE Exam App
+                    account and associated personal data
+                    from Silêncio Fértil, Lda.
+                    You do not need to reinstall the app
+                    to submit a request.
+
+                </p>
+
+            </div>
+
+
+            <!-- ACCOUNT DELETION GRID -->
+
+            <div class="delete-account-grid">
+
+
+                <!-- DATA DELETION INFORMATION -->
+
+                <article class="delete-account-card">
+
+                    <h3>
+
+                        <i class="fa-solid fa-shield-halved"
+                           aria-hidden="true"></i>
+
+                        <span data-en="What will be deleted?"
+                              data-pt="O que será eliminado?">
+
+                            What will be deleted?
+
+                        </span>
+
+                    </h3>
+
+                    <ul>
+
+                        <li data-en="Your registered account and sign-in information."
+                            data-pt="A sua conta registada e os dados de início de sessão.">
+
+                            Your registered account and
+                            sign-in information.
+
+                        </li>
+
+                        <li data-en="Your associated profile information and profile photo."
+                            data-pt="Os dados do seu perfil e a respetiva fotografia.">
+
+                            Your associated profile
+                            information and profile photo.
+
+                        </li>
+
+                        <li data-en="Your quiz results, saved answers and learning progress associated with your account."
+                            data-pt="Os resultados dos questionários, as respostas guardadas e o progresso de aprendizagem associados à sua conta.">
+
+                            Your quiz results, saved answers
+                            and learning progress associated
+                            with your account.
+
+                        </li>
+
+                        <li data-en="Other personal data associated with your account, subject to any disclosed retention requirements."
+                            data-pt="Outros dados pessoais associados à sua conta, ressalvados os requisitos de conservação devidamente comunicados.">
+
+                            Other personal data associated
+                            with your account, subject to
+                            any disclosed retention requirements.
+
+                        </li>
+
+                    </ul>
+
+
+                    <!-- IMPORTANT NOTE -->
+
+                    <div class="delete-account-note">
+
+                        <p data-en="Account deletion is permanent. Your learning progress cannot be restored after deletion."
+                           data-pt="A eliminação da conta é permanente. O progresso de aprendizagem não poderá ser recuperado após a eliminação.">
+
+                            Account deletion is permanent.
+                            Your learning progress cannot
+                            be restored after deletion.
+
+                        </p>
+
+                        <p data-en="If any data must be retained for legitimate legal or security reasons, we will explain the types of data, reason and retention period."
+                           data-pt="Se for necessário conservar alguns dados por motivos legais ou de segurança legítimos, explicaremos os tipos de dados, o motivo e o período de conservação.">
+
+                            If any data must be retained for
+                            legitimate legal or security reasons,
+                            we will explain the types of data,
+                            reason and retention period.
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ACCOUNT DELETION REQUEST -->
+
+                <article class="delete-account-card">
+
+                    <h3>
+
+                        <i class="fa-solid fa-envelope"
+                           aria-hidden="true"></i>
+
+                        <span data-en="Request Account Deletion"
+                              data-pt="Pedir a Eliminação da Conta">
+
+                            Request Account Deletion
+
+                        </span>
+
+                    </h3>
+
+                    <p data-en="Enter the email address registered in the app. Open the prepared email and send it to our support team. We will verify that the account belongs to you before processing the request."
+                       data-pt="Introduza o endereço de email registado na aplicação. Abra a mensagem preparada e envie-a à nossa equipa de apoio. Verificaremos se a conta lhe pertence antes de processar o pedido.">
+
+                        Enter the email address registered
+                        in the app. Open the prepared email
+                        and send it to our support team.
+                        We will verify that the account
+                        belongs to you before processing
+                        the request.
+
+                    </p>
+
+
+                    <!-- REQUEST FORM -->
+
+                    <form id="delete-request-form"
+                          class="delete-request-form">
+
+                        <label for="delete-email"
+                               data-en="Registered Email Address"
+                               data-pt="Endereço de Email Registado">
+
+                            Registered Email Address
+
+                        </label>
+
+                        <input type="email"
+                               id="delete-email"
+                               name="email"
+                               autocomplete="email"
+                               placeholder="Your registered email"
+                               required>
+
+
+                        <!-- CONFIRMATION -->
+
+                        <label class="delete-confirm">
+
+                            <input type="checkbox" required>
+
+                            <span data-en="I understand that deleting my account is permanent."
+                                  data-pt="Compreendo que a eliminação da minha conta é permanente.">
+
+                                I understand that deleting
+                                my account is permanent.
+
+                            </span>
+
+                        </label>
+
+<!-- REQUEST BUTTON -->
+
+<button id="delete-request-button"
+        type="submit"
+        disabled>
+
+    <span data-en="Open Deletion Request Email"
+          data-pt="Abrir Email do Pedido de Eliminação">
+
+        Open Deletion Request Email
+
+    </span>
+
+</button>
+
+<!-- CONFIRMATION EMAIL NOTICE -->
+
+<p style="font-size: 13px;
+          color: #666;
+          line-height: 1.6;
+          text-align: center;
+          margin-top: 15px;"
+
+   data-en="Once your identity is verified and your account deletion is completed, a confirmation email will be sent to your registered email address."
+
+   data-pt="Após a verificação da sua identidade e a conclusão da eliminação da sua conta, será enviado um e-mail de confirmação para o seu endereço de e-mail registado.">
+
+    Once your identity is verified and your account
+    deletion is completed, a confirmation email will
+    be sent to your registered email address.
+
+</p>
+
+</form>
+                        
+                    <!-- COMPANY SUPPORT EMAIL -->
+
+                    <p class="delete-email-line">
+
+                        <span data-en="Support email:"
+                              data-pt="Email de apoio:">
+
+                            Support email:
+
+                        </span>
+
+                        <a id="delete-support-email"></a>
+
+                    </p>
+
+
+                    <!-- REQUEST STATUS -->
+
+                    <p class="delete-request-status"
+                       id="delete-request-status"
+                       role="status"
+                       aria-live="polite"></p>
+
+
+                    <p data-en="Do not send your password or verification codes. Opening an email draft does not submit your request; you must send the email yourself."
+                       data-pt="Não envie a sua palavra-passe nem códigos de verificação. Abrir um rascunho não envia o pedido; tem de enviar o email.">
+
+                        Do not send your password or
+                        verification codes. Opening an
+                        email draft does not submit your
+                        request; you must send the email
+                        yourself.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <!-- DELETE ACCOUNT INSIDE APP -->
+
+            <article class="delete-account-card delete-in-app">
+
+                <h3>
+
+                    <i class="fa-solid fa-mobile-screen-button"
+                       aria-hidden="true"></i>
+
+                    <span data-en="Delete Your Account in the App"
+                          data-pt="Eliminar a Conta na Aplicação">
+
+                        Delete Your Account in the App
+
+                    </span>
+
+                </h3>
+
+                <ol>
+
+                    <li data-en="Open TVDE Exam App and sign in."
+                        data-pt="Abra a TVDE Exam App e inicie sessão.">
+
+                        Open TVDE Exam App and sign in.
+
+                    </li>
+
+                    <li data-en="Open your Profile."
+                        data-pt="Abra o seu Perfil.">
+
+                        Open your Profile.
+
+                    </li>
+
+                    <li data-en="Select Delete Account and follow the confirmation instructions."
+                        data-pt="Selecione Eliminar Conta e siga as instruções de confirmação.">
+
+                        Select Delete Account and follow
+                        the confirmation instructions.
+
+                    </li>
+
+                </ol>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- COMMON FOOTER AND COPYRIGHT -->
+
+<div id="sf-shared-footer"></div>
+
+
+<!-- =====================================
+     LOAD COMMON WEBSITE LAYOUT
+===================================== -->
+
+<script>
+
+async function loadCompanyLayout() {
+
+    try {
+
+        const response = await fetch("index.html");
+
+        if (!response.ok) {
+
+            throw new Error(
+                "Unable to load index.html"
+            );
+        }
+
+        const source = await response.text();
+
+        const parser = new DOMParser();
+
+        const homePage = parser.parseFromString(
+            source,
+            "text/html"
+        );
+
+        const topBar =
+            homePage.querySelector(".top-bar");
+
+        const header =
+            homePage.querySelector(".header");
+
+        const footer =
+            homePage.querySelector(".site-footer");
+
+        const headerContainer =
+            document.getElementById("sf-shared-header");
+
+        const footerContainer =
+            document.getElementById("sf-shared-footer");
+
+        if (!topBar || !header || !footer) {
+
+            throw new Error(
+                "Original layout not found"
+            );
+        }
+
+
+        /* LOAD TOP BAR AND HEADER */
+
+        headerContainer.appendChild(topBar);
+
+        configureDeletionEmail(topBar);
+
+        headerContainer.appendChild(header);
+
+
+        /* MOBILE MENU OVERLAY */
+
+        const mobileOverlay =
+            homePage.getElementById("mobileMenuOverlay");
+
+        if (
+
+            mobileOverlay &&
+            !document.getElementById("mobileMenuOverlay")
+
+        ) {
+
+            headerContainer.appendChild(mobileOverlay);
+
+        }
+
+
+        /* LOAD ORIGINAL FOOTER */
+
+        footerContainer.appendChild(footer);
+
+
+        /* LOAD ORIGINAL COOKIE CONSENT */
+
+        const cookieBanner =
+            homePage.getElementById("cookieConsent");
+
+        if (cookieBanner) {
+
+            document.body.appendChild(cookieBanner);
+
+        }
+
+
+        /* CONNECT ORIGINAL NAVIGATION LINKS */
+
+        document.querySelectorAll(
+
+            "#sf-shared-header a, #sf-shared-footer a"
+
+        ).forEach(function(link) {
+
+            const href = link.getAttribute("href");
+
+            if (!href) return;
+
+
+            /* KEEP COOKIE SETTINGS */
+
+            if (
+
+                href === "#cookie-settings" ||
+                href === "#"
+
+            ) {
+
+                return;
+            }
+
+
+            /* CONNECT OUR SERVICES */
+
+            if (
+
+                href === "#services" ||
+                href === "index.html#services"
+
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-services.html"
+                );
+
+                return;
+            }
+
+
+            /* CONNECT OUR PROJECTS */
+
+            if (
+
+                href === "#projects" ||
+                href === "index.html#projects"
+
+            ) {
+
+                link.setAttribute(
+                    "href",
+                    "our-projects.html"
+                );
+
+                return;
+            }
+
+
+            /* CONNECT OTHER HOME PAGE LINKS */
+
+            if (href.startsWith("#")) {
+
+                link.setAttribute(
+                    "href",
+                    "index.html" + href
+                );
+            }
+
+        });
+
+
+        /* ACTIVE NAVIGATION PAGE */
+
+        const currentPage =
+
+            window.location.pathname
+                .split("/")
+                .pop()
+
+            || "index.html";
+
+        document.querySelectorAll(
+
+            "#mainNavigation a"
+
+        ).forEach(function(link) {
+
+            link.classList.remove("active");
+
+            link.removeAttribute("aria-current");
+
+            const href = link.getAttribute("href");
+
+            if (href === currentPage) {
+
+                link.classList.add("active");
+
+                link.setAttribute(
+                    "aria-current",
+                    "page"
+                );
+
+            }
+
+        });
+
+
+        /* RESTORE LANGUAGE AND MOBILE MENU */
+
+        homePage.querySelectorAll("script")
+
+            .forEach(function(originalScript) {
+
+                const code =
+                    originalScript.textContent;
+
+                const languageScript =
+
+                    code.includes("websiteLanguage") &&
+                    code.includes("changeLanguage");
+
+                const mobileMenuScript =
+
+                    code.includes("mobileMenuToggle") &&
+                    code.includes("mobileMenuClose");
+
+                if (
+
+                    languageScript ||
+                    mobileMenuScript
+
+                ) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = code;
+
+                    document.body.appendChild(newScript);
+
+                }
+
+            });
+
+
+        /* RESTORE COOKIE CONSENT SCRIPT */
+
+        homePage.querySelectorAll("script")
+
+            .forEach(function(oldScript) {
+
+                const scriptText =
+                    oldScript.textContent || "";
+
+                const isCookieScript =
+
+                    scriptText.includes(
+                        "COOKIE CONSENT FUNCTIONALITY"
+                    ) &&
+
+                    scriptText.includes(
+                        "sfCookieConsent"
+                    );
+
+                if (isCookieScript) {
+
+                    const newScript =
+                        document.createElement("script");
+
+                    newScript.textContent = scriptText
+
+                        .replace(
+
+                            /document\.addEventListener\s*\(\s*["']DOMContentLoaded["']\s*,\s*function\s*\(\s*\)\s*\{/,
+
+                            "(function () {"
+
+                        )
+
+                        .replace(
+
+                            /\}\s*\)\s*;\s*$/,
+
+                            "})();"
+
+                        );
+
+                    document.body.appendChild(newScript);
+
+                }
+
+            });
+
+
+        /* UPDATE PAGE TITLE AND LANGUAGE */
+
+        function updateDeleteTitle() {
+
+            const language =
+
+                localStorage.getItem("websiteLanguage")
+
+                || "en";
+
+            document.documentElement.lang = language;
+
+            document.title =
+
+                language === "pt"
+
+                ? "Eliminar Conta – Silêncio Fértil, Lda."
+
+                : "Delete Account – Silêncio Fértil, Lda.";
+
+        }
+
+        updateDeleteTitle();
+
+        document.querySelectorAll(
+
+            "[data-language]"
+
+        ).forEach(function(button) {
+
+            button.addEventListener(
+
+                "click",
+
+                function() {
+
+                    setTimeout(
+                        updateDeleteTitle,
+                        0
+                    );
+
+                }
+
+            );
+
+        });
+
+    } catch (error) {
+
+        console.error(error);
+
+        document.getElementById(
+
+            "sf-shared-header"
+
+        ).textContent =
+
+            "Unable to load company layout. Please open this page using Live Server.";
+
+    }
+
+}
+
+</script>
+
+
+<!-- =====================================
+     ACCOUNT DELETION EMAIL FUNCTIONALITY
+===================================== -->
+
+<script>
+
+/* COMPANY EMAIL CONFIGURATION */
+
+/* Automatically uses the company email
+   from the original website top bar.
+
+   Confirm the recipient, deletion procedure,
+   data categories and retention policy
+   before publishing this page.
+*/
+
+const DELETE_SUPPORT_EMAIL = "";
+
+let deletionRecipient = "";
+
+let deletionDraftOpened = false;
+
+
+/* CURRENT WEBSITE LANGUAGE */
+
+function deletionLanguage() {
+
+    return localStorage.getItem("websiteLanguage") === "pt"
+
+        ? "pt"
+
+        : "en";
+
+}
+
+
+/* UPDATE REQUEST STATUS */
+
+function updateDeletionStatus() {
+
+    const pt = deletionLanguage() === "pt";
+
+    const status =
+        document.getElementById("delete-request-status");
+
+    const emailInput =
+        document.getElementById("delete-email");
+
+    emailInput.placeholder = pt
+
+        ? "O seu email registado"
+
+        : "Your registered email";
+
+
+    if (!deletionRecipient) {
+
+        status.textContent = pt
+
+            ? "O email de apoio ainda não está disponível. Tente novamente mais tarde."
+
+            : "Support email is not available yet. Please try again later.";
+
+    } else if (deletionDraftOpened) {
+
+        status.textContent = pt
+
+            ? "Envie a mensagem no seu serviço de email. Se não abrir, copie o endereço de apoio e envie o pedido manualmente."
+
+            : "Send the message from your email service. If it does not open, copy the support address and send your request manually.";
+
+    } else {
+
+        status.textContent = "";
+
+    }
+
+}
+
+
+/* GET COMPANY EMAIL FROM TOP BAR */
+
+function configureDeletionEmail(topBar) {
+
+    const topBarEmails = [...new Set(
+
+        Array.from(
+
+            topBar.querySelectorAll('a[href^="mailto:"]')
+
+        )
+
+        .map(a =>
+
+            a.getAttribute("href")
+                .slice(7)
+                .split("?")[0]
+                .trim()
+
+        )
+
+        .filter(email =>
+
+            /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+
+        )
+
+    )];
+
+    deletionRecipient =
+
+        DELETE_SUPPORT_EMAIL.trim() ||
+
+        (topBarEmails.length === 1
+            ? topBarEmails[0]
+            : "");
+
+
+    const link =
+        document.getElementById("delete-support-email");
+
+    if (deletionRecipient) {
+
+        link.textContent = deletionRecipient;
+
+        link.href = "mailto:" + deletionRecipient;
+
+        document.getElementById(
+
+            "delete-request-button"
+
+        ).disabled = false;
+
+    }
+
+    updateDeletionStatus();
+
+}
+
+
+/* ACCOUNT DELETION FORM SUBMISSION */
+
+document.getElementById("delete-request-form")
+
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        if (!deletionRecipient || !this.reportValidity()) {
+
+            return;
+        }
+
+        const email =
+
+            document.getElementById("delete-email")
+
+                .value.trim();
+
+        const pt = deletionLanguage() === "pt";
+
+
+        /* EMAIL SUBJECT */
+
+        const subject = pt
+
+            ? "TVDE Exam App – Pedido de eliminação de conta"
+
+            : "TVDE Exam App – Account deletion request";
+
+
+        /* EMAIL MESSAGE */
+
+        const message = pt
+
+            ? "Olá, solicito a eliminação da minha conta TVDE Exam App e dos dados pessoais associados.\n\nEmail registado: " + email + "\n\nCompreendo que a eliminação é permanente."
+
+            : "Hello, I request deletion of my TVDE Exam App account and associated personal data.\n\nRegistered email: " + email + "\n\nI understand that account deletion is permanent.";
+
+
+        deletionDraftOpened = true;
+
+        updateDeletionStatus();
+
+
+        /* OPEN EMAIL APPLICATION */
+
+        window.location.href =
+
+            "mailto:" + deletionRecipient +
+
+            "?subject=" + encodeURIComponent(subject) +
+
+            "&body=" + encodeURIComponent(message);
+
+    });
+
+
+/* OBSERVE WEBSITE LANGUAGE CHANGES */
+
+new MutationObserver(updateDeletionStatus)
+
+    .observe(document.documentElement, {
+
+        attributes: true,
+
+        attributeFilter: ["lang"]
+
+    });
+
+
+/* INITIALIZE PAGE */
+
+updateDeletionStatus();
+
+loadCompanyLayout();
+
+</script>
+
+
+<!-- =====================================
+     REPEAT BANNER ANIMATION
+===================================== -->
+
+<script>
+
+const banner =
+
+    document.querySelector(".delete-page-banner");
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(
+
+        entries => {
+
+            entries.forEach(entry => {
+
+                entry.target.classList.toggle(
+
+                    "delete-visible",
+
+                    entry.isIntersecting
+
+                );
+
+            });
+
+        },
+
+        {
+
+            threshold: 0.1
+
+        }
+
+    );
+
+    observer.observe(banner);
+
+} else {
+
+    banner.classList.add("delete-visible");
+
+}
+
+</script>
+
+
+</body>
+
+</html>
